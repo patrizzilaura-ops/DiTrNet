@@ -1,0 +1,5 @@
+Community;Size;Modularity;Total_communities_detected;Total_communities_reported;Most_frequent_Subject;Subject_count;Subject_pct;Most_frequent_Verb;Verb_count;Verb_pct;Most_frequent_DO;DO_count;DO_pct;Most_frequent_AO;AO_count;AO_pct;Most_frequent_Argumentorder;Argumentorder_count;Argumentorder_pct;External_connections_total_weight;Most_connected_community;Most_connected_weight;Most_connected_pct;External_connections_summary
+1;38;0.044512;4;4;ich;37;97.4;zeigen;7;18.4;dir;24;63.2;das;9;23.7;S-V-A-D;7;18.4;932.02;2;468.75;50.3;932.02 connections outside of community, of which 468.75 (50.3%) to community 2
+2;27;0.044512;4;4;ich;25;92.6;geben;8;29.6;dir;21;77.8;was;3;11.1;S-V-D-A;27;100.0;798.33;1;468.75;58.7;798.33 connections outside of community, of which 468.75 (58.7%) to community 1
+3;20;0.044512;4;4;du;5;25.0;klauen;2;10.0;mir;11;55.0;das;5;25.0;V-D-A;5;25.0;469.52;1;224.09;47.7;469.52 connections outside of community, of which 224.09 (47.7%) to community 1
+4;15;0.044512;4;4;ich;11;73.3;erzählen;3;20.0;dir;8;53.3;es;3;20.0;S-AV-D-A-V;15;100.0;497.97;1;239.18;48.0;497.97 connections outside of community, of which 239.18 (48.0%) to community 1

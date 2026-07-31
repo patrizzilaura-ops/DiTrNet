@@ -1,0 +1,101 @@
+Rank;Node_strength;Node_strength_normalised;ID;Speaker;Utterance;Subject;DO;AO;Argument order;File
+1;197.63889;0.49163902;203;CHI;*CHI: +< ja , ich zeig dir das . ;ich;dir;das;S-V-D-A;30917
+2;194.99547;0.48506334;193;CHI;*CHI: ich zeig dir was . ;ich;dir;was;S-V-D-A;30821
+3;194.99547;0.48506334;366;CHI;*CHI:  [% lautiert] Mama , ich zeig dir mal was gleich . ;ich;dir;was;S-V-D-A;41101
+4;194.99547;0.48506334;402;CHI;*CHI: hm@o , guck mal , das is(t) 'n Dampfrennauto , aeh@o nee@o , ich zeig dir mal was , was wir mal fuer Wilhelmine machen koennten . ;ich;dir;was;S-V-D-A;41105
+5;194.73177;0.48440737;379;CHI;*CHI: +< ich geb dir eine , ja sogar zwei . ;ich;dir;eine;S-V-D-A;41104
+6;193.43193;0.48117396;119;CHI;*CHI: und [//] so und jetzt verkauf ich die und ich gebe dir einen+bisschen Geld . ;ich;dir;Geld;S-V-D-A;30212
+7;193.43193;0.48117396;299;CHI;*CHI: und ich geb dir Geld . ;ich;dir;Geld;S-V-D-A;40506
+8;192.2427;0.4782157;199;CHI;*CHI: ja [/] ja , ich schenk dir das doch . ;ich;dir;das;S-V-D-A;30916
+9;190.97044;0.47505087;47;CHI;*CHI: [- diary] pass auf , ich erzaehl dir was , wie Zucker aus Kakao gemacht wird !;ich;dir;was;S-V-D-A;20914
+10;190.78467;0.47458872;94;CHI;*CHI: Mama , ich geb dir auch ein Karte mit ein Cargo drauf . ;ich;dir;Karte;S-V-D-A;21114
+11;189.76157;0.4720437;129;CHI;*CHI: ich geb dir 'nen Kuss . ;ich;dir;Kuss;S-V-D-A;30215
+12;189.62886;0.47171357;373;CHI;*CHI: hm@o , ich zeig dir mal eine . ;ich;dir;eine;S-V-D-A;41102
+13;189.50638;0.4714089;239;CHI;*CHI: ich aeh@o schenke dir ein Rot . ;ich;dir;die;S-V-D-A;40020
+14;189.47708;0.47133604;151;CHI;*CHI: ich gebe dir eine Spritze . ;ich;dir;Spritze;S-V-D-A;30408
+15;189.47708;0.47133604;152;CHI;*CHI: da , ich gebe dir eine Spritze . ;ich;dir;Spritze;S-V-D-A;30408
+16;189.22334;0.47070482;266;CHI;"*CHI: ja , ich zeig(e) dir welche . {0x15}%snd:""040311""_1911071_1913997{0x15}";ich;dir;welche;S-V-D-A;40312
+17;188.62495;0.46921632;126;CHI;*CHI: dann geb ich dir 'nen Blauen . ;ich;dir;Blauen;S-V-D-A;30214
+18;188.06593;0.4678257;307;CHI;*CHI: ich geb [=? gib@or] dir die Schere . ;ich;dir;Schere;S-V-D-A;40615
+19;188.05775;0.46780536;125;CHI;*CHI: hm@o , ich geb dir blau . ;ich;dir;blau;S-V-D-A;30213
+20;187.54341;0.4665259;148;CHI;*CHI: ich gebe dir von meinem Proviant was ab . ;ich;dir;was;S-V-D-A;30407
+21;187.2801;0.46587092;123;CHI;*CHI: xxx und ich bau dir [//] mir die noch gemuetlicher . ;ich;dir;die;S-V-D-A;30213
+22;187.05904;0.46532097;124;CHI;*CHI: ich [% MA] geb dir rot . ;ich;dir;rot;S-V-D-A;30213
+23;186.814;0.46471143;302;CHI;*CHI: aehm@o , ich gib [=? geb] dir dafuer Seepferdchen . ;ich;dir;Seepferdchen;S-V-D-A;40507
+24;186.17346;0.46311808;394;CHI;*CHI: ich zeig dir mal 'n Quatsch+Schild . ;ich;dir;Schild;S-V-D-A;41104
+25;184.94179;0.4600542;120;CHI;*CHI: und jetzt geb ich dir das +... ;ich;dir;das;V-S-D-A;30212
+26;184.89444;0.4599364;382;CHI;*CHI: ich geb dir sogar noch den Delphin . ;ich;dir;Delphin;S-V-D-A;41104
+27;184.89346;0.459934;383;CHI;*CHI: <ich geb dir> [/] ich geb dir  das Schnabeltier . ;ich;dir;Schnabeltier;S-V-D-A;41104
+28;184.70299;0.45946017;194;CHI;*CHI: hm@o , ich zeig dir noch ein Schiff , Piglet . ;ich;dir;Schiff;S-V-D-A;30821
+29;184.66989;0.45937783;301;CHI;*CHI: aehm@o , ich geb dir mal dann zwei Brillenpinguine . ;ich;dir;Brillenpinguine;S-V-D-A;40507
+30;184.53526;0.45904294;254;CHI;*CHI: +< ja , ich zeig dir 's . ;ich;dir;es;S-V-D-A;40308
+31;184.53526;0.45904294;255;CHI;*CHI: ich zeige dir 's . ;ich;dir;es;S-V-D-A;40308
+32;184.53526;0.45904294;262;CHI;*CHI: ja , ich zeige dir 's . ;ich;dir;es;S-V-D-A;40310
+33;184.11047;0.45798627;381;CHI;*CHI: +< aehm@o , ich [/] ich  geb dir mal den Oktopus . ;ich;dir;Oktopus;S-V-D-A;41104
+34;184.08392;0.4579202;222;CHI;*CHI: ich geb ihr das da . ;ich;ihr;das;S-V-D-A;31017
+35;183.61359;0.4567502;115;CHI;*CHI: ich mache dir noch 'nen fein(e)n Erdbeersaft . ;ich;dir;Erdbeersaft;S-V-D-A;30123
+36;182.28923;0.4534558;121;CHI;*CHI: ich verkaufe dir sowas mit Lokomotive . ;ich;dir;sowas;S-V-D-A;30212
+37;182.20544;0.45324737;242;CHI;*CHI: +< da geb(e) ich dir die . ;ich;dir;die;V-S-D-A;40116
+38;182.03888;0.45283303;309;CHI;*CHI: soll ich dir das mal zeigen ? ;ich;dir;das;MV-S-D-A-V;40615
+39;182.03888;0.45283303;310;CHI;*CHI: und guck , soll ich dir das mal zeigen , wie 's zusammengehoeren muesste ? ;ich;dir;das;MV-S-D-A-V;40615
+40;181.92908;0.4525599;187;CHI;*CHI: +<  [% lacht] ich klaue dir ein [=? einen] +... ;ich;dir;ein;S-V-D-A;30819
+41;181.65146;0.4518693;308;CHI;*CHI: +< aber ich hab dir dies hier gemacht . ;ich;dir;dies;S-AV-D-A-V;40615
+42;180.74432;0.44961274;26;CHI;*CHI: [- diary] und ich koche dir was !;ich;dir;was;S-V-D-A;20803
+43;179.39548;0.4462574;173;CHI;*CHI: soll ich dir was zeigen , wodrauf er passt ? ;ich;dir;was;MV-S-D-A-V;30626
+44;179.12097;0.44557455;99;CHI;*CHI: [- diary] nein [/] nein  Mama , ich habe dir schon etwas geholt .;ich;dir;etwas;S-AV-D-A-V;21123
+45;178.83345;0.44485933;157;CHI;*CHI: &=vocalizes ich zeige dir auch den Mondfisch . ;ich;dir;Mondfisch;S-V-D-A;30409
+46;178.7153;0.44456542;367;CHI;*CHI: ich zeig dir mal gleich Sternenkrieger . ;ich;dir;Sternenkrieger;S-V-D-A;41101
+47;178.67397;0.4444626;107;CHI;*CHI: ich mache dir all deine Sachen kap(utt) +... ;ich;dir;Sachen;S-V-D-A;30025
+48;178.50253;0.44403616;263;CHI;*CHI: +< xxx Katze , ich will dir die zeigen , guck mal , das sind die Branda+Inseln .;ich;dir;die;S-MV-D-A-V;40310
+49;178.36737;0.44369993;238;CHI;*CHI: +< ich schenke dir ein Rot . ;ich;dir;Rot;S-V-D-A;40020
+50;177.28357;0.44100392;360;CHI;*CHI: <ich zeig dir mal> [//] ich bau dir ein Flugzeug . ;ich;dir;Flugzeug;S-V-D-A;41004
+51;177.22437;0.44085664;329;CHI;*CHI: Wilhelmine muss ich dir alles tausendmal sagen . ;ich;dir;alles;MV-S-D-A-V;40809
+52;177.15744;0.44069016;401;CHI;*CHI: aeh@o , <ich sing> [//] <ich &sa> [//] ich sing dir mal was anderes . ;ich;dir;anderes;S-V-D-A;41105
+53;177.09161;0.4405264;325;CHI;*CHI: ich hol dir schon mal das Rot raus . ;ich;dir;Rot;S-V-D-A;40714
+54;176.71161;0.43958113;90;CHI;*CHI: +< ja [/] ja , ich geb ihnen zwischendrin eine Karte . ;ich;ihnen;Karte;S-V-D-A;21113
+55;176.58113;0.43925655;251;CHI;*CHI: aeh@o , ich will mal dir was sagen , Mama . ;ich;dir;was;S-MV-D-A-V;40215
+56;176.0395;0.43790922;212;CHI;*CHI: ich geb dir 's nochmal zurueck . ;ich;dir;es;S-V-D-A;31014
+57;176.0191;0.43785846;271;CHI;*CHI: ja [/] ja [/] ja [/] ja  komm mal , dann zeig ich dir sie . ;ich;dir;sie;V-S-A-D;40407
+58;175.21315;0.4358536;164;CHI;*CHI: ich druecke dir mal xx Hand . ;ich;dir;Hand;S-V-D-A;30526
+59;174.70255;0.43458346;184;CHI;*CHI: ja , die die ich dir gezeigt hab . ;ich;dir;die;A-S-D-V-AV;30818
+60;173.7066;0.432106;384;CHI;*CHI:  [% Quengellaute] du musst [///] ich rueck dir den Stuhl raus , den du dann vor dein Nachtisch stellen kannst , den Stuhl . ;ich;dir;Stuhl;S-V-D-A;41104
+61;173.61224;0.43187127;110;CHI;*CHI: ich hatt(e) dir ihn geschnappt . ;ich;dir;ihn;S-AV-D-A-V;30025
+62;173.46709;0.43151018;216;CHI;*CHI: hm@o , das hab ich [!!] dir weggenommen . ;ich;dir;das;A-AV-S-D-V;31015
+63;173.11984;0.43064636;131;CHI;*CHI: ich hab dir sowas geschenkt . ;ich;dir;sowas;S-AV-D-A-V;30215
+64;172.94586;0.4302136;247;CHI;*CHI: hm@o , ich will dir eins zeigen . ;ich;dir;eins;S-MV-D-A-V;40211
+65;172.6882;0.42957264;289;CHI;*CHI: +< xxx die Sachen , die ich dir gesagt hab und einen Kaeseladen . ;ich;dir;die;A-S-D-V-AV;40505
+66;172.13525;0.42819715;179;CHI;*CHI: ich hab dir 's bloss mal gezeigt . ;ich;dir;es;S-AV-D-A-V;30724
+67;172.13525;0.42819715;180;CHI;*CHI: ja , ich hab dir 's nochmal gezeigt . ;ich;dir;es;S-AV-D-A-V;30724
+68;172.04271;0.42796695;133;CHI;*CHI: und jetzt musst du mit deinen xx Spiel spielen , das ich dir geschenkt hab . ;ich;dir;das;A-S-D-V-AV;30215
+69;171.7023;0.42712015;104;CHI;*CHI: ich will dir noch etwas erzaehlen . ;ich;dir;etwas;S-MV-D-A-V;30024
+70;171.35985;0.42626828;240;CHI;*CHI: <hm@o , du kriegt> [//] dir leih ich den V+W+Kaefer aus und ich kriege dafuer den Raketens(ch)lepper . ;ich;dir;Käfer;S-V-D-A;40115
+71;171.30809;0.42613953;392;CHI;*CHI: haehae@o , ich geb dir die Fred+Languste wieder . ;ich;dir;Languste;S-V-D-A;41104
+72;171.21211;0.4259008;122;CHI;*CHI: und jetzt verkauf ich dir das hier erst . ;ich;dir;das;V-S-D-A;30212
+73;171.21211;0.4259008;139;CHI;*CHI: <ich &=vocalizes> [//] hier verkauf ich dir das . ;ich;dir;das;V-S-D-A;30216
+74;170.94165;0.425228;388;CHI;*CHI: <ich geb> [//] ich ueberbring [?] dir sogar zwei Karten . ;ich;dir;Karten;S-V-D-A;41104
+75;170.74922;0.4247493;232;CHI;*CHI: ich geb ihr Eule &=vocalizes , Eule g(e)rade nicht . ;ich;ihr;Eule;S-V-D-A;31112
+76;170.74306;0.42473397;393;CHI;*CHI: ich geb dir das Seepferdchen wieder . ;ich;dir;Seepferdchen;S-V-D-A;41104
+77;170.21643;0.42342395;361;CHI;*CHI: ganz schoen toll hab ich dir des [: das] gebaut . ;ich;dir;das;AV-S-D-A-V;41004
+78;170.10896;0.42315662;207;CHI;"*CHI: aber [x 3] , ja [x 3] , ich , ja , ich geb(e) ihr diesen Bär . {0x15}%snd:""030919""_1224516_1231192{0x15}";ich;ihr;Bär;S-V-D-A;30919
+79;169.78406;0.4223484;113;CHI;*CHI: ich will dir Nasenspray geben . ;ich;dir;Nasenspray;S-MV-D-A-V;30122
+80;169.76495;0.42230088;71;CHI;*CHI: weil Feuer(werk) so laut i(st) , hab ich dir dein Hoernchen gegeben . ;ich;dir;Hörnchen;AV-S-D-A-V;21017
+81;169.6386;0.42198655;16;CHI;*CHI: und ich muss dir dann die rein(sch)meissen fuer dir . ;ich;dir;die;S-MV-D-A-V;20702
+82;169.5484;0.4217622;234;CHI;*CHI: ich geb ihr Laemmchen . ;ich;ihr;Lämmchen;S-V-D-A;40018
+83;169.19931;0.42089382;192;CHI;*CHI: ah@o , was ich dir da schenke . ;ich;dir;was;A-S-D-V;30821
+84;168.82773;0.41996947;315;CHI;*CHI: soll ich dir mal ein Muster mit der Hand machen ? ;ich;dir;Muster;MV-S-D-A-V;40617
+85;168.69499;0.4196393;267;CHI;*CHI: +< ja ich [/] ich [/] ich  halt [///] ich mach ihr den Finger .;ich;ihr;Finger;S-V-D-A;40406
+86;168.56871;0.41932514;137;CHI;*CHI: jetzt verkaufe ich dir ma(l) was . ;ich;dir;was;V-S-D-A;30216
+87;168.56871;0.41932514;138;CHI;*CHI: <das is(t) da> [///] bei diesen Allee+Center verkauf ich dir was . ;ich;dir;was;V-S-D-A;30216
+88;168.25473;0.4185441;112;CHI;*CHI: ich tu dir (ei)nen+paar Steckerls auf . ;ich;dir;Stecker;S-V-D-A;30122
+89;168.06802;0.41807967;135;CHI;*CHI: das da hab ich dir empfohlen . ;ich;dir;das;A-AV-S-D-V;30216
+90;168.06802;0.41807967;136;CHI;*CHI: das hab ich dir empfohlen . ;ich;dir;das;A-AV-S-D-V;30216
+91;167.22232;0.41597593;399;CHI;*CHI: soll ich dir mal meinen [/] meinen  hm@o Namen fuer das Schiff sagen ? ;ich;dir;Namen;MV-S-D-A-V;41105
+92;166.9031;0.41518185;102;CHI;*CHI: nein [x x] , ich ha(b)e dir ganz viel Schokolade in Mund geschoben . ;ich;dir;Schokolade;S-AV-D-A-V;21129
+93;166.5127;0.41421068;375;CHI;*CHI: ich mach ihr 's mal so . ;ich;ihr;es;S-V-D-A;41103
+94;166.38937;0.41390392;217;CHI;*CHI: das hab ich dir auch weggeschnappt . ;ich;dir;das;A-AV-S-D-V;31015
+95;166.38226;0.41388622;176;CHI;*CHI: ich will dir noch die Geschichte von Schiff erzaehlen . ;ich;dir;Geschichte;S-MV-D-A-V;30720
+96;166.12671;0.4132505;380;CHI;*CHI: aeh@o , ich kann dir den Zitteraal geben . ;ich;dir;Zitteraal;S-MV-D-A-V;41104
+97;165.93068;0.41276288;250;CHI;*CHI: das macht mir so Spass , puzzlen . ;das;mir;Spaß;S-V-D-A;40215
+98;165.56702;0.41185826;386;CHI;*CHI: nee@o [/] nee@o , <eine [/] eine  goldene> [//] nee@o , 'n symbolischer Gewinn naemlich , soll ich den dir sagen ? ;ich;dir;den;MV-S-A-D-V;41104
+99;165.33527;0.41128176;174;CHI;*CHI: ja , ich zeige dir 's gleich . ;ich;dir;es;S-V-A-D;30626
+100;165.33527;0.41128176;188;CHI;*CHI: ich zeig 's dir gleich . ;ich;dir;es;S-V-A-D;30819

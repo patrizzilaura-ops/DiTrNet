@@ -1,0 +1,101 @@
+Rank;Node_strength;Node_strength_normalised;ID;Speaker;Utterance;Subject;DO;AO;Argument order;File
+1;1352.238;0.46985337;297;VAT;+< ich geb dir das mal , ja ? ;ich;dir;das;S-V-D-A;20113
+2;1345.0037;0.4673397;2874;MUT;Wilhelmine , ich geb dir mal was , was du angucken kannst , du kannst mal ein Buch angucken , und zwar +... ;ich;dir;was;S-V-D-A;41105
+3;1342.6038;0.46650583;2405;MUT;vielleicht geb ich dir doch was anderes zum Spielen . ;ich;dir;was;V-S-D-A;40020
+4;1326.6764;0.46097165;596;VAT;okay@o , dann mach ich dir das nachher . ;ich;dir;das;V-S-D-A;20308
+5;1321.842;0.45929188;90;VAT;ja , ich mach dir gleich was zu trinken , augenblick@o . ;ich;dir;was;S-V-D-A;20009
+6;1321.842;0.45929188;91;VAT;+< ich mach dir gleich was . ;ich;dir;was;S-V-D-A;20009
+7;1321.842;0.45929188;92;VAT;ich mach dir gleich was zu trinken , warte ab . ;ich;dir;was;S-V-D-A;20009
+8;1321.842;0.45929188;93;VAT;nee@o Leo , lass mal noch stehen , ich mach dir gleich noch was . ;ich;dir;was;S-V-D-A;20009
+9;1321.842;0.45929188;94;VAT;ich mach dir gleich noch was , hm@o . ;ich;dir;was;S-V-D-A;20009
+10;1319.442;0.45845798;95;VAT;ja , okay@o , dann mach ich dir was . ;ich;dir;was;V-S-D-A;20009
+11;1319.442;0.45845798;508;MUT;oh@o Leo , jetzt mach ich dir noch was , jetzt weiss ich , was du kriegst . ;ich;dir;was;V-S-D-A;20223
+12;1318.2922;0.45805845;1576;MEC;+< ja , ich hol dir das gleich , das liegt oben auf 'm Schrank , Leo . ;ich;dir;das;S-V-D-A;20919
+13;1317.4165;0.45775416;481;MUT;pass auf , ich zeig dir das nochmal ! ;ich;dir;das;S-V-D-A;20221
+14;1317.4165;0.45775416;523;MUT;+< pass auf , ich zeig dir das ma(l) , wie das fliegt . ;ich;dir;das;S-V-D-A;20225
+15;1317.4165;0.45775416;2552;MUT;ich zeig dir das mal gleich , dann kannst es auch machen . ;ich;dir;das;S-V-D-A;40408
+16;1317.2192;0.45768562;348;MEC;das Polizei+Auto passt nich(t) unter 'm Zug durch , ich sag dir das . ;ich;dir;das;S-V-D-A;20126
+17;1317.2192;0.45768562;1343;MUT;ich sag dir besser das vom Fasching . ;ich;dir;das;S-V-D-A;20808
+18;1316.1409;0.45731094;2620;MUT;Leo , du musst vorsichtig sein mit den Scheren , wenn du nicht aufpasst , dann kann ich dir die nich(t) geben . ;ich;dir;die;MV-S-D-A-V;40615
+19;1315.0164;0.4569202;1963;MUT;dann zeig ich dir das ma(l) mit der Kuller . ;ich;dir;das;V-S-D-A;30027
+20;1311.6165;0.45573887;524;MUT;darf ich dir das nich(t) ma(l) kurz zeigen ? ;ich;dir;das;MV-S-D-A-V;20225
+21;1311.058;0.45554483;407;MUT;und ich hol dir mal noch was zu trinken . ;ich;dir;was;S-V-D-A;20208
+22;1311.058;0.45554483;537;MUT;du machst das aber eigentlich schon ziemlich gut , Leo , ich hol dir nochmal was zu trinken dazu , du hast heute noch nicht soviel getrunken . ;ich;dir;was;S-V-D-A;20228
+23;1311.058;0.45554483;1480;VAT;ja , ich hol dir was , du , ich hol dir was . ;ich;dir;was;S-V-D-A;20900
+24;1311.058;0.45554483;1481;VAT;ja , ich hol dir was , du , ich hol dir was . ;ich;dir;was;S-V-D-A;20900
+25;1311.058;0.45554483;2634;MUT;du machst aber erstmal was an deine Fuesse , ich hol dir mal was . ;ich;dir;was;S-V-D-A;40617
+26;1311.058;0.45554483;2829;MUT;aber ich hol dir was zu trinken . ;ich;dir;was;S-V-D-A;41102
+27;1311.058;0.45554483;2839;MUT;weisste was , ich hol dir mal was , was xxx kann , Leo . ;ich;dir;was;S-V-D-A;41103
+28;1311.058;0.45554483;2840;MUT;Wilhelmine , ich hol dir mal was zum Ausraeumen , warte mal . ;ich;dir;was;S-V-D-A;41103
+29;1310.1821;0.4552405;484;MUT;guck ma(l) Leo , ich zeig dir ma(l) was ! ;ich;dir;was;S-V-D-A;20221
+30;1310.1821;0.4552405;1676;MEC;xxx ich zeig dir mal was , komm ma(l) +... ;ich;dir;was;S-V-D-A;21010
+31;1309.9849;0.45517194;832;MUT;ich sag dir was viel tolleres als ausmachen , ich sage dir Traubenzucker . ;ich;dir;was;S-V-D-A;20425
+32;1308.658;0.4547109;166;VAT;na_gut@o , dann hol ich dir mal was . ;ich;dir;was;V-S-D-A;20023
+33;1308.658;0.4547109;1309;VAT;dann hol ich dir kurz was , mal . ;ich;dir;was;V-S-D-A;20802
+34;1307.7822;0.45440662;1255;MUT;ho@o , jetzt zeig ich dir mal was . ;ich;dir;was;V-S-D-A;20725
+35;1307.585;0.45433807;395;MUT;+< also Leo , dann sag ich dir was . ;ich;dir;was;V-S-D-A;20207
+36;1306.2834;0.45388585;82;VAT;ach@o ja , <du kriegst> [///] ich bring dir das zu Trinken raus . ;ich;dir;das;S-V-D-A;20009
+37;1306.2834;0.45388585;295;VAT;Leo , ich bring dir das gleich . ;ich;dir;das;S-V-D-A;20113
+38;1306.2834;0.45388585;296;VAT;+< ja , ich bring dir das gleich . ;ich;dir;das;S-V-D-A;20113
+39;1305.2579;0.4535295;183;VAT;soll ich dir noch was zu trinken holen ?;ich;dir;was;MV-S-D-A-V;20027
+40;1305.2579;0.4535295;1307;VAT;soll ich dir mal was zu Trinken holen , Spatz ? ;ich;dir;was;MV-S-D-A-V;20802
+41;1305.2579;0.4535295;1308;VAT;soll ich dir noch was zu trinken holen ? ;ich;dir;was;MV-S-D-A-V;20802
+42;1305.2579;0.4535295;1381;VAT;+< soll ich dir mal noch was zu trinken holen ? ;ich;dir;was;MV-S-D-A-V;20809
+43;1305.2579;0.4535295;1382;VAT;ja , aeh@o , soll ich dir noch was zu trinken holen ? ;ich;dir;was;MV-S-D-A-V;20809
+44;1304.3822;0.45322523;1479;VAT;darf ich dir was zeigen ? ;ich;dir;was;MV-S-D-A-V;20900
+45;1304.1848;0.45315665;110;MUT;und soll ich dir was sagen , das Auto transportiert sogar Schokolade . ;ich;dir;was;MV-S-D-A-V;20015
+46;1304.1848;0.45315665;1012;MUT;du , soll ich dir mal was sagen ? ;ich;dir;was;MV-S-D-A-V;20528
+47;1303.8834;0.45305192;293;VAT;dann , ja , dann setz dich schon mal rein , dann bring ich dir das gleich , hm@o ? ;ich;dir;das;V-S-D-A;20113
+48;1303.8834;0.45305192;294;VAT;geh mal rein , dann kannst du noch kurz spielen , und dann bring ich dir das . ;ich;dir;das;V-S-D-A;20113
+49;1296.8037;0.45059198;2855;MUT;+< oh@o Valentinchen , was kann ich dir denn geben , damit du dich (ei)n+bisschen freust , guck mal . ;ich;dir;was;A-MV-S-D-V;41104
+50;1296.6492;0.45053828;1049;VAT;dann bring ich dir was , bleib mal hier , hm@o . ;ich;dir;was;V-S-D-A;20614
+51;1294.4703;0.4497812;2442;MUT;jetzt will ich dir mal was erzaehlen , mein Lieber . ;ich;dir;was;MV-S-D-A-V;40118
+52;1293.2491;0.44935688;618;VAT;soll ich dir noch was bringen ? ;ich;dir;was;MV-S-D-A-V;20313
+53;1293.2491;0.44935688;710;MEC;kann ich dir noch was bringen Osterhase ? ;ich;dir;was;MV-S-D-A-V;20405
+54;1291.0038;0.44857672;947;MUT;was geb ich dir dann zum Essen ? ;ich;dir;was;A-V-S-D;20516
+55;1291.0038;0.44857672;2381;MUT;und , Wilhelmine , was geb ich dir jetzt zum Spielen , was du nich(t) zerbeissen kannst ? ;ich;dir;was;A-V-S-D;40017
+56;1290.4037;0.4483682;2644;MUT;was hab ich dir als Rat gegeben , damit er schnell weggeht ? ;ich;dir;was;A-AV-S-D-V;40618
+57;1288.9662;0.44786873;299;VAT;ich geb dir welche . ;ich;dir;welche;S-V-D-A;20113
+58;1288.9662;0.44786873;300;VAT;moment@o [/] moment@o , ich geb dir welche , warte . ;ich;dir;welche;S-V-D-A;20113
+59;1287.9952;0.44753134;506;VAT;ja , ich hol dir die wieder hoch . ;ich;dir;die;S-V-D-A;20223
+60;1280.7996;0.4450311;44;MUT;Leo , hast du Hunger , soll ich dir etwas zum Essen machen ? ;ich;dir;etwas;V-S-D-A;20005
+61;1280.0165;0.44475904;1276;MUT;ich glaub , ich muss dir das noch einmal zeigen . ;ich;dir;das;S-MV-D-A-V;20730
+62;1280.0165;0.44475904;2505;MUT;ich kann dir das mal zeigen , was sie sich dabei gedacht haben . ;ich;dir;das;S-MV-D-A-V;40310
+63;1278.6038;0.44426817;332;MUT;nich(t) , dass ich dir schon [//] morgen schon wieder was neues geben muss . ;ich;dir;was;S-D-A-V-MV;20124
+64;1277.1246;0.44375423;1816;VAT;+< okay@o , ich geb s(i)e dir wieder . ;ich;dir;sie;S-V-A-D;21107
+65;1277.0929;0.4437432;2432;MUT;und dann geb(e) ich dir auch noch gleich eine . ;ich;dir;eine;V-S-D-A;40116
+66;1276.7257;0.44361562;1880;MUT;kann ich dir was helfen , Vater ? ;ich;dir;was;MV-S-D-A-V;21119
+67;1276.2422;0.4434476;51;MUT;ich werde dir jetzt auch was damit machen . ;ich;dir;was;S-AV-D-A-V;20005
+68;1275.0764;0.44304255;1962;MUT;das mach ich dir jetz(t) nich(t) noch . ;ich;dir;das;A-V-S-D;30027
+69;1274.8081;0.4429493;270;MUT;+< Leo , ich brauch das doch , ich geb dir was anderes . ;ich;dir;was;S-V-D-A;20110
+70;1274.3894;0.44280383;999;VAT;ich pack dir da noch was xxx . ;ich;dir;was;S-V-D-A;20527
+71;1273.8052;0.44260082;620;VAT;au@o , gibst du mir das mal ? ;du;mir;das;V-S-D-A;20313
+72;1273.8052;0.44260082;824;MEC;+< gibst du mir das ?;du;mir;das;V-S-D-A;20424
+73;1273.8052;0.44260082;1155;MEC;gibst du mir mal das xxx . ;du;mir;das;V-S-D-A;20703
+74;1273.8052;0.44260082;1930;VAT;Leo+Hase , gibst du mir das kurz ? ;du;mir;das;V-S-D-A;21129
+75;1273.8052;0.44260082;1931;VAT;nee@o , gibst du mir das mal ? ;du;mir;das;V-S-D-A;21129
+76;1273.8052;0.44260082;2714;MUT;gibst du mir das ? ;du;mir;das;V-S-D-A;40811
+77;1273.658;0.44254968;96;VAT;oh@o , Leo , ich glaub , ich muss dir mal was holen fuer deine Nase , hm@o ? ;ich;dir;was;S-MV-D-A-V;20009
+78;1273.6421;0.44254416;528;VAT;was soll ich dir machen , Schiff [% MA] mit Anker ? ;ich;dir;was;A-MV-S-D-V;20225
+79;1272.7822;0.4422454;1476;VAT;+< ja , pass doch mal auf , ich wollte dir gerad(e) was zeigen . ;ich;dir;was;S-MV-D-A-V;20900
+80;1272.7822;0.4422454;1477;VAT;ich wollte dir bloss mal was zeigen vorher . ;ich;dir;was;S-MV-D-A-V;20900
+81;1272.7822;0.4422454;1478;VAT;ich wollte dir was zeigen . ;ich;dir;was;S-MV-D-A-V;20900
+82;1272.7822;0.4422454;2419;MUT;xx , ich wollt dir noch was zeigen , warte ma(l) . ;ich;dir;was;S-MV-D-A-V;40115
+83;1271.6191;0.44184124;1287;MUT;ich hab dir das schon (ei)n+paar Mal gesagt , dass ich das mit der Knete nich(t) mag so . ;ich;dir;das;S-AV-D-A-V;20800
+84;1270.4053;0.44141948;621;VAT;willst du mir das geben ? ;du;mir;das;MV-S-D-A-V;20313
+85;1270.0923;0.44131073;2529;MUT;das kann ich dir mal g(e)rade holen , da siehst du schon mal ein+paar Bilder von da drin . ;ich;dir;das;A-MV-S-D-V;40312
+86;1269.9968;0.44127756;97;VAT;dann bring ich dir noch was mit . ;ich;dir;was;V-S-D-A;20009
+87;1269.8535;0.44122776;165;VAT;ich stell dir mal was zu trinken hierhin , hm@o , das kannste dann in Ruhe trinken da . ;ich;dir;was;S-V-D-A;20023
+88;1269.8535;0.44122776;182;VAT;oh@o xxx , ich stell dir mal was dahin , oder ? ;ich;dir;was;S-V-D-A;20027
+89;1269.2164;0.4410064;2551;MUT;das kann ich dir mal gleich zeigen , ich wollte eh nochmal kurz in den Computer reingucken . ;ich;dir;das;A-MV-S-D-V;40408
+90;1269.1326;0.44097728;2822;MUT;ah@o , da mach ich dir noch (ei)n+paar lose , damit du dich nich(t) wieder beschwerst , dass das so schwer abgeht . ;ich;dir;ein;V-S-D-A;41101
+91;1269.1326;0.44097728;2836;MUT;na_gut@o , dann mach ich dir ein . ;ich;dir;ein;V-S-D-A;41103
+92;1269.0192;0.44093785;1227;VAT;das koennt ich dir auch sagen . ;ich;dir;das;A-MV-S-D-V;20719
+93;1269.0192;0.44093785;1259;VAT;das kann ich dir sagen . ;ich;dir;das;A-MV-S-D-V;20726
+94;1269.0192;0.44093785;2164;MUT;das kann ich dir doch nicht sagen . ;ich;dir;das;A-MV-S-D-V;30624
+95;1267.3411;0.4403548;997;MUT;die hab ich dir gegeben , du kleiner Witzbold . ;ich;dir;die;A-AV-S-D-V;20527
+96;1266.8748;0.44019276;420;VAT;soll ich dir 'n anderes holen ? ;ich;dir;anderes;MV-S-D-A-V;20210
+97;1265.6685;0.43977362;775;MUT;der war echt nass , jetzt geb ich dir einen , pass auf . ;ich;dir;einen;V-S-D-A;20416
+98;1264.1285;0.43923855;1867;MUT;vielleicht zeigt sie dir das auch . ;sie;dir;das;V-S-D-A;21118
+99;1263.2192;0.43892258;602;MUT;das sag ich dir . ;ich;dir;das;A-V-S-D;20311
+100;1263.2192;0.43892258;616;VAT;das sag ich dir , du . ;ich;dir;das;A-V-S-D;20313

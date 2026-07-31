@@ -1,0 +1,101 @@
+Rank;Node_strength;Node_strength_normalised;ID;Speaker;Utterance;Subject;DO;AO;Argument order;File
+1;266.42804;0.09257402;1766;MEC;hast ihr 'n Halsbonbon raufgegeben ? ;[2s];ihr;Halsbonbon;AV-D-A-V;21029
+2;362.50598;0.12595761;1671;MUT;gib den mal der Mechthild rueber , Leo . ;[2s:imp];Mechthild;den;V-A-D;21009
+3;403.1618;0.14008401;638;VAT;kannst derweil mal dem Seepferdchen Schuppen malen , Leo . ;[2s];Seepferdchen;Schuppen;MV-D-A-V;20315
+4;413.26715;0.14359526;517;VAT;+< sollen den Schiffen den Weg weisen . ;;Schiff;Schiff;MV-D-A-V;20224
+5;434.90286;0.15111288;2581;MUT;und knoepfst trotzdem der Vivien 'n Lutscher ab ? ;[2s];Vivien;Lutscher;V-D-A;40504
+6;456.01685;0.15844922;2125;MUT;schon unten , nich(t) so aeh@o sehr druecken , Leo , sonst piek [//] aeh@o piekst ihr 'n Hals ab . ;[2s];ihr;Hals;V-D-A;30527
+7;466.58316;0.16212063;2797;MUT;ja , wenn Duplo xxx is(t) , dann kannste du ja Wilhelmine dein Duplo schenken . ;[2s];Wilhelmine;Duplo;MV-S-D-A-V;41005
+8;467.4861;0.16243437;2259;VAT;oder uns einen vorzujammern , wieviel Hunger du haettest . ;;uns;einen;D-A-V;30819
+9;482.39658;0.1676152;2688;MUT;oder will dem eine besondere Bedeutung beimessen . ;;dem;Bedeutung;MV-D-A-V;40809
+10;492.03815;0.1709653;1203;MEC;muessen gerade der Katze Ohren verpassen . ;;Katze;Ohr;MV-D-A-V;20716
+11;494.3709;0.17177585;2490;MUT;und dann hat er die Zeit genutzt , um Knirps+Schwein Kunststuecke beizubringen . ;;Schwein;Kunststücke;D-A-V;40216
+12;497.26;0.17277971;2192;MUT;hey@o , wenn das gut wird , dann kannste 's morgen der Gundula vielleicht ma(l) mitbringen . ;[2s];Gundula;es;MV-S-A-D-V;30720
+13;497.3783;0.1728208;2558;MUT;muss mal gerad(e) Wilhelmine noch 'ne frische Windel machen . ;[1s];Wilhelmine;Windel;MV-D-A-V;40409
+14;506.32928;0.17593095;2858;MUT;oh@o , da wird 's den Jungs hier vom Max+Planck aber die Ohren wegreissen . ;es;Jungs;Ohr;AV-S-D-A-V;41104
+15;511.13315;0.17760012;152;MUT;gibst den der Swantje , den Schnuller ? ;[2s];Swantja;den;V-A-D;20022
+16;525.3328;0.182534;2064;MUT;und is(t) das Buch toll , magst es auch mal der Wilhelmine zeigen ? ;[2s];Wilhelmine;es;MV-A-D-V;30408
+17;529.7198;0.1840583;1672;MUT;wie war 's denn bei der Augenaerztin , hast es Mechthild schon mal (ei)n+bisschen erzaehlt ? ;[2s];Mechthild;es;AV-A-D-V;21009
+18;531.61536;0.18471694;2434;MUT;+< +, dann hat einem der Gegner ein+bisschen womoeglich die Tour vermasselt , oder ? ;Gegner;einem;Tour;AV-D-S-A-V;40116
+19;544.6149;0.18923382;1362;MUT;Leo , die Geschichte musst der Mechthild mal einfach zu+Ende erzaehlen . ;[2s];Mechthild;Geschichte;A-MV-S-D-V;20808
+20;549.7742;0.19102646;58;MUT;zieh mal Leo seine schicken neuen Hausschuhe an , hm@o ? ;;Leo;Hausschuh;V-D-A;20005
+21;555.66547;0.19307348;2293;MUT;na_gut@o , hast es Schlange dann gleich gesagt , hae@o . ;[2s];Schlange;es;AV-A-D-V;30919
+22;556.27527;0.19328536;653;MUT;oh@o , zeig mal der Mechthild den Raeucherangellachs . ;[2s:imp];Mechthild;Räucherangellachs;V-D-A;20321
+23;559.3173;0.19434236;2227;MUT;+< xxx der Wilhelmine <was drueber> [//] was zum anziehen noch kurz holen . ;;Wilhelmine;was;D-A-V;30724
+24;559.57385;0.1944315;21;MUT;oh@o und jetzt liest die Mama Zaza eine Gutenachtgeschichte vor . ;Mama;Zaza;Geschichte;V-S-D-A;11126
+25;564.2434;0.196054;1951;MUT;guck , da is(t) unsere Maus # und jetz(t) kannste der einfach das Kleid anziehen . ;[2s];der;Kleid;MV-D-A-V;30026
+26;570.48804;0.19822378;2449;MUT;und werf ihn der Wilhelmine zurueck . ;[2s:imp];Wilhelmine;ihn;V-A-D;40118
+27;571.57153;0.19860025;2279;MUT;ja , holste mir auch nochmal meinen Schlappen darueber , der liegt dadrueben beim Bahnhof . ;[2s];mir;Schlappe;V-S-D-A;30915
+28;574.634;0.19966434;1361;MUT;mal der Mechthild mal 'n Mond , 'n grossen , hm@o ? ;[2s:imp];Mechthild;Mond;V-D-A;20808
+29;576.4291;0.20028807;1513;MUT;gib mal , der Mechthild , die Bauanleitung zurueck fuer das Flugzeug , Leo , sonst kann s(i)e das doch nich(t) . ;[2s:imp];Mechthild;Bauanleitung;V-D-A;20906
+30;578.4796;0.20100056;541;MUT;Sonne auch Kuss geben ? ;;Sonne;Kuss;D-A-V;20228
+31;579.5301;0.20136556;2463;MUT;ich glaube , Karlsson wollte Frau+Bock einen Schreck einjagen . ;Karlsson;Bock;Schreck;S-MV-D-A-V;40212
+32;580.3664;0.20165615;714;MUT;<schieb des> [/] schieb des  Thermometer der Eule mal in 'n Po , Leo . ;[2s:imp];Eule;Thermometer;V-A-D;20405
+33;580.5623;0.20172423;1555;VAT;setz dem Hahn das Bein mal wieder dran . ;[2s:imp];Hahn;Bein;V-D-A;20916
+34;581.0591;0.20189683;942;VAT;Leo hat naemlich dem Piloten nur Ruehrei gegoennt . ;Leo;Piloten;Rührei;S-AV-D-A-V;20514
+35;583.3498;0.20269278;1403;VAT;Schaf hat Gans einen Brief geschrieben ? ;Schaf;Gans;Brief;S-AV-D-A-V;20814
+36;587.05585;0.20398049;2289;MUT;+< als meinem Sohn die zwanzigste Suessigkeit des Tages zu geben . ;;Sohn;Süssigkeit;D-A-V;30918
+37;589.2181;0.20473179;2302;MUT;+< Leo , reichste mir mal da diese [/] diese  Box runter mit deinen Taschentuechern ? ;[2s];mir;Box;V-D-A;31012
+38;593.6788;0.2062817;1037;MUT;und der Elefant , [% atmet tief ein] zieht den Bauch ein , haelt die Luft an und schnell streift <die &Krawatt> [//] die Giraffe ihm die Hose ihm wieder drueber . ;Giraffe;ihm;Hose;V-S-D-A;20613
+39;594.531;0.20657784;1514;MUT;dann heb ihn mal hoch und zeig ihn Mechthild . ;[2s:imp];Mechthild;ihn;V-A-D;20906
+40;598.1866;0.20784801;894;MUT;nimm den Loeffel und schaufel es ihm mal hier drauf . ;[2s:imp];ihm;es;V-A-D;20502
+41;602.74097;0.2094305;415;MUT;+< www Leo was ueberziehen . ;;Leo;was;S-D-A-V;20209
+42;607.6845;0.2111482;2048;MUT;+< hm@o , der bringen wir einen Blumenstrauss vorbei . ;wir;der;Blumenstrauss;D-V-S-A;30407
+43;612.0162;0.2126533;1042;MEC;hm@o , jetzt muss das Schweinchen dem Schaffner die Fahrkarte zeigen . ;Schwein;Schaffner;Fahrkarte;MV-S-D-A-V;20613
+44;612.21326;0.21272177;1556;VAT;ja , dann bau dem Hund mal 'ne Hundehuette ! ;[2s:imp];Hund;Hundehütte;V-D-A;20916
+45;612.21326;0.21272177;1557;VAT;bau dem Hund ma(l) 'ne Hundehuette , du , hm@o . ;[2s:imp];Hund;Hundehütte;V-D-A;20916
+46;612.21326;0.21272177;1558;VAT;bau dem Hund ma(l) 'ne kleine Hundehuette . ;[2s:imp];Hund;Hundehütte;V-D-A;20916
+47;612.7702;0.21291529;1957;MUT;xxx der Maus ma(l) was anderes anziehen ? ;;Maus;was;D-A-V;30026
+48;616.1421;0.21408689;799;MEC;du , ich glaube , das Schaf , das Eichhoernchen , die Gans und all die ander(e)n Tiere , die wollen den [//] der Kuh mal 'n Besuch abstatten , Leo . ;die;Kuh;Besuch;S-MV-D-A-V;20419
+49;616.3572;0.21416163;2213;MUT;was hast der Gundula denn heute auf 'm Weg zum Spielplatz alles erzaehlt ? ;[2s];Gundula;was;A-AV-S-D-V;30722
+50;617.76025;0.21464916;2196;MUT;+< kannst ihr alle Knochen mit brechen . ;[2s];ihr;Knochen;MV-D-A-V;30720
+51;618.4521;0.21488954;929;VAT;aber du hast dem Papa gestern die Champignons weggegessen . ;du;Papa;Champignon;S-AV-D-A-V;20510
+52;618.5228;0.21491411;645;MUT;ein Arbeiter nimmt die alten Ziegel vom Dach und schmeisst sie seinen Kollegen runter . ;Arbeiter;Kollegen;Kollege;S-V-D-A;20319
+53;620.6902;0.21566719;2229;MUT; [% schmunzelt] Wilhelmine muessen wir heute mal noch die Zehennaegel schneiden . ;wir;Wilhelmine;Zehennagel;D-MV-S-A-V;30724
+54;622.13025;0.21616757;1895;MEC;und hast du dem I+C+E+Aal auch Fenster gemalt ? ;du;Aal;Fenster;AV-S-D-A-V;21122
+55;623.5524;0.21666172;2395;MUT;das is(t) wirklich ein huebscher Spitzer , den dir da die Swantje noch dazugeschenkt hat . ;Swantje;dir;den;A-D-S-V-AV;40019
+56;628.4575;0.21836606;2764;MUT; [% kichert] aber , was soll ich dir sagen , er rappelt sich wieder auf , kommt aus dem Wasser rausgeplatscht , platsch@o [/] platsch@o [/] platsch@o [/] platsch@o  und versetzt seinem Gegner einen gekonnten Kinnhaken , bong@o . ;er;Gegner;Kinnhaken;V-D-A;40911
+57;634.48193;0.22045933;2067;MEC;du hast die doch dann Mike+Tomasello alle erklaert , oder ? ;du;Mike+Tomasello;die;A-AV-S-D-V;30409
+58;637.87476;0.2216382;1192;MEC;fressen die den Maeusen den Speck weg ? ;die;Mäusen;Speck;V-S-D-A;20712
+59;646.598;0.22466922;2377;MUT;oh@o Wilhelmine+Biene , muessen ihr eine kleine Abwechslung bieten , hae@o ? ;[1p];ihr;Abwechslung;MV-D-A-V;40016
+60;646.9018;0.22477478;2151;MUT;genau , erklaer mal kurz der Oma den Unterschied zwischen einem Fisch und einem Wal . ;[2s:imp];Oma;Unterschied;V-D-A;30622
+61;648.03424;0.22516826;333;MUT;hm@o , musst sie hinlegen und streicheln und ihnen ein Gute+Nacht+Lied singen . ;[2s];ihnen;Lied;MV-D-A-V;20124
+62;650.4831;0.22601914;1971;MEC;so Leo , und willst ihm noch viele Gruesse bestellen , Papa ? ;[2s];ihm;Gruesse;MV-S-D-A-V;30028
+63;650.6133;0.22606438;1670;MUT;bring den mal der Mechthild . ;[2s:imp];Mechthild;den;V-A-D;21009
+64;651.25574;0.2262876;2483;MUT;was+fuer+(ei)n Duplo wollen wir denn der Wilhelmine oder willst du denn der Wilhelmine denn schenken ? ;du;Wilhelmine;Duplo;A-MV-S-D-V;40215
+65;653.68335;0.22713111;2219;MUT;hast es ihm vorgesungen ? ;[2s];ihm;es;AV-A-D-V;30723
+66;658.4344;0.22878192;1777;MUT;na@o , wer war Putel@c , Leo , sag 's mal der Mechthild . ;[2s:imp];Mechthild;es;V-A-D;21030
+67;658.6316;0.22885045;1465;MUT;zeig 's mal der Mechthild . ;[2s:imp];Mechthild;es;V-A-D;20829
+68;658.6316;0.22885045;1733;MUT;zeig 's mal der Mechthild . ;[2s:imp];Mechthild;es;V-A-D;21023
+69;660.3545;0.2294491;2656;MUT;hm@o , genau , deshalb hat man den Tieren einen Sender umgehaengt . ;man;Tier;Sender;AV-S-D-A-V;40713
+70;660.6895;0.2295655;637;VAT;ich muss da noch dem Reinigungstrupp die Tuer aufschliessen . ;ich;Reinigungstrupp;Tür;S-MV-D-A-V;20315
+71;660.7769;0.22959587;2050;MUT;haeltst es ihr ein+bisschen vorne hin . ;[2s];ihr;es;V-A-D;30407
+72;662.0957;0.2300541;984;MUT;reich 's der ma(l) rueber ! ;[2s:imp];der;es;V-A-D;20524
+73;663.8045;0.23064785;1414;MUT;+< oh@o , zeig mal der Swantje dein tolles Lego+Flugzeug , was du gebastelt hast , Leo . ;[2s:imp];Swantje;Flugzeug;V-D-A;20815
+74;664.4424;0.23086949;1984;MUT;+< jetzt zieh erstmal der Maus fertig den Mantel an und die Stiefel . ;[2s:imp];Maus;Mantel;V-D-A;30121
+75;666.8475;0.23170517;2343;MUT;ah@o ja okay@o , dann lasst 's euch mal schmecken , ihr Schnecken . ;[3p:imp];euch;es;MV-A-D-V;31110
+76;667.98645;0.23210092;1079;MUT;ich glaube , die Reparaturwerkstatt gibt einem den immer wieder zurueck , Leo . ;Reparaturwerkstatt;einem;den;S-V-D-A;20620
+77;669.116;0.2324934;876;MUT;ja , du musst es <dem Schaf> [/] dem Schaf  vorlesen . ;du;Schaf;es;S-MV-A-D-V;20500
+78;670.29944;0.2329046;981;VAT;willst der Mama auch noch einen geben ? ;[2s];Mama;einen;MV-D-A-V;20523
+79;670.9799;0.23314103;131;MUT;streck deiner Mama nich(t) die Zunge raus ! ;[2s:imp];Mama;Zunge;V-D-A;20020
+80;671.70447;0.23339279;1987;MUT;wer schon so toll Gurke schneiden kann wie du und schaelen kann , der kann doch wohl einer Maus einen kleinen Anzug anziehen , oder ? ;der;Maus;Anzug;S-MV-D-A-V;30121
+81;672.22577;0.23357393;229;MUT;oh@o , guck ma(l) , da 's 'ne Nuss fuer Eichi , magst die ma(l) Eichi geben ? ;[2s];Eichi;die;V-A-D;20103
+82;672.3851;0.23362929;1813;MUT;dann gib das Auto Mechthild , damit sie einsteigen kann . ;[2s:imp];Mechthild;Auto;V-A-D;21106
+83;674.4607;0.23435049;735;MEC;nee@o , komm du musst dem Schaf jetzt noch 'ne [//] 'n Halstuch umbinden , weil das nich(t) mehr sprechen kann . ;du;Schaf;Halstuch;S-V-D-A;20405
+84;676.05786;0.23490544;1196;MEC;muessen wir dem Schaf gleich 'n Fiebermittel verabreichen . ;wir;Schaf;Fiebermittel;MV-S-D-A-V;20712
+85;677.33563;0.23534942;2669;MUT;muss es ihr gleich wieder wegnehmen . ;[1s];ihr;es;MV-A-D-V;40715
+86;678.0763;0.23560677;2708;MUT;sag mal , kann ich euch 'n Moment alleine lassen , damit ich Wilhelmine einen neuen Geruch zufuegen kann ? ;ich;Wilhelmine;Geruch;S-D-A-V-MV;40810
+87;678.7544;0.23584239;2211;MUT;ein Greifling , gib 's mal der Wilhelmine , guck mal . ;[2s:imp];Wilhelmine;es;V-A-D;30721
+88;679.0267;0.235937;2261;MUT;erzaehlste der auch immer so lustige Geschichten ? ;[2s];der;Geschichte;V-S-D-A;30820
+89;679.53503;0.23611364;1376;MUT;kannst du kein(e)s davon mal der Vivien ausleihen ? ;du;Vivien;keines;MV-S-A-D-V;20808
+90;679.5839;0.23613063;2704;SWA;genau und dann macht er das auch und er ueberredet alle Tiere , ihm ihr Spielzeug zu ueberlassen . ;;ihm;Spielzeug;D-A-V;40810
+91;680.0717;0.23630011;1700;MEC;bring Mama die Decke mal hin . ;[2s:imp];Mama;Decke;V-D-A;21016
+92;680.7636;0.23654051;2244;MUT;Leo , zeig der Mechthild doch mal das schicke neue Auto , was du von Swantje geschenkt gekriegt hast . ;[2s:imp];Mechthild;Auto;V-D-A;30818
+93;680.98566;0.23661767;1900;MEC;hast ihm Augen gemalt ? ;[2s];ihm;Auge;AV-D-A-V;21122
+94;682.40936;0.23711236;1854;MUT;und wer bringt das Essen den beiden grossen Muscheln da ? ;wer;Muschel;Essen;S-V-A-D;21113
+95;684.2207;0.23774174;891;MUT;servierst du 's Ernie , bitte ? ;du;Ernie;es;V-S-A-D;20502
+96;685.1223;0.238055;146;SWA;der tankt # den Leuten Benzin in 's Auto . ;der;Leute;Benzin;S-V-D-A;20022
+97;685.4534;0.23817006;195;MEC;hat du dem Eichhoernchen Fell gemalt ? ;du;Eichhörnchen;Fell;AV-S-D-A-V;20028
+98;685.7048;0.2382574;107;MUT;goenn dem Schweinchen doch auch mal 'n Vergnuegen ! ;[2s:imp];Schwein;Vergnügen;V-D-A;20014
+99;686.13257;0.23840603;893;MUT;ich glaube , wir koennen Ernie den zweiten Gang servieren . ;wir;Ernie;Gang;S-MV-D-A-V;20502
+100;686.70496;0.23860492;1631;MUT;gib 's der Mechthild , gib der Mechthild die Kassette . ;[2s:imp];Mechthild;Kassette;V-D-A;21002

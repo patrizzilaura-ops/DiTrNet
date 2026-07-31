@@ -1,0 +1,333 @@
+"""
+hdbscan.py
+==========
+Runs HDBSCAN clustering on each of the four "network_layer" child networks
+(n1, n2, n3, n4), as an alternative to the Leiden community detection in
+run_community_detection.py.
+
+Method
+------
+  - HDBSCAN works on distances, not similarities, so each exemplar-similarity
+    matrix (values in [0, 1], higher = more similar) is converted to a
+    distance matrix as `distance = 1 - similarity` (higher similarity ->
+    smaller distance).
+  - sklearn.cluster.HDBSCAN is run with metric="precomputed" directly on
+    that distance matrix.
+  - min_cluster_size=10 (mirrors the >=10-exemplar threshold used for the
+    Leiden community summaries). min_samples is set explicitly to 2
+    (sklearn's default sets min_samples = min_cluster_size, which was found
+    to be too strict here and left 3 of the 4 layers with zero clusters).
+  - Points that HDBSCAN doesn't assign to any cluster are labelled "noise"
+    (cluster = -1) and are reported separately, not folded into a cluster.
+
+Output (per layer, written into ./<layer>/HDBSCAN/)
+  <layer>_exemplars_by_cluster.csv        – every exemplar (like leo.csv) + "Cluster" column (1-indexed, "Noise" for -1), sorted by cluster
+  <layer>_cluster_summary.csv             – per-cluster size, avg. membership probability, most frequent feature per slot
+  <layer>_hdbscan_edge_weight_boxplot.png – intra-cluster edge-weight distributions vs. full network
+  <layer>_hdbscan_network_visualization.png – network layout coloured by cluster
+"""
+
+import os
+from collections import Counter
+
+import numpy as np
+import pandas as pd
+import matplotlib
+matplotlib.use("Agg")  # non-interactive backend for saving files
+import matplotlib.pyplot as plt
+import matplotlib.cm as cm
+from matplotlib.collections import LineCollection
+from matplotlib.lines import Line2D
+import networkx as nx
+from sklearn.cluster import HDBSCAN
+
+ANALYSES_DIR = os.path.dirname(os.path.abspath(__file__))
+NET_DEV_DIR  = os.path.dirname(ANALYSES_DIR)
+GEN_DIR      = os.path.join(NET_DEV_DIR, "generating_networks")
+CHI_DIR      = os.path.dirname(NET_DEV_DIR)
+DITRNET_DIR  = os.path.dirname(os.path.dirname(CHI_DIR))
+FULL_NETWORK_PATH = os.path.join(DITRNET_DIR, "generating_network", "exemplar_network_chi.npy")
+
+LAYERS = ["n1", "n2", "n3", "n4"]
+FEATURE_SLOTS = ["Subject", "Verb", "DO", "AO", "Argument order"]
+MIN_CLUSTER_SIZE = 10
+MIN_SAMPLES = 2
+
+# Shared y-axis scale across all four boxplots (edge weights are similarity
+# scores in [0, 1]).
+Y_MIN, Y_MAX = 0.0, 1.0
+
+
+def load_layer_network(layer: str):
+    layer_gen_dir = os.path.join(GEN_DIR, layer)
+    matrix = np.load(os.path.join(layer_gen_dir, "exemplar_network.npy"))
+    meta = pd.read_csv(os.path.join(layer_gen_dir, "exemplar_metadata.csv"), sep=";", dtype=str)
+    return matrix, meta
+
+
+def run_hdbscan(matrix: np.ndarray) -> np.ndarray:
+    """Converts similarity -> distance (1 - similarity) and clusters with HDBSCAN.
+
+    Returns labels array: -1 = noise, 0..k-1 = cluster ids (sklearn convention).
+    """
+    n = matrix.shape[0]
+    distance = 1.0 - matrix
+    np.fill_diagonal(distance, 0.0)
+    distance = np.clip(distance, 0.0, None)
+
+    clusterer = HDBSCAN(metric="precomputed", min_cluster_size=MIN_CLUSTER_SIZE, min_samples=MIN_SAMPLES)
+    labels = clusterer.fit_predict(distance)
+    return labels, clusterer
+
+
+def most_frequent_value(values: list) -> tuple[str, int]:
+    """Returns (most_frequent_value, count), ignoring blank/empty entries."""
+    cleaned = [v.strip() for v in values if isinstance(v, str) and v.strip()]
+    if not cleaned:
+        return "", 0
+    counter = Counter(cleaned)
+    value, count = counter.most_common(1)[0]
+    return value, count
+
+
+def upper_triangle_values(matrix: np.ndarray, idx: np.ndarray | None = None) -> np.ndarray:
+    sub = matrix if idx is None else matrix[np.ix_(idx, idx)]
+    n = sub.shape[0]
+    ii, jj = np.triu_indices(n, k=1)
+    return sub[ii, jj]
+
+
+def build_cluster_summary(meta: pd.DataFrame, labels: np.ndarray, clusterer: HDBSCAN) -> pd.DataFrame:
+    n_noise = int(np.sum(labels == -1))
+    cluster_ids = sorted(c for c in set(labels) if c != -1)
+
+    rows = []
+    for cid in cluster_ids:
+        idx = np.where(labels == cid)[0]
+        size = len(idx)
+        # sklearn's HDBSCAN doesn't expose cluster_persistence_; use the mean
+        # per-point membership probability instead (1.0 = solidly in the
+        # cluster's core, lower = closer to the cluster's boundary/noise).
+        avg_probability = float(np.mean(clusterer.probabilities_[idx]))
+
+        row = {
+            "Cluster": cid + 1,  # 1-indexed for readability
+            "Size": size,
+            "Avg_Membership_Probability": round(avg_probability, 6),
+        }
+        for feat in FEATURE_SLOTS:
+            values = meta.iloc[idx][feat].tolist()
+            top_value, top_count = most_frequent_value(values)
+            pct = (top_count / size * 100) if size else 0.0
+            feat_key = feat.replace(" ", "")
+            row[f"Most_frequent_{feat_key}"] = top_value
+            row[f"{feat_key}_count"] = top_count
+            row[f"{feat_key}_pct"] = round(pct, 1)
+        rows.append(row)
+
+    # Append a "Noise" row so outlier count stays visible without treating it as a cluster.
+    if n_noise > 0:
+        idx = np.where(labels == -1)[0]
+        row = {"Cluster": "Noise", "Size": n_noise, "Avg_Membership_Probability": ""}
+        for feat in FEATURE_SLOTS:
+            values = meta.iloc[idx][feat].tolist()
+            top_value, top_count = most_frequent_value(values)
+            pct = (top_count / n_noise * 100) if n_noise else 0.0
+            feat_key = feat.replace(" ", "")
+            row[f"Most_frequent_{feat_key}"] = top_value
+            row[f"{feat_key}_count"] = top_count
+            row[f"{feat_key}_pct"] = round(pct, 1)
+        rows.append(row)
+
+    return pd.DataFrame(rows)
+
+
+def plot_edge_weight_boxplot(layer: str, matrix: np.ndarray, labels: np.ndarray,
+                              full_network_values: np.ndarray, n_full: int, out_dir: str) -> None:
+    cluster_ids = sorted(c for c in set(labels) if c != -1)
+
+    box_data, box_labels = [], []
+    for cid in cluster_ids:
+        idx = np.where(labels == cid)[0]
+        box_data.append(upper_triangle_values(matrix, idx))
+        box_labels.append(f"Cluster {cid + 1}\n(n={len(idx)})")
+
+    n_noise = int(np.sum(labels == -1))
+    if n_noise > 0:
+        idx = np.where(labels == -1)[0]
+        box_data.append(upper_triangle_values(matrix, idx))
+        box_labels.append(f"Noise\n(n={n_noise})")
+
+    box_data.append(full_network_values)
+    box_labels.append(f"Full network\n(all exemplars, n={n_full})")
+
+    fig, ax = plt.subplots(figsize=(2.2 * len(box_data) + 2, 6))
+    bp = ax.boxplot(box_data, tick_labels=box_labels, patch_artist=True, showfliers=True)
+
+    colors = plt.cm.tab10(np.linspace(0, 1, len(cluster_ids)))
+    for i, patch in enumerate(bp["boxes"][:len(cluster_ids)]):
+        patch.set_facecolor(colors[i])
+        patch.set_alpha(0.7)
+    if n_noise > 0:
+        bp["boxes"][len(cluster_ids)].set_facecolor("darkgrey")
+        bp["boxes"][len(cluster_ids)].set_alpha(0.7)
+    bp["boxes"][-1].set_facecolor("lightgrey")
+    bp["boxes"][-1].set_alpha(0.9)
+
+    ax.set_ylim(Y_MIN, Y_MAX)
+    ax.set_ylabel("Edge weight (similarity score)", fontsize=12)
+    ax.set_title(
+        f"Intra-cluster edge weight distribution (HDBSCAN) — Child ({layer})\n"
+        f"vs. full combined network (all layers)",
+        fontsize=13,
+    )
+    ax.grid(axis="y", alpha=0.3)
+    plt.setp(ax.get_xticklabels(), fontsize=9)
+    plt.tight_layout()
+
+    out_path = os.path.join(out_dir, f"{layer}_hdbscan_edge_weight_boxplot.png")
+    fig.savefig(out_path, dpi=150)
+    plt.close(fig)
+    print(f"  -> {out_path}")
+
+
+def plot_network_by_cluster(layer: str, matrix: np.ndarray, ids: list, labels: np.ndarray, out_dir: str) -> None:
+    n_nodes = matrix.shape[0]
+    mat = matrix.copy()
+    np.fill_diagonal(mat, 0.0)
+
+    G = nx.Graph()
+    for idx, node_id in enumerate(ids):
+        G.add_node(node_id)
+
+    rows, cols = np.triu_indices(n_nodes, k=1)
+    weights = mat[rows, cols]
+    keep = weights > 0
+    kept_rows, kept_cols, kept_weights = rows[keep], cols[keep], weights[keep]
+    for r, c, w in zip(kept_rows, kept_cols, kept_weights):
+        G.add_edge(ids[r], ids[c], weight=float(w))
+
+    cluster_ids = sorted(c for c in set(labels) if c != -1)
+    n_clusters = len(cluster_ids)
+    label_by_node = {node_id: int(lab) for node_id, lab in zip(ids, labels)}
+
+    # Layout-only edge weights: since the underlying graph is near-fully
+    # dense, a plain spring_layout on raw similarity weights pulls every
+    # node towards the same centre. To make clusters visually separate,
+    # boost the attraction of intra-cluster edges and suppress edges that
+    # cross clusters (or touch noise) for layout purposes only — the
+    # original weights are still used for drawing edge width/alpha below.
+    for r, c, w in zip(kept_rows, kept_cols, kept_weights):
+        u, v = ids[r], ids[c]
+        same_cluster = label_by_node[u] == label_by_node[v] and label_by_node[u] != -1
+        G[u][v]["layout_weight"] = float(w) * (4.0 if same_cluster else 0.05)
+
+    # Seed the layout with each cluster anchored to its own point on a
+    # circle (noise anchored at the centre) so spring_layout has a strong
+    # starting bias to keep same-cluster nodes grouped together.
+    rng = np.random.default_rng(42)
+    radius = max(3.0, n_clusters * 1.5)
+    anchor = {}
+    for i, cid in enumerate(cluster_ids):
+        angle = 2 * np.pi * i / max(n_clusters, 1)
+        anchor[cid] = np.array([radius * np.cos(angle), radius * np.sin(angle)])
+    anchor[-1] = np.array([0.0, 0.0])
+
+    pos_init = {node_id: anchor[int(lab)] + rng.normal(scale=0.5, size=2)
+                for node_id, lab in zip(ids, labels)}
+
+    pos = nx.spring_layout(G, pos=pos_init, weight="layout_weight",
+                            k=1.0 / np.sqrt(n_nodes), iterations=100, seed=42)
+    pos_arr = np.array([pos[node_id] for node_id in ids])
+
+    palette = plt.cm.tab10(np.linspace(0, 1, max(len(cluster_ids), 1)))
+    color_map = {cid: palette[i] for i, cid in enumerate(cluster_ids)}
+    node_colors = [color_map[c] if c != -1 else (0.6, 0.6, 0.6, 1.0) for c in labels]
+
+    fig, ax = plt.subplots(figsize=(16, 16))
+
+    segments = np.stack([pos_arr[kept_rows], pos_arr[kept_cols]], axis=1)
+    edge_lc = LineCollection(segments, colors="grey", linewidths=0.3 + kept_weights * 2.0, alpha=0.15)
+    ax.add_collection(edge_lc)
+
+    ax.scatter(pos_arr[:, 0], pos_arr[:, 1], s=40, c=node_colors,
+               linewidths=0.4, edgecolors="black", zorder=3)
+
+    legend_handles = [
+        Line2D([0], [0], marker="o", color="w", markerfacecolor=color_map[cid],
+               markeredgecolor="black", markersize=10, label=f"Cluster {cid + 1}")
+        for cid in cluster_ids
+    ]
+    if -1 in labels:
+        legend_handles.append(
+            Line2D([0], [0], marker="o", color="w", markerfacecolor=(0.6, 0.6, 0.6, 1.0),
+                   markeredgecolor="black", markersize=10, label="Noise")
+        )
+    ax.legend(handles=legend_handles, loc="upper right", fontsize=11)
+
+    ax.set_title(f"HDBSCAN clusters — Child ({layer})", fontsize=14)
+    ax.axis("off")
+    ax.autoscale()
+    fig.tight_layout()
+
+    out_path = os.path.join(out_dir, f"{layer}_hdbscan_network_visualization.png")
+    fig.savefig(out_path, dpi=180)
+    plt.close(fig)
+    print(f"  -> {out_path}")
+
+
+def process_layer(layer: str, full_network_values: np.ndarray, n_full: int) -> None:
+    print("\n" + "#" * 65)
+    print(f"# Layer '{layer}'")
+    print("#" * 65)
+
+    matrix, meta = load_layer_network(layer)
+    ids = meta["ID"].astype(str).tolist()
+
+    labels, clusterer = run_hdbscan(matrix)
+    n_clusters = len(set(labels)) - (1 if -1 in labels else 0)
+    n_noise = int(np.sum(labels == -1))
+
+    print(f"  Nodes                 : {matrix.shape[0]}")
+    print(f"  Clusters found         : {n_clusters}")
+    print(f"  Noise points           : {n_noise}")
+    print(f"  Cluster sizes          : {sorted(Counter(labels[labels != -1]).values(), reverse=True)}")
+
+    out_dir = os.path.join(ANALYSES_DIR, layer, "HDBSCAN")
+    os.makedirs(out_dir, exist_ok=True)
+
+    # ── CSV 1: every exemplar + its cluster, sorted by cluster ──
+    # Use the same 1-indexed cluster numbers (and "Noise" string for -1) as
+    # build_cluster_summary() so both CSVs are directly cross-referenceable.
+    sort_order = np.argsort(np.where(labels == -1, np.inf, labels))
+    exemplars_out = meta.iloc[sort_order].reset_index(drop=True)
+    exemplars_out["Cluster"] = [("Noise" if l == -1 else l + 1) for l in labels[sort_order]]
+    exemplars_path = os.path.join(out_dir, f"{layer}_exemplars_by_cluster.csv")
+    exemplars_out.to_csv(exemplars_path, index=False, sep=";", encoding="utf-8")
+    print(f"  -> {exemplars_path}")
+
+    # ── CSV 2: cluster summary (most frequent feature per slot) ──
+    summary_df = build_cluster_summary(meta, labels, clusterer)
+    summary_path = os.path.join(out_dir, f"{layer}_cluster_summary.csv")
+    summary_df.to_csv(summary_path, index=False, sep=";", encoding="utf-8")
+    print(f"  -> {summary_path}")
+
+    # ── Figures ──
+    plot_edge_weight_boxplot(layer, matrix, labels, full_network_values, n_full, out_dir)
+    plot_network_by_cluster(layer, matrix, ids, labels, out_dir)
+
+
+def main() -> None:
+    full_matrix = np.load(FULL_NETWORK_PATH)
+    full_network_values = upper_triangle_values(full_matrix)
+    print(f"Full combined network: {full_matrix.shape[0]} exemplars, "
+          f"{full_network_values.shape[0]} edges (upper triangle)")
+
+    for layer in LAYERS:
+        process_layer(layer, full_network_values, full_matrix.shape[0])
+
+    print("\nDone. HDBSCAN clustering complete for all four layers.")
+
+
+if __name__ == "__main__":
+    main()

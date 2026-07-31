@@ -1,1 +1,8 @@
 *.docx
+.DS_Store
+__pycache__/
+*.pyc
+
+# Large corpus vector data (12GB) - not tracked in git
+corpus_vectors/
+

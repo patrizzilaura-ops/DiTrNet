@@ -1,0 +1,101 @@
+ID;File;Speaker;Utterance;Verb;Subject;DO;AO;Argument order;network_layer
+1;20103;CHI;*CHI: gib mir ander(e)s [?] . ;geben;[imp:2s];mir;anderes;V-D-A;n1
+2;20228;CHI;*CHI: Halbmond auch Kuss geben . ;geben;;Halbmond;Kuss;D-A-V;n1
+3;20228;CHI;*CHI: Sonne auch Kuss geben . ;geben;;Sonne;Kuss;D-A-V;n1
+4;20228;CHI;*CHI: Sonne auch Kuss geben . ;geben;;Sonne;Kuss;D-A-V;n1
+5;20228;CHI;*CHI: xxx auch Sonne auch Kuss geben ja [/] ja  . ;geben;;Sonne;Kuss;D-A-V;n1
+6;20300;CHI;*CHI: [- diary] Elefant Loeffel geben .;geben;;Elefant;Löffel;D-A-V;n1
+7;20305;CHI;*CHI: Lea Geburtstagskuchen backen [=? machen] . ;backen;;Lea;Geburtstagskuchen;D-A-V;n1
+8;20419;CHI;*CHI: ja [/] ja  Eichi [% MA] gibt Kuh Nuss . ;geben;Eichi;Kuh;Nuss;S-V-D-A;n1
+9;20516;CHI;*CHI: [- diary] der macht uns Abendessen , der Papa .;machen;der;uns;Abendessen;S-V-D-A;n1
+10;20603;CHI;*CHI: [- diary] du hast dem Billi was gegeben !;geben;du;Billi;was;S-AV-D-A-V;n1
+11;20615;CHI;*CHI: [- diary] du willst , dass Papa dir Schokolade gibt .;geben;Papa;dir;Schokolade;S-D-A-V;n1
+12;20617;CHI;*CHI: [- diary] den V+W+Kaefer habe ich Vivien gegeben .;geben;ich;Vivien;Käfer;A-AV-S-D-V;n1
+13;20620;CHI;*CHI: [- diary] eine Muenchener Strassenbahn # die hat dir Billi geschenkt .;schenken;Billi;dir;die;A-AV-D-S-V;n1
+14;20624;CHI;*CHI: <ich [% MA]> [/] ich [% MA]  Osterhase eine neue Windel anziehen . ;anziehen;ich;Osterhase;Windel;D-A-V;n1
+15;20626;CHI;*CHI: hat [% MA] ihn Billi weggenommen . ;wegnehmen;[3s];Billi;ihn;AV-A-D-V;n1
+16;20702;CHI;*CHI: und ich muss dir dann die rein(sch)meissen fuer dir . ;reinschmeißen;ich;dir;die;S-MV-D-A-V;n1
+17;20702;CHI;*CHI: und [/] und [/] und [/] und  Osterhase gibt Eule mal Ruhe . ;geben;Osterhase;Eule;Ruhe;S-V-D-A;n1
+18;20702;CHI;*CHI: und Osterhase gibt Eule mal Ruhe . ;geben;Osterhase;Eule;Ruhe;S-V-D-A;n1
+19;20711;CHI;*CHI: [- diary] das hat Papa dir gekauft .;kaufen;Papa;dir;das;A-AV-S-D-V;n1
+20;20719;CHI;*CHI: [- diary] du willst keine gelbe Trambahn , weil die dir Mama nicht gekauft .;kaufen;Mama;dir;die;A-D-S-V;n1
+21;20722;CHI;*CHI: [- diary] gibst du mir die Wurst .;geben;du;mir;Wurst;S-V-D-A;n1
+22;20723;CHI;*CHI: xx du machst ihr Schuppen . ;machen;du;ihr;Schuppen;S-V-D-A;n1
+23;20724;CHI;*CHI: [- diary] du gibst mir die Butter .;geben;du;mir;Butter;S-V-D-A;n1
+24;20729;CHI;*CHI: wieder [% MA] die Feuerwehrauto willst du mir zeigen . ;zeigen;du;mir;Feuerwehrauto;A-MV-S-D-V;n1
+25;20801;CHI;*CHI: [- diary] mir reichst du noch eine Banane , die angeschlabbert ist .;reichen;du;mir;Banane;D-V-S-A;n1
+26;20803;CHI;*CHI: [- diary] und ich koche dir was !;kochen;ich;dir;was;S-V-D-A;n1
+27;20807;CHI;*CHI: waehlt euch irgendeine Farbe heraus . ;herauswählen;[imp:2p];euch;Farbe;V-D-A;n1
+28;20807;CHI;*CHI: gib mir mal den [/] den [/] den [/] den  +/. ;geben;[imp:2s];mir;den;V-D-A;n1
+29;20807;CHI;*CHI: gib mir mal das Ding . ;geben;[imp:2s];mir;Ding;V-D-A;n1
+30;20807;CHI;*CHI: [- diary] dann musst du mir das mal erklaeren .;erklären;du;mir;das;MV-S-D-A-V;n1
+31;20813;CHI;*CHI: Mäuse , wem sie die gleich schenken ? [+ diary];schenken;sie;wem;die;D-S-A-V;n1
+32;20819;CHI;*CHI: +< &=vocalizes Papa [/] Papa  hat mir ein Karte geschickt . ;schicken;Papa;mir;Karte;S-AV-D-A-V;n1
+33;20824;CHI;*CHI: ja , du [% MA] du gibst den beiden ganz viele Autos . ;geben;du;beiden;Autos;S-V-D-A;n1
+34;20828;CHI;*CHI: [- diary] Mama schmiert dir gerade ein Brot .;schmieren;Mama;dir;Brot;S-V-D-A;n1
+35;20829;CHI;*CHI: gib mir das Schinken . [+ diary];geben;[imp:2s];mir;Schinken;V-D-A;n1
+36;20829;CHI;*CHI: [- diary] du schiebst mich das in den Mund .;schieben;du;mich;das;S-V-D-A;n1
+37;20900;CHI;*CHI: ja [/] ja [/] ja , du gibst den auch einen . ;geben;du;den;einen;S-V-D-A;n1
+38;20900;CHI;*CHI: +< du gibst der auch einen . ;geben;du;der;Decke;S-V-D-A;n1
+39;20903;CHI;*CHI: [- diary] der Nikolaus hat mir ein Buch mitgebracht .;mitbringen;Nikolaus;mir;Buch;S-AV-D-A-V;n1
+40;20904;CHI;*CHI: ja , xxx <der hat mir dies gemacht> [/] der hat mir dies gemacht  . ;machen;der;mir;dies;S-AV-D-A-V;n1
+41;20909;CHI;*CHI: [- diary] gib mir das !;geben;[imp:2s];mir;das;V-D-A;n1
+42;20910;CHI;*CHI: vielleicht auch bringt dir was mit . ;mitbringen;[3s];dir;was;V-D-A;n1
+43;20912;CHI;*CHI: [- diary] gib mir auch ein Schluck Wasser .;geben;[imp:2s];mir;Schluck;V-D-A;n1
+44;20912;CHI;*CHI: [- diary] gib mir auch ein !;geben;[imp:2s];mir;ein;V-D-A;n1
+45;20913;CHI;*CHI: Auto Kindern gegeben . ;geben;;Kindern;Auto;D-A-V;n1
+46;20914;CHI;*CHI: [- diary] bei uns ist kein Kellner , der uns Essen holt .;holen;der;uns;Essen;S-D-A-V;n1
+47;20914;CHI;*CHI: [- diary] pass auf , ich erzaehl dir was , wie Zucker aus Kakao gemacht wird !;erzählen;ich;dir;was;S-V-D-A;n1
+48;20916;CHI;*CHI: ja , den Hund eine Hundehuette bauen . ;bauen;;Hund;Hundehütte;D-A-V;n1
+49;20916;CHI;*CHI: ja [% MA] , dem noch eine Pudelmuetze machen . ;machen;;dem;Pudelmütze;D-A-V;n1
+50;20918;CHI;*CHI: ich mach dem noch Zaehne . ;machen;ich;dem;Zähne;S-V-D-A;n1
+51;20920;CHI;*CHI: [- diary] ein kleines Salzstaengelchen hast du mir gegeben .;geben;du;mir;Salzstange;A-AV-S-D-V;n1
+52;20922;CHI;*CHI: [- diary] mach mir mal Licht an .;anmachen;[imp:2s];mir;Licht;V-D-A;n1
+53;20922;CHI;*CHI: [- diary] nein , einer Zahnbuerste liest man nichts vor , mit der putzt man sich .;vorlesen;man;Zahnbürste;nichts;D-V-S-A;n1
+54;20924;CHI;*CHI: da malt xx mir was . ;malen;[3s];mir;was;V-S-D-A;n1
+55;20926;CHI;*CHI: naja@o , &=vocalizes naja@o Frau+www hat mir einen Schein gegeben . ;geben;www;mir;Schein;S-AV-D-A-V;n1
+56;20926;CHI;*CHI: dir erst noch einen Kuss geben . ;geben;;dir;Kuss;D-A-V;n1
+57;20928;CHI;*CHI: [- diary] den hat dir die Oma geschenkt .;schenken;Oma;dir;den;A-AV-D-S-V;n1
+58;21000;CHI;*CHI: ja [/] ja , du [/] du  gibst den allen einen Guten+Morgen+Kuss . ;geben;du;allen;Kuss;S-V-D-A;n1
+59;21000;CHI;*CHI: aber ich muss den Lastkran Raeder machen . ;machen;ich;Lastkran;Räder;S-MV-D-A-V;n1
+60;21001;CHI;*CHI: +< ja [% MA] , je(tzt) soll ich dich deine Haare buersten . ;bürsten;ich;dich;Haare;MV-S-D-A-V;n1
+61;21002;CHI;*CHI: ja [% MA] , der Muehle ein Dach gemacht . ;machen;;Mühle;Dach;D-A-V;n1
+62;21005;CHI;*CHI: [- diary] Vivien keine Postkarte schenken , weil sie so eine in ihrem Zimmer hat .;schenken;;Vivien;Postkarte;D-A-V;n1
+63;21007;CHI;*CHI: xxx gibt Eule und Osterhase eine Spritze . ;geben;[3s];Eule;Spritze;V-D-A;n1
+64;21007;CHI;*CHI: ach@o , und dann gibst du mir eine Spritze . ;geben;du;mir;Spritze;V-S-D-A;n1
+65;21007;CHI;*CHI: na@o dann , geb ich ihm den grossen Kaefer+Auto . ;geben;ich;ihm;Auto;V-S-D-A;n1
+66;21008;CHI;*CHI: <Osterhase auch> [% MA] Nasenspray geben . ;geben;;Osterhase;Nasenspray;D-A-V;n1
+67;21008;CHI;"*CHI: das is(t) eine noch , die wir Peter fortschicken müssen . {0x15}%snd:""021008""_2618278_2623432{0x15}";fortschicken;wir;Peter;die;A-S-D-V-MV;n1
+68;21009;CHI;*CHI: +< und jetzt gebe ich ihnen schnelle [?] Augentropfen . ;geben;ich;ihnen;Augentropfen;V-S-D-A;n1
+69;21011;CHI;*CHI: +< nein [% MA] nein , erstmal soll ich Eule xxx eine Geschichte [% MA] vorlesen . ;vorlesen;ich;Eule;Geschichte;MV-S-D-A-V;n1
+70;21012;CHI;*CHI: [- diary] weil ich gerade Papa ein Auto ausgeliehen habe .;ausleihen;ich;Papa;Auto;S-D-A-V-AV;n1
+71;21017;CHI;*CHI: weil Feuer(werk) so laut i(st) , hab ich dir dein Hoernchen gegeben . ;geben;ich;dir;Hörnchen;AV-S-D-A-V;n1
+72;21018;CHI;*CHI: xx , oder , gib Papa noch mehr Kaffee . ;geben;[imp:2s];Papa;Kaffee;V-D-A;n1
+73;21021;CHI;*CHI: gefragt , ob mir [=? wir] Hochbett macht . ;machen;[3s];mir;Hochbett;D-A-V;n1
+74;21021;CHI;*CHI: [- diary] ich gebe was fuer Mama , was Mama mir vorlesen kann .;vorlesen;Mama;mir;was;A-S-D-V-MV;n1
+75;21022;CHI;*CHI: weil das ich Papa [% MA] schenke . ;schenken;ich;Papa;das;A-S-D-V;n1
+76;21022;CHI;*CHI: das schenk ich Papa . ;schenken;ich;Papa;das;A-V-S-D;n1
+77;21022;CHI;*CHI: &=vocalizes , na@o , und jetzt verkaufe ich noch Mechthild dies xxx . ;verkaufen;ich;Mechthild;dies;V-S-D-A;n1
+78;21022;CHI;*CHI: xxx &=vocalizes ja [/] ja , ich soll Mechthild das verkaufen . ;verkaufen;ich;Mechthild;das;S-MV-D-A-V;n1
+79;21022;CHI;*CHI: weil ich das Papa verkaufe . ;verkaufen;ich;Papa;das;S-A-D-V;n1
+80;21023;CHI;*CHI: ja [% MA] ich muss Mechthild einen Spritzer [% Spritze] in den Po geben . ;geben;ich;Mechthild;Spritzer;S-MV-D-A-V;n1
+81;21023;CHI;*CHI: [- diary] ich habe Mama den roten Pinsel gegeben .;geben;ich;Mama;Pinsel;S-AV-D-A-V;n1
+82;21024;CHI;*CHI: gebe dir das [/] das  grosse Auto . ;geben;[1s];dir;Auto;V-D-A;n1
+83;21025;CHI;*CHI: xxx ja [/] ja [/] ja , ich hab Papa ein Buch gegeben . ;geben;ich;Papa;Buch;S-AV-D-A-V;n1
+84;21028;CHI;*CHI: [- diary] Vivien , ich lese es dich kurz vor .;vorlesen;ich;dich;es;S-V-D-A;n1
+85;21101;CHI;*CHI: [- diary] ich habe Papa meine Gabel ausgeleiht .;ausleihen;ich;Papa;Gabel;S-AV-D-A-V;n1
+86;21108;CHI;*CHI: hm@o , ja [% MA] ja , ich schliess dem Tuer auf . ;aufschließen;ich;dem;Tür;S-V-D-A;n1
+87;21108;CHI;*CHI: mach dir ein Bild davon . ;machen;;dir;Bild;V-D-A;n1
+88;21112;CHI;*CHI: ich stecke [=? zeige] Mama dies Auto . ;stecken;ich;Mama;Auto;S-V-D-A;n1
+89;21113;CHI;*CHI: ja , die Helga hat mir die Bilderbuecher vorgelesen . ;vorlesen;Helga;mir;Bilderbücher;S-AV-D-A-V;n1
+90;21113;CHI;*CHI: +< ja [/] ja , ich geb ihnen zwischendrin eine Karte . ;geben;ich;ihnen;Karte;S-V-D-A;n1
+91;21113;CHI;*CHI: ja [/] ja  <ich habe Mama xxx> [//] ich gebe Mama auch eine [% MA] Karte mit ein Zug drauf . ;geben;ich;Mama;Karte;S-V-D-A;n1
+92;21113;CHI;*CHI: ich geb Mechthild noch eine Karte . ;geben;ich;Mechthild;Karte;S-V-D-A;n1
+93;21114;CHI;*CHI: xxx bringt [/] # bringt den anderen xx das Essen . ;bringen;[3s];anderen;Essen;V-D-A;n1
+94;21114;CHI;*CHI: Mama , ich geb dir auch ein Karte mit ein Cargo drauf . ;geben;ich;dir;Karte;S-V-D-A;n1
+95;21115;CHI;*CHI: [- diary] Papa , ich habe dir diese Banane hingelegt , dass du sie isst .;hinlegen;ich;dir;Banane;S-AV-D-A-V;n1
+96;21116;CHI;*CHI: [- diary] ich habe dem Schiff eine Antenne gemacht .;machen;ich;Schiff;Antenne;S-AV-D-A-V;n1
+97;21121;CHI;*CHI: mal dir was sagen . ;sagen;;dir;was;D-A-V;n1
+98;21122;CHI;*CHI: ja , ich will Mechthild ein Buch verkauf(en) +/. ;verkaufen;ich;Mechthild;Buch;S-MV-D-A-V;n1
+99;21123;CHI;*CHI: [- diary] nein [/] nein  Mama , ich habe dir schon etwas geholt .;holen;ich;dir;etwas;S-AV-D-A-V;n1
+100;21126;CHI;*CHI: ja [% MA] , <ich geb Mama vorne> [//] ich gebe Mama inzwischen die Sauce ## die ich mitgebracht habe . ;geben;ich;Mama;Sauce;S-V-D-A;n1

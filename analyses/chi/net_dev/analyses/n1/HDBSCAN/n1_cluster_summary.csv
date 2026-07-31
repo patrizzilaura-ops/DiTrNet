@@ -1,0 +1,4 @@
+Cluster;Size;Avg_Membership_Probability;Most_frequent_Subject;Subject_count;Subject_pct;Most_frequent_Verb;Verb_count;Verb_pct;Most_frequent_DO;DO_count;DO_pct;Most_frequent_AO;AO_count;AO_pct;Most_frequent_Argumentorder;Argumentorder_count;Argumentorder_pct
+1;12;0.976316;[imp:2s];9;75.0;geben;9;75.0;mir;8;66.7;anderes;1;8.3;V-D-A;12;100.0
+2;71;0.861971;ich;32;45.1;geben;33;46.5;dir;15;21.1;das;7;9.9;S-V-D-A;24;33.8
+Noise;17;;[3s];5;29.4;machen;3;17.6;mir;3;17.6;was;2;11.8;D-A-V;7;41.2

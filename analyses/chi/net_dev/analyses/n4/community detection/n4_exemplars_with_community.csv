@@ -1,0 +1,104 @@
+ID;File;Speaker;Utterance;Verb;Subject;DO;AO;Argument order;network_layer;Community
+301;40507;CHI;*CHI: aehm@o , ich geb dir mal dann zwei Brillenpinguine . ;geben;ich;dir;Brillenpinguine;S-V-D-A;n4;1
+302;40507;CHI;*CHI: aehm@o , ich gib [=? geb] dir dafuer Seepferdchen . ;geben;ich;dir;Seepferdchen;S-V-D-A;n4;1
+303;40615;CHI;*CHI: und , gib mir mal boette@o [: bitte] doe [: die] Schoere [: Schere] . ;geben;[imp:2s];mir;Schere;V-D-A;n4;3
+304;40615;CHI;*CHI: +< oder ich leih ihr fuer die Fahrt zur Sachsen+Therme dann Echse aus . ;ausleihen;ich;ihr;Echse;S-V-D-A;n4;1
+305;40615;CHI;*CHI: ob ich dann ihr den Luek+Kasten ausleihen kann ? ;ausleihen;ich;ihr;Kasten;S-D-A-V-MV;n4;1
+306;40615;CHI;*CHI: <dann darf> [//] darf ich das dann der Vivien mal ausleihen , wenn die Fahrt [///] wenn wir zum Cospudener+See fahren mit www ? ;ausleihen;ich;Vivien;das;MV-S-A-D-V;n4;1
+307;40615;CHI;*CHI: ich geb [=? gib@or] dir die Schere . ;geben;ich;dir;Schere;S-V-D-A;n4;1
+308;40615;CHI;*CHI: +< aber ich hab dir dies hier gemacht . ;machen;ich;dir;dies;S-AV-D-A-V;n4;1
+309;40615;CHI;*CHI: soll ich dir das mal zeigen ? ;zeigen;ich;dir;das;MV-S-D-A-V;n4;1
+310;40615;CHI;*CHI: und guck , soll ich dir das mal zeigen , wie 's zusammengehoeren muesste ? ;zeigen;ich;dir;das;MV-S-D-A-V;n4;1
+311;40616;CHI;*CHI: bitte@o , zieh mir die Hose hoch . ;hochziehen;[imp:2s];mir;Hose;V-D-A;n4;3
+312;40616;CHI;*CHI: ja , <zieh mir> [/] zieh mir  bitte , den Rest hoch . ;hochziehen;[imp:2s];mir;Rest;V-D-A;n4;3
+313;40616;CHI;*CHI: +< sag mir alle . ;sagen;[imp:2s];mir;alle;V-D-A;n4;3
+314;40616;CHI;*CHI: und als wir in Boltenhagen waren , <waren wir da> [//] haben wir da nich(t) zum Beispiel in [//] einen Besuch gemacht in [/] in  Luebeck und haben dir eine schoene Muetze gekauft ? ;kaufen;wir;dir;Mütze;AV-D-A-V;n4;1
+315;40617;CHI;*CHI: soll ich dir mal ein Muster mit der Hand machen ? ;machen;ich;dir;Muster;MV-S-D-A-V;n4;1
+316;40617;CHI;*CHI: +< soll ich dir mal die Lok von Adler+Star malen ? ;malen;ich;dir;Lok;MV-S-D-A-V;n4;1
+317;40617;CHI;*CHI: und www muss dir morgen das Rezept verraten . ;verraten;www;dir;Rezept;S-MV-D-A-V;n4;2
+318;40618;CHI;*CHI: hm@o , hol mir die Decke und Lobster will kurz noch was knicken . ;holen;[imp:2s];mir;Decke;V-D-A;n4;3
+319;40618;CHI;*CHI: mir ist so kalt , ich [//] du musst mir den in die Hand druecken . ;drücken;du;mir;den;S-MV-D-A-V;n4;2
+320;40712;CHI;*CHI: erklaer mir nochmal die Spielregeln von Yenga . ;erklären;[imp:2s];mir;Spielregeln;V-D-A;n4;3
+321;40713;CHI;*CHI: hm@o , sag mir all die Teile von der Robbe . ;sagen;[imp:2s];mir;Teile;V-D-A;n4;3
+322;40713;CHI;*CHI: wenn sie schreit , dann [/] dann  wird ihr jemand ploetzlich so ein Plastikteil in Mund stopfen , weil das Gummiteil weg waer . ;stopfen;jemand;ihr;Plastikteil;AV-D-S-A-V;n4;1
+323;40714;CHI;*CHI: und [/] und  der hat den das Kaninchen weggenommen . ;wegnehmen;der;dendem;Kaninchen;S-AV-D-A-V;n4;2
+324;40714;CHI;*CHI: die klaut den g(e)rad(e) den Hut . ;klauen;die;dendem;Hut;S-V-D-A;n4;1
+325;40714;CHI;*CHI: ich hol dir schon mal das Rot raus . ;rausholen;ich;dir;Rot;S-V-D-A;n4;1
+326;40715;CHI;*CHI: +< aehm@o [/] aehm@o  dann gib mir bitte@o das Hellrosa . ;geben;[imp:2s];mir;das;V-D-A;n4;3
+327;40716;CHI;*CHI: soll ich dir mal einen Puffer malen ? ;malen;ich;dir;einen;MV-S-D-A-V;n4;1
+328;40809;CHI;*CHI: +< Wilhelmine , mach mir das nich(t) kaputt .;kaputtmachen;[imp:2s];mir;das;V-D-A;n4;3
+329;40809;CHI;*CHI: Wilhelmine muss ich dir alles tausendmal sagen . ;sagen;ich;dir;alles;MV-S-D-A-V;n4;1
+330;40809;CHI;*CHI: +< ja , ich zeig Swantje mal den +/. ;zeigen;ich;Swantje;den;S-V-D-A;n4;1
+331;40810;CHI;*CHI: +< halt mir 's . ;halten;[imp:2s];mir;es;V-D-A;n4;3
+332;40811;CHI;*CHI: sie darf alles , <was sie> [//] was ich ihr erlaube . ;erlauben;ich;ihr;was;A-S-D-V;n4;1
+333;40811;CHI;*CHI: +< aehm@o , und wir haben Papa dann noch Schokolade gebracht . ;bringen;wir;Papa;Schokolade;S-AV-D-A-V;n4;2
+334;40812;CHI;*CHI: rupf mir eine Hammerhead+Seite raus , bitte@o . ;rausrupfen;[imp:2s];mir;Seite;V-D-A;n4;3
+335;40812;CHI;*CHI: aber ich will Vivien den Shopper runterbringen . ;runterbringen;ich;Vivien;Shopper;S-MV-D-A-V;n4;1
+336;40812;CHI;*CHI: soll ich 's dir mal zeigen ? ;zeigen;ich;dir;es;MV-S-A-D-V;n4;1
+337;40812;CHI;*CHI: Wilhelmine macht mir staendig die Decke ab und wenn sie es noch einmal macht , darf sie nie mehr in mein Zimmer . ;abmachen;Wilhelmine;mir;Decke;S-V-D-A;n4;1
+338;40907;CHI;*CHI: Maren , bau mir mal wieder die eine [//] die Bahnstrecke zusammen ? ;zusammenbauen;[imp:2s];mir;Bahnstrecke;V-D-A;n4;3
+339;40907;CHI;*CHI: +< und noch 'n Messer holen , dass du mir Pilze schneiden kannst . ;schneiden;du;mir;Pilze;S-D-A-V-MV;n4;2
+340;40908;CHI;*CHI: mach mir mal den Flachen ab . ;abmachen;[imp:2s];mir;Flachen;V-D-A;n4;3
+341;40908;CHI;*CHI: wenn sie 's mir anbietet , dann nehm ich 's auch . ;anbieten;sie;mir;es;S-A-D-V;n4;2
+342;40908;CHI;*CHI: wer hat mir das hier so schief gebogen ? ;biegen;wer;mir;das;S-AV-D-A-V;n4;2
+343;40908;CHI;*CHI: wer hat mir das so schief gebogen ? ;biegen;wer;mir;das;S-AV-D-A-V;n4;2
+344;40908;CHI;*CHI: wer hat mir hier die [///] wer hat mein(e)s kaputtgemacht ? ;kaputtmachen;wer;mir;meins;S-AV-D-A-V;n4;2
+345;40909;CHI;*CHI: wo is(t) das xxx jeden Fall , wo is(t) denn die Buechertasche , bring sie mir mal . ;bringen;[imp:2s];mir;sie;V-A-D;n4;3
+346;40909;CHI;*CHI: hm@o , bring mir mal bitte die Buechertasche . ;bringen;[imp:2s];mir;Büchertasche;V-D-A;n4;3
+347;40909;CHI;*CHI: +< &=vocalizes du mir 'ne kleine xxx spendierst . ;spendieren;du;mir;kleine;S-D-A-V;n4;2
+348;40909;CHI;*CHI: ich bin ungluecklicher als Wilhelmine , weil sie mir das zerrissen hat . ;zerreißen;sie;mir;das;S-D-A-V-AV;n4;2
+349;40910;CHI;*CHI: +< will dir was sagen jetz(t) . ;sagen;[1s];dir;was;MV-D-A-V;n4;2
+350;40910;CHI;*CHI:  [% lacht] zeig mir das mal . ;zeigen;[imp:2s];mir;das;V-D-A;n4;3
+351;40910;CHI;*CHI: sagen Timo un(d) ich immer , wenn wir irgendjemand (ei)ne [/] (ei)ne [/] (ei)ne komische Leberwurst auf die Schnauze hauen werden .;hauen;wir;jemand;Leberwurst;S-D-A-V-AV;n4;2
+352;40911;CHI;*CHI: Eule , gib mir mal Eule her , Wilhelmine . ;hergeben;[imp:2s];mir;Eule;V-D-A;n4;3
+353;40911;CHI;*CHI: nee@o [/] nee@o , dass wir denken , dass der uns was tut . ;tun;der;uns;was;S-D-A-V;n4;2
+354;40911;CHI;*CHI: xx ich den jetz(t) immer [///] hm@o xxx der www will uns was tun , weisst du . ;tun;www;uns;was;S-MV-D-A-V;n4;2
+355;40911;CHI;*CHI: +< wir aergern ihn darum , weil wir denken , dass er uns was tut . ;tun;er;uns;was;S-D-A-V;n4;2
+356;40911;CHI;*CHI: hm@o , ich bau ihr jetz(t) 'n kleines Gebaeude auf , was sie immer wieder kaputtmachen kann und ich bau 's ihr dann wieder auf +... ;aufbauen;ich;ihr;Gebäude;S-V-D-A;n4;1
+357;40911;CHI;*CHI: guck ma(l) da , ich zeig 's dir ma(l) . ;zeigen;ich;dir;es;S-V-A-D;n4;1
+358;40911;CHI;*CHI: ich muss jetz(t) runter , aber nur wenn sie mir dann Flugzeug gibt , xx darf sie Apfelschnitze und sonst nicht , sonst darf sie keine . ;geben;sie;mir;Flugzeug;S-D-A-V;n4;2
+359;41004;CHI;*CHI: hm@o Maren , kannst du mir mal das hier dranmachen ? ;dranmachen;du;mir;das;MV-S-D-A-V;n4;2
+360;41004;CHI;*CHI: <ich zeig dir mal> [//] ich bau dir ein Flugzeug . ;bauen;ich;dir;Flugzeug;S-V-D-A;n4;1
+361;41004;CHI;*CHI: ganz schoen toll hab ich dir des [: das] gebaut . ;bauen;ich;dir;das;AV-S-D-A-V;n4;1
+362;41004;CHI;*CHI: Maren , ich muss dir mal was fluestern xxx +/. ;flüstern;ich;dir;was;S-MV-D-A-V;n4;1
+363;41004;CHI;*CHI: die [?] kannst doch zur Strafe machen , dass Papa dir einen Punktabzug gegeben hat . ;geben;Papa;dir;Punktabzug;S-D-A-V-AV;n4;2
+364;41005;CHI;*CHI: xxx hat uns stattdessen 'ne Geschichte vorgelesen . ;vorlesen;[3s];uns;Geschichte;AV-D-A-V;n4;2
+365;41005;CHI;*CHI: ich will was , gib mir mal Tipps . ;geben;[imp:2s];mir;Tipps;V-D-A;n4;3
+366;41101;CHI;*CHI:  [% lautiert] Mama , ich zeig dir mal was gleich . ;zeigen;ich;dir;was;S-V-D-A;n4;1
+367;41101;CHI;*CHI: ich zeig dir mal gleich Sternenkrieger . ;zeigen;ich;dir;Sternenkrieger;S-V-D-A;n4;1
+368;41102;CHI;*CHI: zeig mir ihn mal . ;zeigen;[imp:2s];mir;ihn;V-D-A;n4;3
+369;41102;CHI;*CHI: zeig mir 'n ma(l) . ;zeigen;[imp:2s];mir;ihn;V-D-A;n4;3
+370;41102;CHI;*CHI: zeig mir 'n xx . ;zeigen;[imp:2s];mir;ihn;V-D-A;n4;3
+371;41102;CHI;*CHI: kannst du mir &p den Unterteil [% MA] versuchen oder xxx [% nuschelt] . ;versuchen;du;mir;Unterteil;MV-S-D-A-V;n4;2
+372;41102;CHI;*CHI: ich faedel ihr was . ;fädeln;ich;ihr;was;S-V-D-A;n4;1
+373;41102;CHI;*CHI: hm@o , ich zeig dir mal eine . ;zeigen;ich;dir;eine;S-V-D-A;n4;1
+374;41103;CHI;*CHI: Mama , kannst du mir den xx machen ? ;machen;du;mir;den;MV-S-D-A-V;n4;2
+375;41103;CHI;*CHI: ich mach ihr 's mal so . ;machen;ich;ihr;es;S-V-D-A;n4;1
+376;41104;CHI;*CHI: ja , [% seufzt] was kann [///] gib du mir mal den Zitteraal . ;geben;[imp:2s];mir;Zitteraal;V-S-D-A;n4;3
+377;41104;CHI;*CHI: +< und was gibst du mir , hast du Wasserbiber ? ;geben;du;mir;was;A-V-S-D;n4;2
+378;41104;CHI;*CHI: hm@o , und kannst du mir den [=? die] Walroesser geben ? ;geben;du;mir;Walrösser;MV-S-D-A-V;n4;2
+379;41104;CHI;*CHI: +< ich geb dir eine , ja sogar zwei . ;geben;ich;dir;eine;S-V-D-A;n4;1
+380;41104;CHI;*CHI: aeh@o , ich kann dir den Zitteraal geben . ;geben;ich;dir;Zitteraal;S-MV-D-A-V;n4;1
+381;41104;CHI;*CHI: +< aehm@o , ich [/] ich  geb dir mal den Oktopus . ;geben;ich;dir;Oktopus;S-V-D-A;n4;1
+382;41104;CHI;*CHI: ich geb dir sogar noch den Delphin . ;geben;ich;dir;Delphin;S-V-D-A;n4;1
+383;41104;CHI;*CHI: <ich geb dir> [/] ich geb dir  das Schnabeltier . ;geben;ich;dir;Schnabeltier;S-V-D-A;n4;1
+384;41104;CHI;*CHI:  [% Quengellaute] du musst [///] ich rueck dir den Stuhl raus , den du dann vor dein Nachtisch stellen kannst , den Stuhl . ;rausrücken;ich;dir;Stuhl;S-V-D-A;n4;1
+385;41104;CHI;*CHI: +< jetz(t) rueck ich dir den Oktopus jetz(t) . ;rücken;ich;dir;Oktopus;S-V-D-A;n4;1
+386;41104;CHI;*CHI: nee@o [/] nee@o , <eine [/] eine  goldene> [//] nee@o , 'n symbolischer Gewinn naemlich , soll ich den dir sagen ? ;sagen;ich;dir;den;MV-S-A-D-V;n4;1
+387;41104;CHI;*CHI: oder ich stell euch den xx Radiowecker xxx . ;stellen;ich;euch;Radiowecker;S-V-D-A;n4;1
+388;41104;CHI;*CHI: <ich geb> [//] ich ueberbring [?] dir sogar zwei Karten . ;überbringen;ich;dir;Karten;S-V-D-A;n4;1
+389;41104;CHI;*CHI: denn [: dann] nehm ich euch den Radiowecker weg . ;wegnehmen;ich;euch;Radiowecker;V-S-D-A;n4;1
+390;41104;CHI;*CHI: dann nehm ich euch den Radiowecker weg . ;wegnehmen;ich;euch;Radiowecker;V-S-D-A;n4;1
+391;41104;CHI;*CHI: +< dann werd ich euch den Radiowecker &wegneh . ;wegnehmen;ich;euch;Radiowecker;AV-S-D-A-V;n4;1
+392;41104;CHI;*CHI: haehae@o , ich geb dir die Fred+Languste wieder . ;wiedergeben;ich;dir;Languste;S-V-D-A;n4;1
+393;41104;CHI;*CHI: ich geb dir das Seepferdchen wieder . ;wiedergeben;ich;dir;Seepferdchen;S-V-D-A;n4;1
+394;41104;CHI;*CHI: ich zeig dir mal 'n Quatsch+Schild . ;zeigen;ich;dir;Schild;S-V-D-A;n4;1
+395;41105;CHI;*CHI: +< du hast mir den ganzen Luek +/. ;haben;du;mir;Lük;S-V-D-A;n4;2
+396;41105;CHI;*CHI: hm@o ja , du musst es aber mir machen . ;machen;du;mir;es;S-MV-A-D-V;n4;2
+397;41105;CHI;*CHI: +< <du hast mir> [/] du hast mir  den ganzen Luek versaut , Wilhelmine . ;versauen;du;mir;Lük;S-AV-D-A-V;n4;2
+398;41105;CHI;*CHI: +< du hast mir den ganzen Luek versaut . ;versauen;du;mir;Lük;S-AV-D-A-V;n4;2
+399;41105;CHI;*CHI: soll ich dir mal meinen [/] meinen  hm@o Namen fuer das Schiff sagen ? ;sagen;ich;dir;Namen;MV-S-D-A-V;n4;1
+400;41105;CHI;*CHI: +< hab ich so rumgeknickt [/] rumgeknickt [/] rumgeknickt  und es dann zum Schluss www [% Maedchenname] geschenkt . ;schenken;ich;www;es;S-AV-A-D-V;n4;1
+401;41105;CHI;*CHI: aeh@o , <ich sing> [//] <ich &sa> [//] ich sing dir mal was anderes . ;singen;ich;dir;anderes;S-V-D-A;n4;1
+402;41105;CHI;*CHI: hm@o , guck mal , das is(t) 'n Dampfrennauto , aeh@o nee@o , ich zeig dir mal was , was wir mal fuer Wilhelmine machen koennten . ;zeigen;ich;dir;was;S-V-D-A;n4;1
+403;41105;CHI;*CHI: +< sie hat den ganzen Luek mir versaut . ;versauen;sie;mir;Lük;S-AV-A-D-V;n4;2

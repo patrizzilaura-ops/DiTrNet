@@ -1,0 +1,101 @@
+ID;File;Speaker;Utterance;Verb;Subject;DO;AO;Argument order;network_layer;Cluster
+102;21129;CHI;*CHI: nein [x x] , ich ha(b)e dir ganz viel Schokolade in Mund geschoben . ;schieben;ich;dir;Schokolade;S-AV-D-A-V;n2;1
+106;30025;CHI;*CHI: nee@o [% MA] , ich mach es dir kaputt . ;kaputtmachen;ich;dir;es;S-V-A-D;n2;1
+114;30122;CHI;*CHI: der besteht , ich sag es dir , aus Holz . ;sagen;ich;dir;es;S-V-A-D;n2;1
+110;30025;CHI;*CHI: ich hatt(e) dir ihn geschnappt . ;schnappen;ich;dir;ihn;S-AV-D-A-V;n2;1
+116;30124;CHI;*CHI: aber ich habe dir frische Bonbons gekauft . ;kaufen;ich;dir;Bonbons;S-AV-D-A-V;n2;1
+117;30125;CHI;*CHI: ich gebe den dir ab . ;abgeben;ich;dir;den;S-V-A-D;n2;1
+131;30215;CHI;*CHI: ich hab dir sowas geschenkt . ;schenken;ich;dir;sowas;S-AV-D-A-V;n2;1
+178;30723;CHI;*CHI: ich hab ihn das nur gezeigt , wie 's geht . ;zeigen;ich;ihn;das;S-AV-D-A-V;n2;1
+174;30626;CHI;*CHI: ja , ich zeige dir 's gleich . ;zeigen;ich;dir;es;S-V-A-D;n2;1
+180;30724;CHI;*CHI: ja , ich hab dir 's nochmal gezeigt . ;zeigen;ich;dir;es;S-AV-D-A-V;n2;1
+183;30818;CHI;*CHI: ich hab dir 's abgegeben . ;abgeben;ich;dir;es;S-AV-D-A-V;n2;1
+188;30819;CHI;*CHI: ich zeig 's dir gleich . ;zeigen;ich;dir;es;S-V-A-D;n2;1
+179;30724;CHI;*CHI: ich hab dir 's bloss mal gezeigt . ;zeigen;ich;dir;es;S-AV-D-A-V;n2;1
+125;30213;CHI;*CHI: hm@o , ich geb dir blau . ;geben;ich;dir;blau;S-V-D-A;n2;2
+121;30212;CHI;*CHI: ich verkaufe dir sowas mit Lokomotive . ;verkaufen;ich;dir;sowas;S-V-D-A;n2;2
+112;30122;CHI;*CHI: ich tu dir (ei)nen+paar Steckerls auf . ;auftun;ich;dir;Stecker;S-V-D-A;n2;2
+126;30214;CHI;*CHI: dann geb ich dir 'nen Blauen . ;geben;ich;dir;Blauen;S-V-D-A;n2;2
+151;30408;CHI;*CHI: ich gebe dir eine Spritze . ;geben;ich;dir;Spritze;S-V-D-A;n2;2
+156;30409;CHI;"*CHI: sonst kann ich dir gar nichts [: nichts] mehr überrichten . {0x15}%snd:""030409""_540405_547615{0x15}";überrichten;ich;dir;nichts;MV-S-D-A-V;n2;2
+157;30409;CHI;*CHI: &=vocalizes ich zeige dir auch den Mondfisch . ;zeigen;ich;dir;Mondfisch;S-V-D-A;n2;2
+164;30526;CHI;*CHI: ich druecke dir mal xx Hand . ;drücken;ich;dir;Hand;S-V-D-A;n2;2
+148;30407;CHI;*CHI: ich gebe dir von meinem Proviant was ab . ;abgeben;ich;dir;was;S-V-D-A;n2;2
+134;30216;CHI;*CHI: +< und der Verkaeufer gibt dir Geld , Mama . ;geben;Verkäufer;dir;Geld;S-V-D-A;n2;2
+133;30215;CHI;*CHI: und jetzt musst du mit deinen xx Spiel spielen , das ich dir geschenkt hab . ;schenken;ich;dir;das;A-S-D-V-AV;n2;2
+152;30408;CHI;*CHI: da , ich gebe dir eine Spritze . ;geben;ich;dir;Spritze;S-V-D-A;n2;2
+173;30626;CHI;*CHI: soll ich dir was zeigen , wodrauf er passt ? ;zeigen;ich;dir;was;MV-S-D-A-V;n2;2
+129;30215;CHI;*CHI: ich geb dir 'nen Kuss . ;geben;ich;dir;Kuss;S-V-D-A;n2;2
+124;30213;CHI;*CHI: ich [% MA] geb dir rot . ;geben;ich;dir;rot;S-V-D-A;n2;2
+119;30212;CHI;*CHI: und [//] so und jetzt verkauf ich die und ich gebe dir einen+bisschen Geld . ;geben;ich;dir;Geld;S-V-D-A;n2;2
+123;30213;CHI;*CHI: xxx und ich bau dir [//] mir die noch gemuetlicher . ;bauen;ich;dir;die;S-V-D-A;n2;2
+107;30025;CHI;*CHI: ich mache dir all deine Sachen kap(utt) +... ;kaputtmachen;ich;dir;Sachen;S-V-D-A;n2;2
+115;30123;CHI;*CHI: ich mache dir noch 'nen fein(e)n Erdbeersaft . ;machen;ich;dir;Erdbeersaft;S-V-D-A;n2;2
+197;30821;CHI;*CHI: ich zeig Piglet irgendwas . ;zeigen;ich;Piglet;irgendwas;S-V-D-A;n2;2
+196;30821;CHI;*CHI: ja , ich zeig Piglet jetz(t) 'ne Faehre , # Piglet . ;zeigen;ich;Piglet;Fähre;S-V-D-A;n2;2
+195;30821;CHI;*CHI: ich zeig Piglet was . ;zeigen;ich;Piglet;was;S-V-D-A;n2;2
+184;30818;CHI;*CHI: ja , die die ich dir gezeigt hab . ;zeigen;ich;dir;die;A-S-D-V-AV;n2;2
+193;30821;CHI;*CHI: ich zeig dir was . ;zeigen;ich;dir;was;S-V-D-A;n2;2
+194;30821;CHI;*CHI: hm@o , ich zeig dir noch ein Schiff , Piglet . ;zeigen;ich;dir;Schiff;S-V-D-A;n2;2
+191;30820;CHI;*CHI: ich zeig Piglet die Jagdhoerner . ;zeigen;ich;Piglet;Jagdhörner;S-V-D-A;n2;2
+192;30821;CHI;*CHI: ah@o , was ich dir da schenke . ;schenken;ich;dir;was;A-S-D-V;n2;2
+187;30819;CHI;*CHI: +<  [% lacht] ich klaue dir ein [=? einen] +... ;klauen;ich;dir;ein;S-V-D-A;n2;2
+199;30916;CHI;*CHI: ja [/] ja , ich schenk dir das doch . ;schenken;ich;dir;das;S-V-D-A;n2;2
+143;30310;CHI;*CHI: <ich werfe den der Ente in den &T> [//] ich [/] ich [/] ich  hab den der Ente in den Teich gelegt . ;legen;ich;Ente;den;S-AV-A-D-V;n2;Noise
+141;30309;CHI;*CHI: <jetzt bau ich der Gans noch> [//] jetz(t) bau ich den Schwein noch 'n Gehege . ;bauen;ich;Schwein;Gehege;V-S-D-A;n2;Noise
+137;30216;CHI;*CHI: jetzt verkaufe ich dir ma(l) was . ;verkaufen;ich;dir;was;V-S-D-A;n2;Noise
+138;30216;CHI;*CHI: <das is(t) da> [///] bei diesen Allee+Center verkauf ich dir was . ;verkaufen;ich;dir;was;V-S-D-A;n2;Noise
+139;30216;CHI;*CHI: <ich &=vocalizes> [//] hier verkauf ich dir das . ;verkaufen;ich;dir;das;V-S-D-A;n2;Noise
+135;30216;CHI;*CHI: das da hab ich dir empfohlen . ;empfehlen;ich;dir;das;A-AV-S-D-V;n2;Noise
+132;30215;CHI;*CHI: dann wenn ich [///] hm@o [/] hm@o  so [/] so  ein Spiel habe ich dir geschenkt und das habe ich ausgepackt . ;schenken;ich;dir;Spiel;A-AV-S-D-V;n2;Noise
+130;30215;CHI;*CHI: Giraffe will ich auch 'n [///] der Giraffe mach ich Gesellschaft fuer das Kamel . ;machen;ich;Giraffe;Gesellschaft;D-V-S-A;n2;Noise
+127;30214;CHI;*CHI: hm@o , eff@o , das hab ich der Mama gekauft . ;kaufen;ich;Mama;das;A-AV-S-D-V;n2;Noise
+128;30215;CHI;*CHI: den Fisch bau ich 'n grosses Aquarium . ;bauen;ich;Fisch;Aquarium;D-V-S-A;n2;Noise
+120;30212;CHI;*CHI: und jetzt geb ich dir das +... ;geben;ich;dir;das;V-S-D-A;n2;Noise
+118;30212;CHI;*CHI: +< und stell es dir auf 'n Teller . ;stellen;[1s];dir;es;V-A-D;n2;Noise
+122;30212;CHI;*CHI: und jetzt verkauf ich dir das hier erst . ;verkaufen;ich;dir;das;V-S-D-A;n2;Noise
+113;30122;CHI;*CHI: ich will dir Nasenspray geben . ;geben;ich;dir;Nasenspray;S-MV-D-A-V;n2;Noise
+140;30216;CHI;*CHI: und dann zeig ich ihr das Bild . ;zeigen;ich;ihr;Bild;V-S-D-A;n2;Noise
+111;30027;CHI;*CHI: das hat mir die Charlotte geschenkt . ;schenken;Charlotte;mir;das;A-AV-D-S-V;n2;Noise
+109;30025;CHI;*CHI: ich habe den Weisshai ein griebnenen [: geriebenen] Apfel gemacht . ;machen;ich;Weißhai;Apfel;S-AV-D-A-V;n2;Noise
+101;21127;CHI;*CHI: ja , ich hab Mechthild meine Limonade gegeben . ;geben;ich;Mechthild;Limonade;S-AV-D-A-V;n2;Noise
+104;30024;CHI;*CHI: ich will dir noch etwas erzaehlen . ;erzählen;ich;dir;etwas;S-MV-D-A-V;n2;Noise
+103;21129;CHI;*CHI: +< dir soviel Schokolade in Mund geschoben . ;schieben;;dir;Schokolade;D-A-V;n2;Noise
+105;30025;CHI;*CHI: mache dir gleich es wieder kaputt . ;kaputtmachen;[1s];dir;es;V-D-A;n2;Noise
+108;30025;CHI;*CHI: aber die Vivien kann ich die Apfelschalen kaputtmachen . ;kaputtmachen;ich;Vivien;Apfelschalen;D-MV-S-A-V;n2;Noise
+163;30526;CHI;*CHI:  [% lacht] , mal mir das mal aus , guck hier . ;ausmalen;[imp:2s];mir;das;V-D-A;n2;Noise
+162;30508;CHI;*CHI: ich hab eine Karte Billi ausgeliehen . ;ausleihen;ich;Billi;Karte;S-AV-A-D-V;n2;Noise
+161;30507;CHI;*CHI: hm@o , Herrn+www [% Name] hat das schon gesagt , <weil ich> [//] <weil er das [% MA]> [//] weil ich das schon Herrn+www [% Name] schon erzaehlt g(e)rade [% MA] erzaehlte . ;erzählen;ich;www;das;S-A-D-V;n2;Noise
+160;30507;CHI;*CHI: ja , ich hab <das &Ta> [//] der Kathrin das Essen erzaehlt , was wir eingenommen haben . ;erzählen;ich;Kathrin;Essen;S-AV-D-A-V;n2;Noise
+158;30410;CHI;*CHI: mir macht das nich(t) Spass . ;machen;das;mir;das;D-V-S-A;n2;Noise
+159;30506;CHI;*CHI: verrat mir das . ;verraten;[imp:2s];mir;das;V-D-A;n2;Noise
+154;30409;CHI;*CHI: hm@o , das liest du mir . ;lesen;du;mir;das;A-V-S-D;n2;Noise
+155;30409;CHI;*CHI: nee@o , ich will , dass du mir eine vorliest . ;vorlesen;du;mir;eine;S-D-A-V;n2;Noise
+150;30407;CHI;*CHI: ich wollte dir bloss mal eine Streckenfuehrung zeigen . ;zeigen;ich;dir;Streckenführung;S-MV-D-A-V;n2;Noise
+149;30407;CHI;*CHI: +< ich wollte dir 'ne Karte von Australien schicken . ;schicken;ich;dir;Karte;S-MV-D-A-V;n2;Noise
+153;30408;CHI;*CHI: der Katze gebe ich zum Beispiel eine . ;geben;ich;Katze;eine;D-V-S-A;n2;Noise
+142;30310;CHI;*CHI: <jetz(t) is(t) das> [//] jetz(t) geben die Leute das Geld dem Kassierer . ;geben;Leute;Kassierer;Geld;V-S-A-D;n2;Noise
+144;30311;CHI;*CHI: und der hat mir 'ne schicke teure Strassenbahn geschenkt . ;schenken;der;mir;Straßenbahn;S-AV-D-A-V;n2;Noise
+145;30311;CHI;*CHI: +< ich bau der Wilhelmine jetzt 'n Turm . ;bauen;ich;Wilhelmine;Turm;S-V-D-A;n2;Noise
+146;30311;CHI;*CHI: <ich hab den> [/] <ich hab den> [//] ich wollte den dir rueberschieben . ;rüberschieben;ich;dir;den;S-MV-A-D-V;n2;Noise
+147;30313;CHI;*CHI: ich singe dir noch einmal das Elefantenlied vor . ;vorsingen;ich;dir;Elefantenlied;S-V-D-A;n2;Noise
+136;30216;CHI;*CHI: das hab ich dir empfohlen . ;empfehlen;ich;dir;das;A-AV-S-D-V;n2;Noise
+176;30720;CHI;*CHI: ich will dir noch die Geschichte von Schiff erzaehlen . ;erzählen;ich;dir;Geschichte;S-MV-D-A-V;n2;Noise
+177;30720;CHI;*CHI: <der Papa> [//] als ich Milchreis gegessen hab , da hat der Papa mir auch noch Zucker draufgetan [% MA] . ;drauftun;Papa;mir;Zucker;AV-S-D-A-V;n2;Noise
+168;30528;CHI;*CHI: was hat dir Papa noch aus Holland erzaehlt , Leo ? ;erzählen;Papa;dir;was;A-AV-D-S-V;n2;Noise
+169;30623;CHI;*CHI: kannst du 's mir nich(t) erklaeren ? ;erklären;du;mir;es;MV-S-A-D-V;n2;Noise
+170;30625;CHI;*CHI: aeh@o , die Gundula hat mir die vorgestern erzaehlt . ;erzählen;Gundula;mir;die;S-AV-D-A-V;n2;Noise
+175;30720;CHI;*CHI: +< ja , du sollst mir die anziehen . ;anziehen;du;mir;die;S-MV-D-A-V;n2;Noise
+172;30626;CHI;*CHI: xx guck mal , den Luftflieger will ich ihnen verkaufen . ;verkaufen;ich;ihnen;Luftflieger;A-MV-S-D-V;n2;Noise
+166;30526;CHI;*CHI: +< vielleicht koennten wir ihm so eine Muetze verpassen ? ;verpassen;wir;ihm;Mütze;MV-S-D-A-V;n2;Noise
+167;30528;CHI;*CHI: Mama , wolltest du mir die Ohren abbeissen ? ;abbeißen;du;mir;Ohren;MV-S-D-A-V;n2;Noise
+182;30818;CHI;*CHI: tja@o , die Laternen haben uns den Weg geleuchtet . ;leuchten;Laternen;uns;Weg;S-AV-D-A-V;n2;Noise
+181;30818;CHI;*CHI: hab den Kissenklauer ein Kissen geklaut . ;klauen;[1s];Kissenklauer;Kissen;AV-D-A-V;n2;Noise
+185;30818;CHI;*CHI: Wilhelmine den rausgegriffen . ;rausgreifen;;Wilhelmine;den;D-A-V;n2;Noise
+186;30819;CHI;*CHI: und [/] und  klau dir den Auspuff . ;klauen;[1s];dir;Auspuff;V-D-A;n2;Noise
+171;30625;CHI;*CHI: wer hat dir die Geschichte vorgestern erzaehlt ? ;erzählen;wer;dir;Geschichte;S-AV-D-A-V;n2;Noise
+165;30526;CHI;*CHI: ich zeig das der Madame auch noch . ;zeigen;ich;Madame;das;S-V-A-D;n2;Noise
+190;30820;CHI;*CHI: <ich leg> [% MA] sie ihr hin . ;hinlegen;ich;ihr;sie;S-V-A-D;n2;Noise
+189;30819;CHI;*CHI:  [% Juchzer] nee@o [/] nee@o , dir auch 'ne Schiesskanone bauen . ;bauen;;dir;Schießkanone;D-A-V;n2;Noise
+198;30916;CHI;*CHI: te@o [/] te@o [/] te@o  das macht mir viel Arbeit . ;machen;das;mir;Arbeit;S-V-D-A;n2;Noise
+200;30917;CHI;*CHI: halt mir den mal 'n Moment . ;halten;[imp:2s];mir;den;V-D-A;n2;Noise
