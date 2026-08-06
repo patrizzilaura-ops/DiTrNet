@@ -1,4 +1,5 @@
-Cluster;Size;Avg_Membership_Probability;Most_frequent_Subject;Subject_count;Subject_pct;Most_frequent_Verb;Verb_count;Verb_pct;Most_frequent_DO;DO_count;DO_pct;Most_frequent_AO;AO_count;AO_pct;Most_frequent_Argumentorder;Argumentorder_count;Argumentorder_pct
-1;12;0.976316;[imp:2s];9;75.0;geben;9;75.0;mir;8;66.7;anderes;1;8.3;V-D-A;12;100.0
-2;71;0.861971;ich;32;45.1;geben;33;46.5;dir;15;21.1;das;7;9.9;S-V-D-A;24;33.8
-Noise;17;;[3s];5;29.4;machen;3;17.6;mir;3;17.6;was;2;11.8;D-A-V;7;41.2
+Cluster;Size;Avg_Membership_Probability;Edge_Weight_Mean;Edge_Weight_Median;Edge_Weight_SD;Most_frequent_Subject;Subject_count;Subject_pct;Most_frequent_Verb;Verb_count;Verb_pct;Most_frequent_DO;DO_count;DO_pct;Most_frequent_AO;AO_count;AO_pct;Most_frequent_Argumentorder;Argumentorder_count;Argumentorder_pct
+1;12;0.976316;0.67758;0.6944;0.149873;[imp:2s];9;75.0;geben;9;75.0;mir;8;66.7;anderes;1;8.3;V-D-A;12;100.0
+2;71;0.861971;0.354763;0.334265;0.13432;ich;32;45.1;geben;33;46.5;dir;15;21.1;das;7;9.9;S-V-D-A;24;33.8
+Noise;17;;0.217507;0.177793;0.114788;[3s];5;29.4;machen;3;17.6;mir;3;17.6;was;2;11.8;D-A-V;7;41.2
+Full network;100;;0.310849;0.292431;0.133372;ich;34;34.0;geben;44;44.0;mir;23;23.0;das;8;8.0;S-V-D-A;24;24.0

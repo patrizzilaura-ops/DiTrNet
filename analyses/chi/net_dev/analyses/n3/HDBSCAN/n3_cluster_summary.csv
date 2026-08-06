@@ -1,5 +1,6 @@
-Cluster;Size;Avg_Membership_Probability;Most_frequent_Subject;Subject_count;Subject_pct;Most_frequent_Verb;Verb_count;Verb_pct;Most_frequent_DO;DO_count;DO_pct;Most_frequent_AO;AO_count;AO_pct;Most_frequent_Argumentorder;Argumentorder_count;Argumentorder_pct
-1;11;0.97325;[imp:2s];10;90.9;machen;4;36.4;mir;9;81.8;das;4;36.4;V-D-A;10;90.9
-2;53;0.716378;ich;51;96.2;zeigen;13;24.5;dir;25;47.2;das;5;9.4;S-V-D-A;23;43.4
-3;10;1.0;du;10;100.0;draufmachen;2;20.0;mir;10;100.0;Luftballon;2;20.0;MV-S-D-A-V;8;80.0
-Noise;26;;ich;8;30.8;mitbringen;4;15.4;mir;8;30.8;es;4;15.4;S-AV-D-A-V;5;19.2
+Cluster;Size;Avg_Membership_Probability;Edge_Weight_Mean;Edge_Weight_Median;Edge_Weight_SD;Most_frequent_Subject;Subject_count;Subject_pct;Most_frequent_Verb;Verb_count;Verb_pct;Most_frequent_DO;DO_count;DO_pct;Most_frequent_AO;AO_count;AO_pct;Most_frequent_Argumentorder;Argumentorder_count;Argumentorder_pct
+1;11;0.97325;0.640727;0.642483;0.146342;[imp:2s];10;90.9;machen;4;36.4;mir;9;81.8;das;4;36.4;V-D-A;10;90.9
+2;53;0.716378;0.490548;0.466273;0.125137;ich;51;96.2;zeigen;13;24.5;dir;25;47.2;das;5;9.4;S-V-D-A;23;43.4
+3;10;1.0;0.650284;0.679667;0.113984;du;10;100.0;draufmachen;2;20.0;mir;10;100.0;Luftballon;2;20.0;MV-S-D-A-V;8;80.0
+Noise;26;;0.291706;0.289198;0.109463;ich;8;30.8;mitbringen;4;15.4;mir;8;30.8;es;4;15.4;S-AV-D-A-V;5;19.2
+Full network;100;;0.362204;0.346053;0.141554;ich;59;59.0;zeigen;14;14.0;mir;29;29.0;das;13;13.0;S-V-D-A;25;25.0

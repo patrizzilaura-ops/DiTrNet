@@ -21,10 +21,10 @@ Method
     (cluster = -1) and are reported separately, not folded into a cluster.
 
 Output (per layer, written into ./<layer>/HDBSCAN/)
-  <layer>_exemplars_by_cluster.csv        – every exemplar (like leo.csv) + "Cluster" column (1-indexed, "Noise" for -1), sorted by cluster
-  <layer>_cluster_summary.csv             – per-cluster size, avg. membership probability, most frequent feature per slot
-  <layer>_hdbscan_edge_weight_boxplot.png – intra-cluster edge-weight distributions vs. full network
-  <layer>_hdbscan_network_visualization.png – network layout coloured by cluster
+  <layer>_exemplars_by_cluster.csv        – every exemplar (like leo.csv) + "Cluster" column (1-indexed, "Noise" for -1) + "Membership_Probability", sorted by cluster
+  <layer>_cluster_summary.csv             – per-cluster size, avg. membership probability, intra-cluster edge-weight mean/median/SD, most frequent feature per slot; plus a "Full network" row with the same edge-weight/feature stats for the entire layer network
+  <layer>_hdbscan_edge_weight_boxplot.png – intra-cluster edge-weight distributions vs. that layer's own full network (baseline)
+  <layer>_hdbscan_network_visualization.png – network layout coloured by cluster; edges below EDGE_WEIGHT_THRESHOLD are hidden, edge width scales with weight
 """
 
 import os
@@ -44,14 +44,19 @@ from sklearn.cluster import HDBSCAN
 ANALYSES_DIR = os.path.dirname(os.path.abspath(__file__))
 NET_DEV_DIR  = os.path.dirname(ANALYSES_DIR)
 GEN_DIR      = os.path.join(NET_DEV_DIR, "generating_networks")
-CHI_DIR      = os.path.dirname(NET_DEV_DIR)
-DITRNET_DIR  = os.path.dirname(os.path.dirname(CHI_DIR))
-FULL_NETWORK_PATH = os.path.join(DITRNET_DIR, "generating_network", "exemplar_network_chi.npy")
 
 LAYERS = ["n1", "n2", "n3", "n4"]
 FEATURE_SLOTS = ["Subject", "Verb", "DO", "AO", "Argument order"]
 MIN_CLUSTER_SIZE = 10
 MIN_SAMPLES = 2
+
+# Edges with weight below this (i.e. distance = 1 - weight > 0.79) are hidden
+# in the network visualization.
+EDGE_WEIGHT_THRESHOLD = 0.2
+
+# Per-layer rotation (degrees, counter-clockwise) applied to the network
+# layout only (not the legend/title) in the cluster visualization.
+LAYER_ROTATION_DEGREES = {"n2": 270}
 
 # Shared y-axis scale across all four boxplots (edge weights are similarity
 # scores in [0, 1]).
@@ -97,9 +102,31 @@ def upper_triangle_values(matrix: np.ndarray, idx: np.ndarray | None = None) -> 
     return sub[ii, jj]
 
 
-def build_cluster_summary(meta: pd.DataFrame, labels: np.ndarray, clusterer: HDBSCAN) -> pd.DataFrame:
+def build_cluster_summary(meta: pd.DataFrame, matrix: np.ndarray, labels: np.ndarray, clusterer: HDBSCAN) -> pd.DataFrame:
     n_noise = int(np.sum(labels == -1))
     cluster_ids = sorted(c for c in set(labels) if c != -1)
+    n_total = matrix.shape[0]
+
+    def edge_weight_stats(idx: np.ndarray | None) -> dict:
+        edge_weights = upper_triangle_values(matrix, idx)
+        return {
+            "Edge_Weight_Mean": round(float(np.mean(edge_weights)), 6) if edge_weights.size else "",
+            "Edge_Weight_Median": round(float(np.median(edge_weights)), 6) if edge_weights.size else "",
+            "Edge_Weight_SD": round(float(np.std(edge_weights, ddof=1)), 6) if edge_weights.size > 1 else "",
+        }
+
+    def feature_slot_columns(idx: np.ndarray, size: int) -> dict:
+        cols = {}
+        values_by_feat = meta.iloc[idx] if idx is not None else meta
+        for feat in FEATURE_SLOTS:
+            values = values_by_feat[feat].tolist()
+            top_value, top_count = most_frequent_value(values)
+            pct = (top_count / size * 100) if size else 0.0
+            feat_key = feat.replace(" ", "")
+            cols[f"Most_frequent_{feat_key}"] = top_value
+            cols[f"{feat_key}_count"] = top_count
+            cols[f"{feat_key}_pct"] = round(pct, 1)
+        return cols
 
     rows = []
     for cid in cluster_ids:
@@ -114,36 +141,37 @@ def build_cluster_summary(meta: pd.DataFrame, labels: np.ndarray, clusterer: HDB
             "Cluster": cid + 1,  # 1-indexed for readability
             "Size": size,
             "Avg_Membership_Probability": round(avg_probability, 6),
+            **edge_weight_stats(idx),
+            **feature_slot_columns(idx, size),
         }
-        for feat in FEATURE_SLOTS:
-            values = meta.iloc[idx][feat].tolist()
-            top_value, top_count = most_frequent_value(values)
-            pct = (top_count / size * 100) if size else 0.0
-            feat_key = feat.replace(" ", "")
-            row[f"Most_frequent_{feat_key}"] = top_value
-            row[f"{feat_key}_count"] = top_count
-            row[f"{feat_key}_pct"] = round(pct, 1)
         rows.append(row)
 
     # Append a "Noise" row so outlier count stays visible without treating it as a cluster.
     if n_noise > 0:
         idx = np.where(labels == -1)[0]
-        row = {"Cluster": "Noise", "Size": n_noise, "Avg_Membership_Probability": ""}
-        for feat in FEATURE_SLOTS:
-            values = meta.iloc[idx][feat].tolist()
-            top_value, top_count = most_frequent_value(values)
-            pct = (top_count / n_noise * 100) if n_noise else 0.0
-            feat_key = feat.replace(" ", "")
-            row[f"Most_frequent_{feat_key}"] = top_value
-            row[f"{feat_key}_count"] = top_count
-            row[f"{feat_key}_pct"] = round(pct, 1)
+        row = {
+            "Cluster": "Noise",
+            "Size": n_noise,
+            "Avg_Membership_Probability": "",
+            **edge_weight_stats(idx),
+            **feature_slot_columns(idx, n_noise),
+        }
         rows.append(row)
+
+    # Append a "Full network" row summarizing the entire layer network (all exemplars, not just this cluster/noise split).
+    row = {
+        "Cluster": "Full network",
+        "Size": n_total,
+        "Avg_Membership_Probability": "",
+        **edge_weight_stats(None),
+        **feature_slot_columns(None, n_total),
+    }
+    rows.append(row)
 
     return pd.DataFrame(rows)
 
 
-def plot_edge_weight_boxplot(layer: str, matrix: np.ndarray, labels: np.ndarray,
-                              full_network_values: np.ndarray, n_full: int, out_dir: str) -> None:
+def plot_edge_weight_boxplot(layer: str, matrix: np.ndarray, labels: np.ndarray, out_dir: str) -> None:
     cluster_ids = sorted(c for c in set(labels) if c != -1)
 
     box_data, box_labels = [], []
@@ -158,8 +186,9 @@ def plot_edge_weight_boxplot(layer: str, matrix: np.ndarray, labels: np.ndarray,
         box_data.append(upper_triangle_values(matrix, idx))
         box_labels.append(f"Noise\n(n={n_noise})")
 
-    box_data.append(full_network_values)
-    box_labels.append(f"Full network\n(all exemplars, n={n_full})")
+    n_full = matrix.shape[0]
+    box_data.append(upper_triangle_values(matrix))
+    box_labels.append(f"Full network ({layer})\n(n={n_full})")
 
     fig, ax = plt.subplots(figsize=(2.2 * len(box_data) + 2, 6))
     bp = ax.boxplot(box_data, tick_labels=box_labels, patch_artist=True, showfliers=True)
@@ -178,7 +207,7 @@ def plot_edge_weight_boxplot(layer: str, matrix: np.ndarray, labels: np.ndarray,
     ax.set_ylabel("Edge weight (similarity score)", fontsize=12)
     ax.set_title(
         f"Intra-cluster edge weight distribution (HDBSCAN) — Child ({layer})\n"
-        f"vs. full combined network (all layers)",
+        f"vs. full {layer} network",
         fontsize=13,
     )
     ax.grid(axis="y", alpha=0.3)
@@ -191,7 +220,8 @@ def plot_edge_weight_boxplot(layer: str, matrix: np.ndarray, labels: np.ndarray,
     print(f"  -> {out_path}")
 
 
-def plot_network_by_cluster(layer: str, matrix: np.ndarray, ids: list, labels: np.ndarray, out_dir: str) -> None:
+def plot_network_by_cluster(layer: str, matrix: np.ndarray, ids: list, labels: np.ndarray,
+                             probabilities: np.ndarray, out_dir: str) -> None:
     n_nodes = matrix.shape[0]
     mat = matrix.copy()
     np.fill_diagonal(mat, 0.0)
@@ -202,7 +232,7 @@ def plot_network_by_cluster(layer: str, matrix: np.ndarray, ids: list, labels: n
 
     rows, cols = np.triu_indices(n_nodes, k=1)
     weights = mat[rows, cols]
-    keep = weights > 0
+    keep = weights >= EDGE_WEIGHT_THRESHOLD
     kept_rows, kept_cols, kept_weights = rows[keep], cols[keep], weights[keep]
     for r, c, w in zip(kept_rows, kept_cols, kept_weights):
         G.add_edge(ids[r], ids[c], weight=float(w))
@@ -240,32 +270,54 @@ def plot_network_by_cluster(layer: str, matrix: np.ndarray, ids: list, labels: n
                             k=1.0 / np.sqrt(n_nodes), iterations=100, seed=42)
     pos_arr = np.array([pos[node_id] for node_id in ids])
 
+    # Rotate the layout only (legend/title are unaffected) for layers that
+    # need a different orientation to display more clearly.
+    rotation_degrees = LAYER_ROTATION_DEGREES.get(layer, 0)
+    if rotation_degrees:
+        theta = np.radians(rotation_degrees)
+        rotation_matrix = np.array([[np.cos(theta), -np.sin(theta)],
+                                     [np.sin(theta), np.cos(theta)]])
+        pos_arr = pos_arr @ rotation_matrix.T
+
     palette = plt.cm.tab10(np.linspace(0, 1, max(len(cluster_ids), 1)))
     color_map = {cid: palette[i] for i, cid in enumerate(cluster_ids)}
     node_colors = [color_map[c] if c != -1 else (0.6, 0.6, 0.6, 1.0) for c in labels]
 
+    # Exemplars with a membership probability of exactly 1 (solidly core to
+    # their cluster) are highlighted: drawn larger, with a thicker black
+    # ring, on top of the rest.
+    is_core = probabilities >= 1.0
+    core_mask = np.asarray(is_core)
+    other_mask = ~core_mask
+
     fig, ax = plt.subplots(figsize=(16, 16))
 
     segments = np.stack([pos_arr[kept_rows], pos_arr[kept_cols]], axis=1)
-    edge_lc = LineCollection(segments, colors="grey", linewidths=0.3 + kept_weights * 2.0, alpha=0.15)
+    # Edge width scales directly with similarity weight (stronger edge -> thicker line).
+    edge_lc = LineCollection(segments, colors="grey", linewidths=kept_weights * 4.0, alpha=0.15)
     ax.add_collection(edge_lc)
 
-    ax.scatter(pos_arr[:, 0], pos_arr[:, 1], s=40, c=node_colors,
+    node_colors_arr = np.array(node_colors)
+    ax.scatter(pos_arr[other_mask, 0], pos_arr[other_mask, 1], s=40, c=node_colors_arr[other_mask],
                linewidths=0.4, edgecolors="black", zorder=3)
+    ax.scatter(pos_arr[core_mask, 0], pos_arr[core_mask, 1], s=140, c=node_colors_arr[core_mask],
+               linewidths=1.8, edgecolors="black", zorder=4)
 
+    cluster_sizes = Counter(int(lab) for lab in labels if lab != -1)
     legend_handles = [
         Line2D([0], [0], marker="o", color="w", markerfacecolor=color_map[cid],
-               markeredgecolor="black", markersize=10, label=f"Cluster {cid + 1}")
+               markeredgecolor="black", markersize=10, label=f"Cluster {cid + 1} (n={cluster_sizes[cid]})")
         for cid in cluster_ids
     ]
-    if -1 in labels:
+    n_noise = int(np.sum(labels == -1))
+    if n_noise > 0:
         legend_handles.append(
             Line2D([0], [0], marker="o", color="w", markerfacecolor=(0.6, 0.6, 0.6, 1.0),
-                   markeredgecolor="black", markersize=10, label="Noise")
+                   markeredgecolor="black", markersize=10, label=f"Noise (n={n_noise})")
         )
-    ax.legend(handles=legend_handles, loc="upper right", fontsize=11)
+    ax.legend(handles=legend_handles, loc="upper right", fontsize=33)
 
-    ax.set_title(f"HDBSCAN clusters — Child ({layer})", fontsize=14)
+    ax.set_title(f"HDBSCAN clusters — Child ({layer})", fontsize=42)
     ax.axis("off")
     ax.autoscale()
     fig.tight_layout()
@@ -276,7 +328,7 @@ def plot_network_by_cluster(layer: str, matrix: np.ndarray, ids: list, labels: n
     print(f"  -> {out_path}")
 
 
-def process_layer(layer: str, full_network_values: np.ndarray, n_full: int) -> None:
+def process_layer(layer: str) -> None:
     print("\n" + "#" * 65)
     print(f"# Layer '{layer}'")
     print("#" * 65)
@@ -302,29 +354,25 @@ def process_layer(layer: str, full_network_values: np.ndarray, n_full: int) -> N
     sort_order = np.argsort(np.where(labels == -1, np.inf, labels))
     exemplars_out = meta.iloc[sort_order].reset_index(drop=True)
     exemplars_out["Cluster"] = [("Noise" if l == -1 else l + 1) for l in labels[sort_order]]
+    exemplars_out["Membership_Probability"] = [round(float(p), 6) for p in clusterer.probabilities_[sort_order]]
     exemplars_path = os.path.join(out_dir, f"{layer}_exemplars_by_cluster.csv")
     exemplars_out.to_csv(exemplars_path, index=False, sep=";", encoding="utf-8")
     print(f"  -> {exemplars_path}")
 
     # ── CSV 2: cluster summary (most frequent feature per slot) ──
-    summary_df = build_cluster_summary(meta, labels, clusterer)
+    summary_df = build_cluster_summary(meta, matrix, labels, clusterer)
     summary_path = os.path.join(out_dir, f"{layer}_cluster_summary.csv")
     summary_df.to_csv(summary_path, index=False, sep=";", encoding="utf-8")
     print(f"  -> {summary_path}")
 
     # ── Figures ──
-    plot_edge_weight_boxplot(layer, matrix, labels, full_network_values, n_full, out_dir)
-    plot_network_by_cluster(layer, matrix, ids, labels, out_dir)
+    plot_edge_weight_boxplot(layer, matrix, labels, out_dir)
+    plot_network_by_cluster(layer, matrix, ids, labels, clusterer.probabilities_, out_dir)
 
 
 def main() -> None:
-    full_matrix = np.load(FULL_NETWORK_PATH)
-    full_network_values = upper_triangle_values(full_matrix)
-    print(f"Full combined network: {full_matrix.shape[0]} exemplars, "
-          f"{full_network_values.shape[0]} edges (upper triangle)")
-
     for layer in LAYERS:
-        process_layer(layer, full_network_values, full_matrix.shape[0])
+        process_layer(layer)
 
     print("\nDone. HDBSCAN clustering complete for all four layers.")
 
