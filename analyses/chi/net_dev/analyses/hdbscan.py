@@ -21,7 +21,14 @@ Method
     (cluster = -1) and are reported separately, not folded into a cluster.
 
 Output (per layer, written into ./<layer>/HDBSCAN/)
-  <layer>_exemplars_by_cluster.csv        – every exemplar (like leo.csv) + "Cluster" column (1-indexed, "Noise" for -1) + "Membership_Probability", sorted by cluster
+  <layer>_exemplars_by_cluster.csv        – every exemplar (like leo.csv) + "Cluster" column (1-indexed, "Noise" for -1) + "Membership_Probability".
+                                             Also, treating noise as its own group exactly like a cluster: "Node_strength" (total incoming
+                                             edge weight from the whole network, including noise), "Within_cluster_strength"
+                                             (incoming edge weight from other nodes in the same group), "Avg_within_cluster_edge_weight"
+                                             (Within_cluster_strength / (group size - 1)), "Avg_outside_cluster_edge_weight"
+                                             (incoming edge weight from nodes outside the group / number of such nodes), and
+                                             "Within_minus_outside_avg" (the difference between the two averages). The whole
+                                             file is sorted by Avg_within_cluster_edge_weight (descending).
   <layer>_cluster_summary.csv             – per-cluster size, avg. membership probability, intra-cluster edge-weight mean/median/SD, most frequent feature per slot; plus a "Full network" row with the same edge-weight/feature stats for the entire layer network
   <layer>_hdbscan_edge_weight_boxplot.png – intra-cluster edge-weight distributions vs. that layer's own full network (baseline)
   <layer>_hdbscan_network_visualization.png – network layout coloured by cluster; edges below EDGE_WEIGHT_THRESHOLD are hidden, edge width scales with weight
@@ -328,6 +335,58 @@ def plot_network_by_cluster(layer: str, matrix: np.ndarray, ids: list, labels: n
     print(f"  -> {out_path}")
 
 
+def compute_cluster_edge_stats(matrix: np.ndarray, labels: np.ndarray) -> dict:
+    """Per-node edge-weight statistics relative to group membership.
+
+    Noise (label -1) is treated as just another group here, exactly like any
+    HDBSCAN cluster: "within-group" means within the noise set, and
+    "outside-group" means every non-noise node.
+
+    For every node (row index into `matrix`), computes:
+      - Node_strength           : total incoming edge weight from the whole
+                                   network (including noise), self excluded.
+      - Within_cluster_strength : incoming edge weight from other nodes in
+                                   the same group (cluster, or noise) only.
+      - Avg_within_cluster_edge_weight  : Within_cluster_strength divided by
+                                   the number of *other* nodes in the same
+                                   group.
+      - Avg_outside_cluster_edge_weight : incoming edge weight from nodes
+                                   outside the group, divided by the number
+                                   of such nodes.
+      - Within_minus_outside_avg       : the difference between the two
+                                   averages above.
+    """
+    n = matrix.shape[0]
+    mat = matrix.copy()
+    np.fill_diagonal(mat, 0.0)
+    total_strength = mat.sum(axis=1)
+
+    within_strength = np.full(n, np.nan)
+    avg_within = np.full(n, np.nan)
+    avg_outside = np.full(n, np.nan)
+
+    for gid in sorted(set(labels)):
+        idx = np.where(labels == gid)[0]
+        size = len(idx)
+        group_sum = mat[np.ix_(idx, idx)].sum(axis=1)  # includes self (0), so this is within-group strength
+        outside_sum = total_strength[idx] - group_sum
+        within_strength[idx] = group_sum
+        if size > 1:
+            avg_within[idx] = group_sum / (size - 1)
+        if n > size:
+            avg_outside[idx] = outside_sum / (n - size)
+
+    diff = avg_within - avg_outside
+
+    return {
+        "Node_strength": total_strength,
+        "Within_cluster_strength": within_strength,
+        "Avg_within_cluster_edge_weight": avg_within,
+        "Avg_outside_cluster_edge_weight": avg_outside,
+        "Within_minus_outside_avg": diff,
+    }
+
+
 def process_layer(layer: str) -> None:
     print("\n" + "#" * 65)
     print(f"# Layer '{layer}'")
@@ -348,13 +407,34 @@ def process_layer(layer: str) -> None:
     out_dir = os.path.join(ANALYSES_DIR, layer, "HDBSCAN")
     os.makedirs(out_dir, exist_ok=True)
 
-    # ── CSV 1: every exemplar + its cluster, sorted by cluster ──
+    # ── CSV 1: every exemplar + its cluster ──
     # Use the same 1-indexed cluster numbers (and "Noise" string for -1) as
     # build_cluster_summary() so both CSVs are directly cross-referenceable.
-    sort_order = np.argsort(np.where(labels == -1, np.inf, labels))
-    exemplars_out = meta.iloc[sort_order].reset_index(drop=True)
-    exemplars_out["Cluster"] = [("Noise" if l == -1 else l + 1) for l in labels[sort_order]]
-    exemplars_out["Membership_Probability"] = [round(float(p), 6) for p in clusterer.probabilities_[sort_order]]
+    # Noise is treated exactly like any cluster for the edge-weight stats
+    # below ("within" = within the noise set, "outside" = every non-noise
+    # node). The whole file is then sorted by Avg_within_cluster_edge_weight
+    # (descending).
+    edge_stats = compute_cluster_edge_stats(matrix, labels)
+
+    exemplars_out = meta.copy()
+    exemplars_out["Cluster"] = ["Noise" if l == -1 else l + 1 for l in labels]
+    exemplars_out["Membership_Probability"] = [round(float(p), 6) for p in clusterer.probabilities_]
+    exemplars_out["Node_strength"] = [round(float(v), 6) for v in edge_stats["Node_strength"]]
+    exemplars_out["Within_cluster_strength"] = [round(float(v), 6) for v in edge_stats["Within_cluster_strength"]]
+    exemplars_out["Avg_within_cluster_edge_weight"] = [
+        round(float(v), 6) for v in edge_stats["Avg_within_cluster_edge_weight"]
+    ]
+    exemplars_out["Avg_outside_cluster_edge_weight"] = [
+        round(float(v), 6) for v in edge_stats["Avg_outside_cluster_edge_weight"]
+    ]
+    exemplars_out["Within_minus_outside_avg"] = [
+        round(float(v), 6) for v in edge_stats["Within_minus_outside_avg"]
+    ]
+
+    exemplars_out["_sort_key"] = edge_stats["Avg_within_cluster_edge_weight"]
+    exemplars_out = exemplars_out.sort_values("_sort_key", ascending=False).drop(columns="_sort_key")
+    exemplars_out = exemplars_out.reset_index(drop=True)
+
     exemplars_path = os.path.join(out_dir, f"{layer}_exemplars_by_cluster.csv")
     exemplars_out.to_csv(exemplars_path, index=False, sep=";", encoding="utf-8")
     print(f"  -> {exemplars_path}")

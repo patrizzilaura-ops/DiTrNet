@@ -1,0 +1,247 @@
+HDBSCAN CLUSTERING ACROSS THE FOUR DEVELOPMENTAL NETWORKS (n1-n4)
+Summary and interpretation of findings
+===================================================================
+
+1. BACKGROUND AND METHOD (brief recap)
+---------------------------------------------------------------
+Each of the four child networks (n1, n2, n3, n4) represents ditransitive
+exemplars produced by the same child (Leo), ordered chronologically by file
+number: n1 (files 20103-21126) is the earliest developmental window, n2
+(21127-30917) and n3 (30917-40507) are the two middle windows, and n4
+(40507-41105) is the latest. Each network contains 100 exemplars (103 for
+n4) and is a fully dense, weighted graph: every exemplar pair has an edge
+whose weight is the summed word-vector cosine similarity across the
+Subject, Verb, DO (dative/recipient) and AO (accusative/theme) slots
+(each capped at 0.2), plus a +0.2 bonus if the two exemplars' Argument
+order strings match exactly, clipped to [0,1].
+
+HDBSCAN was run with metric="precomputed" on the distance matrix
+(distance = 1 - similarity), min_cluster_size=10, min_samples=2. Any
+exemplar not assigned to a sufficiently dense group is labelled "Noise"
+(not forced into the nearest cluster). This is important for several of
+the findings below: a coherent group of fewer than 10 exemplars can never
+surface as a cluster, no matter how mutually similar its members are.
+
+2. PER-NETWORK OVERVIEW
+---------------------------------------------------------------
+                n1        n2        n3        n4
+Nodes            100       100       100       103
+Clusters found     2         2         3         2
+Noise (n / %)   17 / 17%  58 / 58%  26 / 26%  11 / 10.7%
+Full-net mean
+ edge weight    0.311     0.413     0.362     0.383
+Full-net node
+ strength mean  30.77     40.84     35.86     39.09
+
+Cluster-level cohesion (mean intra-cluster edge weight vs. the full
+network's own baseline, and mean HDBSCAN membership probability):
+
+n1
+  Cluster 1 (n=12): edge weight 0.678 (baseline 0.311, +0.367), prob 0.976
+     -> [imp:2s] + geben + mir, order V-D-A in 100% of members
+        ("gib mir X" - a frozen imperative "give-me" formula)
+  Cluster 2 (n=71): edge weight 0.355 (+0.044), prob 0.862
+     -> ich + geben + dir, order S-V-D-A in 33.8% (loose, catch-all)
+
+n2
+  Cluster 1 (n=13): edge weight 0.671 (baseline 0.413, +0.258), prob 0.995
+     -> ich + zeigen + dir, order S-AV-D-A-V in 61.5%
+        (compound/perfect tense: "ich hab dir ... gezeigt")
+  Cluster 2 (n=29): edge weight 0.646 (+0.233), prob 0.943
+     -> ich + zeigen + dir, order S-V-D-A in 82.8%
+        (simple present tense: "ich zeig(e) dir ...")
+
+n3
+  Cluster 1 (n=11): edge weight 0.641 (baseline 0.362, +0.279), prob 0.973
+     -> [imp:2s] + machen + mir, order V-D-A in 90.9%
+        ("mach mir X" - same imperative frame as n1's C1, new verb)
+  Cluster 2 (n=53): edge weight 0.491 (+0.129), prob 0.716
+     -> ich + zeigen + dir, order S-V-D-A in 43.4% (broad, majority group)
+  Cluster 3 (n=10): edge weight 0.650 (+0.288), prob 1.000 (!)
+     -> du + mir + [varied verbs], order MV-S-D-A-V in 80%
+        ("kannst du mir X V-en?" - modal-verb request frame)
+
+n4
+  Cluster 1 (n=70): edge weight 0.453 (baseline 0.383, +0.070), prob 0.582
+     -> ich + geben(15.7%) + dir(50%), order S-V-D-A in 40% (very diffuse,
+        largest and least cohesive cluster in the whole study)
+  Cluster 2 (n=22): edge weight 0.706 (+0.323), prob 0.853
+     -> [imp:2s] + geben + mir (100%), order V-D-A in 90.9%
+        ("gib mir X" - the same imperative frame again, now much larger)
+
+3. KEY CROSS-NETWORK FINDINGS
+---------------------------------------------------------------
+
+(a) A U-shaped trajectory in how well the network resolves into clusters.
+The proportion of exemplars NOT assigned to any cluster follows a clear
+non-monotonic path: 17% (n1) -> 58% (n2) -> 26% (n3) -> 10.7% (n4). Rather
+than becoming steadily more (or less) structured, the network goes through
+a pronounced trough of fragmentation in the second developmental window
+before recovering and ultimately reaching its most tightly organised state
+at n4 (92% of exemplars clustered, the highest of all four stages). The
+same U-shape shows up in how many exemplars are captured by clusters in
+absolute terms: 83 (n1) -> 42 (n2) -> 74 (n3) -> 92 (n4).
+
+(b) The full-network mean similarity is NOT simply a proxy for how well
+HDBSCAN can cluster it - in fact the two diverge in an interesting way.
+n2 has the single highest average edge weight of all four networks (0.413)
+yet also by far the highest noise rate (58%). This looks paradoxical at
+first, but makes sense structurally: n2's similarity values are elevated
+fairly uniformly across the whole network (driven by a widely shared
+ich...dir...zeigen backbone), without any subset of exemplars standing out
+as substantially denser than that already-high background level. HDBSCAN
+is a *relative*-density method, not an absolute-similarity threshold, so a
+network that is uniformly "somewhat similar" everywhere can produce more
+noise than one with a lower average but a couple of sharply distinguished
+dense pockets (as in n1). This is a useful caution for interpreting
+average-similarity statistics in isolation elsewhere in the project.
+
+(c) A frozen imperative "give-me-X" construction recurs at every stage
+except n2, and it is genuinely the most cohesive item-specific pattern in
+the entire dataset. In n1, 9 of 10 exemplars with an imperative subject
+marker ([2s:imp]) form a tight cluster (prob 0.976, edge weight 0.678,
+order V-D-A in 100% of members - "gib mir X"). It re-appears in n3 with a
+different verb (machen instead of geben: "mach mir X", 10/11 imperative
+exemplars clustered, prob 0.973), and again in n4, now considerably larger
+and fully captured (22/22 imperative exemplars clustered, prob 0.853,
+verb back to geben). At n2, however, there are only 3 imperative exemplars
+in the whole 100-exemplar sample, and all three are labelled Noise.
+
+Crucially, checking the raw similarity matrix shows these 3 n2 exemplars
+are NOT incoherent - their pairwise similarities (0.70, 0.87, 0.73) are
+well above the network's own mean of 0.413, i.e. they still behave like a
+genuine "island". They are simply too few (3 < min_cluster_size=10) to be
+recognised as a cluster by HDBSCAN. So the apparent "disappearance" of the
+imperative-give schema at n2 is partly a sampling/threshold artifact
+rather than evidence that the underlying pattern was abandoned - but the
+underlying *frequency* drop (10 -> 3 -> 11 -> 22 imperative exemplars
+across n1-n4) is real and itself forms a U-shaped curve, which is worth
+flagging as a genuine developmental observation independent of the
+clustering method.
+
+(d) A new, productive construction type crystallises at n3: a modal-verb
+request frame. Cluster 3 in n3 (n=10, the only cluster in the entire
+four-network study with a mean membership probability of exactly 1.0) is
+built around the frame "kannst du mir X [verb]?" ("kannst du mir die
+Aufkleber geben?", "kannst du mir den Luftballon draufsetzen?", "kannst du
+mir eins vorlesen?", etc.). What makes this cluster theoretically
+interesting is that the verb slot is highly variable (geben, reintun,
+draufsetzen, vorlesen, draufmachen, wegmachen, bringen, draufxx - eight
+different verbs across 10 exemplars) while the surrounding frame (modal
+verb + du + mir + object + main verb, "MV-S-D-A-V") is essentially fixed
+(80% share the identical order string). This is a clean example of a
+"pivot schema": a fixed lexical/structural frame with an open verb slot,
+and it is both perfectly cohesive and the most heterogeneous-by-verb
+cluster in the dataset at the same time. It does not appear as a distinct
+cluster at n1, n2 or n4 (it may already exist in small numbers earlier but
+below the size threshold, or it may be specific to the request-heavy
+activities recorded in this particular developmental window).
+
+(e) The "core"/majority ditransitive cluster becomes progressively less
+internally certain even as it grows. Looking at the largest non-imperative
+cluster at each stage: n1 C2 (71 members, prob 0.862) -> n2 C2 (29
+members, prob 0.943) -> n3 C2 (53 members, prob 0.716) -> n4 C1 (70
+members, prob 0.582, the lowest membership probability of any cluster in
+the study). By n4 this cluster is also the most lexically diverse (its
+single most frequent verb, geben, covers only 15.7% of members, versus
+much higher dominance for the frozen imperative clusters). This fits a
+picture in which the "general" ditransitive schema becomes increasingly
+abstract/productive (spanning more distinct verbs and fillers) precisely
+as it becomes numerically dominant, trading lexical specificity/cohesion
+for type generality.
+
+(f) Which feature drives similarity most shifts from Verb to DO (dative
+recipient) over development. The percentage of total network similarity
+weight contributed by each slot (q09_feature_contributions.csv, all four
+layers):
+
+              n1      n2      n3      n4
+Subject      15.3%   30.5%   29.0%   21.5%
+Verb         36.1%   22.6%   24.1%   24.1%
+DO           24.5%   28.7%   28.6%   36.1%
+AO           16.4%   12.9%   13.1%   11.2%
+Order         7.8%    5.4%    5.2%    7.1%
+
+At n1, Verb identity is by far the strongest organising dimension (36.1%)
+- exemplars are grouped together mainly because they share the same verb,
+consistent with early "verb island" constructions built around individual
+lexical verbs. By n4, this has reversed: DO (the recipient/dative slot:
+dir, mir, ihn...) has become the strongest organising dimension (36.1%),
+overtaking Verb (24.1%), while Subject's contribution has also fallen back
+after peaking at n2/n3 (~29-30%). This suggests the network's notion of
+"similar ditransitive usage" gradually shifts away from being anchored on
+a specific verb and toward being anchored on the recipient argument -
+arguably the more construction-defining slot for a ditransitive/"transfer"
+event, and a plausible marker of increasing abstraction away from
+individual verb-based routines toward a more schema-level, argument
+structure-based organisation.
+
+Argument order contributes the least of all five slots at every single
+stage (5.2%-7.8%), and is at its lowest exactly in the two middle windows
+(n2: 5.4%, n3: 5.2%). Given that word order is the specific phenomenon the
+wider DiTrNet project is built around, it is worth flagging explicitly:
+under this similarity scheme, shared word order is consistently the least
+important reason two exemplars end up looking alike - lexical overlap in
+Subject/Verb/DO/AO does almost all of the clustering work. This does not
+mean word order is unimportant to the child's grammar, only that, as
+implemented here (exact-string match, +0.2 flat bonus), it is a
+comparatively coarse and low-weight signal relative to lexical overlap -
+worth keeping in mind when arguing about word-order-based generalisation
+from these particular clusters.
+
+4. INTERPRETATION IN LIGHT OF USAGE-BASED ACQUISITION THEORY
+---------------------------------------------------------------
+Taken together, these patterns line up reasonably well with a
+constructivist/usage-based account of ditransitive development. At the
+earliest stage (n1), the network resolves into one tight, lexically frozen
+"verb island" (the imperative "gib mir X" formula, alongside a much looser
+general "ich...geben...dir" grouping) - exactly what usage-based theories
+predict for early multi-word combinations: small, item-based schemas
+anchored on one particular verb, with genuine productivity/abstraction
+still limited (as also reflected in Verb being the dominant similarity
+driver at n1, and Argument order contributing more there than at any other
+early/middle stage).
+
+The middle developmental window (especially n2, and to a lesser extent
+n3) looks like a genuine transitional/exploratory phase: the frozen
+imperative formula temporarily drops out of view (falling to just 3
+occurrences, though still internally coherent), overall noise/fragmentation
+peaks, and the dominant cluster shifts to a new verb (zeigen) split across
+two competing surface realisations (present-tense S-V-D-A vs.
+perfect-tense S-AV-D-A-V) that do not yet fully merge into one cluster.
+This is consistent with a period in which the child is trying out new
+verbs and morphosyntactic forms within the ditransitive frame faster than
+those usages can consolidate into a single stable, densely-connected
+routine - a plausible network-level signature of the "creative,
+over-generalising" phase usage-based accounts associate with productivity
+outpacing entrenchment.
+
+By the later stages (n3-n4), the system shows two signs of
+re-consolidation and increasing abstraction. First, the earlier frozen
+imperative frame reappears, initially transferred to a new verb (n3:
+"mach mir X") and then to its original verb again but now considerably
+larger and, again, fully clustered (n4: "gib mir X", 22 members) -
+suggestive of a stable, well-entrenched item-based construction that
+persists as a fixed formula throughout development, essentially unchanged
+in its syntactic frame (V-D-A) even as its exact verb filler is swapped
+in and out. Second, and more strikingly, n3 shows the emergence of a
+genuinely productive pivot schema (the "kannst du mir X V-en?" request
+frame) that is perfectly cohesive despite spanning eight different main
+verbs - a clear network-level marker of the kind of abstraction usage-based
+theories predict once a fixed frame has been extracted from enough varied
+verb-filled exemplars. Finally, the shift in which feature slot organises
+similarity (Verb-dominant at n1 -> DO-dominant at n4) is consistent with a
+move away from verb-specific routines toward a more argument-structure-
+general representation of the ditransitive construction, with the
+recipient/dative argument becoming the more stable organising element by
+the end of the observed period.
+
+One caution is warranted throughout: HDBSCAN's min_cluster_size=10
+threshold means that any genuinely coherent but low-frequency pattern
+(such as n2's 3-member imperative island) is invisible as a "cluster" even
+though the raw similarity data shows it is just as tight as its
+larger counterparts elsewhere. Frequency-driven visibility effects of this
+kind should be kept in mind before treating the disappearance of a cluster
+across developmental stages as evidence that the underlying construction
+was lost, rather than simply under-attested in that particular 100-
+exemplar sample.

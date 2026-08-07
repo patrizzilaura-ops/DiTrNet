@@ -1,101 +1,101 @@
-ID;File;Speaker;Utterance;Verb;Subject;DO;AO;Argument order;network_layer;Cluster;Membership_Probability
-205;30919;CHI;*CHI: nun leiste Kuelwalda noch ein+bisschen Gesellschaft , du . ;leisten;[imp:2s];Kuelwalda;Gesellschaft;V-D-A;n3;1;0.705746
-213;31015;CHI;*CHI: ja , <giess mir> [//] giess uns das ein . ;eingießen;[imp:2s];uns;das;V-D-A;n3;1;1.0
-219;31017;CHI;*CHI: mach [% MA] mir [% MA] den Anfang hier vorn(e) . ;machen;[imp:2s];mir;Anfang;V-D-A;n3;1;1.0
-218;31017;CHI;*CHI:  [% lautiert] xxx macht [% MA] mir den Aufdreh_Anfang@c . ;machen;[3s];mir;Anfang;V-D-A;n3;1;1.0
-220;31017;CHI;*CHI: mach mir den Anfang xxx . ;machen;[imp:2s];mir;Anfang;V-D-A;n3;1;1.0
-249;40215;CHI;*CHI: mach das mir ab . ;abmachen;[imp:2s];mir;das;V-A-D;n3;1;1.0
-246;40118;CHI;*CHI: ja , oeffne mir das . ;öffnen;[imp:2s];mir;das;V-D-A;n3;1;1.0
-245;40118;CHI;*CHI: +< ja , oeffne mir das . ;öffnen;[imp:2s];mir;das;V-D-A;n3;1;1.0
-284;40505;CHI;*CHI: <xxx mach mir den Ballon &dra> [% mit hoher Stimme] . ;machen;[imp:2s];mir;Ballon;V-D-A;n3;1;1.0
-294;40506;CHI;*CHI: xx sollen wir [///] reich [% MA] mir mal bitte die M+D+Aufkleber . ;reichen;[imp:2s];mir;Aufkleber;V-D-A;n3;1;1.0
-269;40407;CHI;*CHI: na@o , hol mir mal gleich gelb . ;holen;[imp:2s];mir;gelb;V-D-A;n3;1;1.0
-216;31015;CHI;*CHI: hm@o , das hab ich [!!] dir weggenommen . ;wegnehmen;ich;dir;das;A-AV-S-D-V;n3;2;0.599913
-217;31015;CHI;*CHI: das hab ich dir auch weggeschnappt . ;wegschnappen;ich;dir;das;A-AV-S-D-V;n3;2;0.599913
-215;31015;CHI;*CHI: +< was ich dir berichten konnte . ;berichten;ich;dir;was;A-S-D-V-MV;n3;2;0.683102
-211;31014;CHI;*CHI: ich zeig Wilhelmine meinen Pipimatz . ;zeigen;ich;Wilhelmine;Pipimatz;S-V-D-A;n3;2;0.514716
-222;31017;CHI;*CHI: ich geb ihr das da . ;geben;ich;ihr;das;S-V-D-A;n3;2;1.0
-229;31111;CHI;*CHI: der [% MA] hab ich mal rote Haare verschafft . ;verschaffen;ich;der;Haare;D-AV-S-A-V;n3;2;0.57344
-226;31110;CHI;*CHI: ja [/] ja , am dreissigs bei ihren Geburtstag geb ich sie ihr wieder +/. ;wiedergeben;ich;ihr;sie;V-S-A-D;n3;2;0.717585
-227;31111;CHI;"*CHI: und der da mal ich rote . {0x15}%snd:""031111""_3306531_3309166{0x15}";malen;ich;der;Haare;D-V-S-A;n3;2;0.57344
-228;31111;CHI;*CHI: ja , ich verschaffe der rote Haare . ;verschaffen;ich;der;Haare;S-V-D-A;n3;2;0.57344
-232;31112;CHI;*CHI: ich geb ihr Eule &=vocalizes , Eule g(e)rade nicht . ;geben;ich;ihr;Eule;S-V-D-A;n3;2;1.0
-223;31109;CHI;*CHI: ich geb mal rot eins , xx rot mal einen Schups . ;geben;ich;rot;eins;S-V-D-A;n3;2;0.656829
-224;31109;CHI;*CHI: ich will ihr den Platztrick zeigen . ;zeigen;ich;ihr;Platztrick;S-MV-D-A-V;n3;2;0.61823
-225;31109;CHI;*CHI: ich will ihr den Platztrick zeigen . ;zeigen;ich;ihr;Platztrick;S-MV-D-A-V;n3;2;0.61823
-235;40018;CHI;*CHI: warum hab ich dir die nich(t) kaputtgemacht ? ;kaputtmachen;ich;dir;die;AV-S-D-A-V;n3;2;0.62108
-236;40019;CHI;*CHI: Witti , ich hab dir ein Gefaengnis gebaut , Witti . ;bauen;ich;dir;Gefängnis;S-AV-D-A-V;n3;2;0.529985
-239;40020;CHI;*CHI: ich aeh@o schenke dir ein Rot . ;schenken;ich;dir;die;S-V-D-A;n3;2;1.0
-240;40115;CHI;*CHI: <hm@o , du kriegt> [//] dir leih ich den V+W+Kaefer aus und ich kriege dafuer den Raketens(ch)lepper . ;ausleihen;ich;dir;Käfer;S-V-D-A;n3;2;0.708191
-234;40018;CHI;*CHI: ich geb ihr Laemmchen . ;geben;ich;ihr;Lämmchen;S-V-D-A;n3;2;1.0
-208;31013;CHI;"*CHI: xxx nee@o , ich leih ihr nichts [: nichts] aus . {0x15}%snd:""031013""_896708_900110{0x15}";ausleihen;ich;ihr;nichts;S-V-D-A;n3;2;0.831344
-206;30919;CHI;*CHI: ich hab ihr Ferkel noch gegeben . ;geben;ich;ihr;Ferkel;S-AV-D-A-V;n3;2;0.662078
-203;30917;CHI;*CHI: +< ja , ich zeig dir das . ;zeigen;ich;dir;das;S-V-D-A;n3;2;1.0
-263;40310;CHI;*CHI: +< xxx Katze , ich will dir die zeigen , guck mal , das sind die Branda+Inseln .;zeigen;ich;dir;die;S-MV-D-A-V;n3;2;0.7542
-262;40310;CHI;*CHI: ja , ich zeige dir 's . ;zeigen;ich;dir;es;S-V-D-A;n3;2;1.0
-255;40308;CHI;*CHI: ich zeige dir 's . ;zeigen;ich;dir;es;S-V-D-A;n3;2;1.0
-256;40308;CHI;*CHI: dir zeig ich den Flaschengeist . ;zeigen;ich;dir;Flaschengeist;D-V-S-A;n3;2;0.541604
-253;40308;CHI;*CHI: ich hab jetzt drei , Buch hab ich dir gegeben . ;haben;ich;dir;Buch;A-AV-S-D-V;n3;2;0.599913
-254;40308;CHI;*CHI: +< ja , ich zeig dir 's . ;zeigen;ich;dir;es;S-V-D-A;n3;2;1.0
-250;40215;CHI;*CHI: das macht mir so Spass , puzzlen . ;machen;das;mir;Spaß;S-V-D-A;n3;2;0.578893
-238;40020;CHI;*CHI: +< ich schenke dir ein Rot . ;schenken;ich;dir;Rot;S-V-D-A;n3;2;1.0
-247;40211;CHI;*CHI: hm@o , ich will dir eins zeigen . ;zeigen;ich;dir;eins;S-MV-D-A-V;n3;2;0.7542
-243;40116;CHI;*CHI: das Flugzeug hab(e) ich sowieso euch geschen(kt) . ;schenken;ich;euch;Flugzeug;A-AV-S-D-V;n3;2;0.596347
-241;40116;CHI;*CHI: ich koennte dir hoechstens einen [% MA] xx Loewen oder einen blauen Loewen anbieten . ;anbieten;ich;dir;Löwen;S-MV-D-A-V;n3;2;0.7542
-242;40116;CHI;*CHI: +< da geb(e) ich dir die . ;geben;ich;dir;die;V-S-D-A;n3;2;0.697293
-252;40215;CHI;*CHI: puzzlen macht mir so Spass . ;machen;Puzzeln;mir;Spaß;S-V-D-A;n3;2;0.578893
-251;40215;CHI;*CHI: aeh@o , ich will mal dir was sagen , Mama . ;sagen;ich;dir;was;S-MV-D-A-V;n3;2;0.7542
-300;40507;CHI;*CHI: und weisst du , warum ich ihn Fred+Languste gebracht hab ? ;bringen;ich;ihn;Languste;S-D-A-V-AV;n3;2;0.527561
-299;40506;CHI;*CHI: und ich geb dir Geld . ;geben;ich;dir;Geld;S-V-D-A;n3;2;0.943069
-273;40410;CHI;*CHI: <Oma , hast du Durst> [/] Oma , hast du Durst  da wuerd ich dir doch glatt Sprudel einschenken . ;einschenken;ich;dir;Sprudel;AV-S-D-A-V;n3;2;0.62108
-274;40503;CHI;*CHI: dass sie immer an den Geburtstag denkt , wo ich ihr Muscheln geschenkt hab . ;schenken;ich;ihr;Muscheln;S-D-A-V-AV;n3;2;0.527561
-282;40504;CHI;"*CHI: ich mal [% MA] ihn noch Haare . {0x15}%snd:""040504""_533549_539609{0x15}";malen;ich;ihn;Haare;S-V-D-A;n3;2;0.57344
-281;40504;CHI;*CHI: nee@o , ich mal ihn ein+paar &Ges [//] aehm@o Mondgesicht(er) . ;malen;ich;ihn;Mondgesicht;S-V-D-A;n3;2;0.57344
-289;40505;CHI;*CHI: +< xxx die Sachen , die ich dir gesagt hab und einen Kaeseladen . ;sagen;ich;dir;die;A-S-D-V-AV;n3;2;0.704598
-288;40505;CHI;*CHI: ja [/] ja [/] ja , was ich Papa letztes Mal gemalt habe . ;malen;ich;Papa;was;A-S-D-V-AV;n3;2;0.505707
-276;40503;CHI;*CHI: das Kippbild schenk ich Gertrud . ;schenken;ich;Gertrud;Kippbild;A-V-S-D;n3;2;0.527561
-280;40504;CHI;"*CHI: Papa hab(e) ich was ganz schwieriges gemalt . {0x15}%snd:""040504""_119715_124510{0x15}";malen;ich;Papa;was;D-AV-S-A-V;n3;2;0.505707
-266;40312;CHI;"*CHI: ja , ich zeig(e) dir welche . {0x15}%snd:""040311""_1911071_1913997{0x15}";zeigen;ich;dir;welche;S-V-D-A;n3;2;1.0
-267;40406;CHI;*CHI: +< ja ich [/] ich [/] ich  halt [///] ich mach ihr den Finger .;machen;ich;ihr;Finger;S-V-D-A;n3;2;0.873664
-275;40503;CHI;*CHI: Gertrud schenk ich zum Geburtstag noch ein+paar Muscheln . ;schenken;ich;Gertrud;Muscheln;D-V-S-A;n3;2;0.527561
-271;40407;CHI;*CHI: ja [/] ja [/] ja [/] ja  komm mal , dann zeig ich dir sie . ;zeigen;ich;dir;sie;V-S-A-D;n3;2;0.717585
-265;40311;CHI;*CHI: <ja , ich> [/] ja , ich wollte sie Mama zeigen , aber dann war sie schon weg . ;zeigen;ich;Mama;sie;S-MV-A-D-V;n3;2;0.571343
-212;31014;CHI;*CHI: ich geb dir 's nochmal zurueck . ;zurückgeben;ich;dir;es;S-V-D-A;n3;2;1.0
-210;31014;CHI;*CHI: ich hab ihn das zum nach Hause gebracht . ;bringen;ich;ihn;das;S-AV-D-A-V;n3;2;0.576911
-207;30919;CHI;"*CHI: aber [x 3] , ja [x 3] , ich , ja , ich geb(e) ihr diesen Bär . {0x15}%snd:""030919""_1224516_1231192{0x15}";geben;ich;ihr;Bär;S-V-D-A;n3;2;1.0
-297;40506;CHI;*CHI: Mama , &mach [//] ja kannst du mir die &Kleb hm@o geben ? ;geben;du;mir;Kleb;MV-S-D-A-V;n3;3;1.0
-257;40309;CHI;*CHI: kannst du mir dies hier mal reintun ? ;reintun;du;mir;dies;MV-S-D-A-V;n3;3;1.0
-295;40506;CHI;*CHI: Mama , du bringst mir den [/] den [/] den  M+D+Aufkleber [% MA] xxx . ;bringen;du;mir;Aufkleber;S-V-D-A;n3;3;1.0
-287;40505;CHI;*CHI: kannst du mir den Luftballon draufxx ? ;draufxx;du;mir;Luftballon;MV-S-D-A-V;n3;3;1.0
-279;40504;CHI;*CHI: Mama , kannst du mir den Luftballon draufsetzen ? ;draufsetzen;du;mir;Luftballon;MV-S-D-A-V;n3;3;1.0
-270;40407;CHI;*CHI: kannst du mir eins vorlesen ? ;vorlesen;du;mir;eins;MV-S-D-A-V;n3;3;1.0
-296;40506;CHI;*CHI: kannst du mir die M+D+Aufkleber geben ? ;geben;du;mir;Aufkleber;MV-S-D-A-V;n3;3;1.0
-285;40505;CHI;*CHI: und derweilst pump ich meinen Luftballon auf , aber nur wenn du xx mir den draufmachst . ;draufmachen;du;mir;den;S-D-A-V;n3;3;1.0
-286;40505;CHI;*CHI:  [% stoehnt] kannst du mir das draufmachen ? ;draufmachen;du;mir;das;MV-S-D-A-V;n3;3;1.0
-298;40506;CHI;*CHI: Mama , kannst du mir des [: das] mal wegmachen hier ? ;wegmachen;du;mir;das;MV-S-D-A-V;n3;3;1.0
-264;40310;CHI;*CHI: ja [/] ja , dann koennten wir ihm auch mal 'n Klappkarte schicken . ;schicken;wir;ihm;Klappkarte;MV-S-D-A-V;n3;Noise;0.0
-202;30917;CHI;*CHI: +< weil ich g(e)rad(e) der Mama den Pizzateig rausgeholt hab . ;rausholen;ich;Mama;Pizzateig;S-D-A-V-AV;n3;Noise;0.0
-204;30917;CHI;*CHI: das kann man nich(t) lueften , das [/] das  sagt man erst Heiligabend den Eltern auf . ;aufsagen;man;Eltern;das;A-V-S-D;n3;Noise;0.0
-221;31017;CHI;*CHI: ein Halstuch von mir will ich Wilhelmine geben [% MA] . ;geben;ich;Wilhelmine;Halstuch;A-MV-S-D-V;n3;Noise;0.0
-230;31111;CHI;*CHI: <den [/] den  mal> [///] den Maennchen verschaff ich hellblaue . ;verschaffen;ich;Männchen;hellblaue;D-V-S-A;n3;Noise;0.0
-231;31112;CHI;*CHI: +< er hat uns alles gesagt . ;sagen;er;uns;alles;S-AV-D-A-V;n3;Noise;0.0
-214;31015;CHI;*CHI: er hat mir auch eine Taschenlampe gebracht . ;bringen;er;mir;Taschenlampe;S-AV-D-A-V;n3;Noise;0.0
-261;40310;CHI;*CHI: ja , weil er uns immer so Klappkarten schickt . ;schicken;er;uns;Klappkarten;S-D-A-V;n3;Noise;0.0
-259;40309;CHI;*CHI: Katze zieh ich immer die Steine raus . ;rausziehen;ich;Katze;Steine;D-V-S-A;n3;Noise;0.0
-260;40310;CHI;*CHI: die haben dem Baecker die Brezeln geklaut . ;klauen;die;Bäcker;Brezeln;S-AV-D-A-V;n3;Noise;0.0
-258;40309;CHI;*CHI: <und noch> [//] ja [/] wie [/] ja und noch wie ich den Koenigen von xxx immer die Kette drumgemacht hatte . ;drummachen;ich;Königen;Kette;S-D-A-V-AV;n3;Noise;0.0
-233;31112;CHI;*CHI: sie haben uns auch die Zentrale gezeigt +... ;zeigen;sie;uns;Zentrale;S-AV-D-A-V;n3;Noise;0.0
-244;40118;CHI;*CHI: ja [/] hm@o , ja lasst mir 's da liegen . ;liegen;[imp:2p];mir;es;MV-D-A-V;n3;Noise;0.0
-248;40213;CHI;*CHI: ja , die Tiere sagst du mir aber . ;sagen;du;mir;Tiere;A-V-S-D;n3;Noise;0.0
-237;40020;CHI;*CHI: ja , da [//] das sind hm@o Spielzeuge , die mir die Swantje mitgebracht hat . ;mitbringen;Swantje;mir;es;A-D-S-V-AV;n3;Noise;0.0
-209;31013;CHI;*CHI: wo ich Wilhelmine ein(e)s ausleih(e) . ;ausleihen;ich;Wilhelmine;eins;S-D-A-V;n3;Noise;0.0
-201;30917;CHI;*CHI: ich hab der Mama den [/] den  Pizza+Teig rausgebracht . ;rausbringen;ich;Mama;Pizzateig;S-AV-D-A-V;n3;Noise;0.0
-283;40504;CHI;*CHI: +< und aehm@o , Papa is(t) g(e)rade in 'ner Klinik und wir bringen ihm gerade ein Pack Schokolade und ein Paeckchen mit . ;mitbringen;wir;ihm;Pack;S-V-D-A;n3;Noise;0.0
-277;40503;CHI;*CHI: ja , ich ueberreiche es ihr . ;überreichen;ich;ihr;es;S-V-A-D;n3;Noise;0.0
-278;40503;CHI;*CHI: hier haben wir noch schoene Muscheln , die wir Gertrud schenken koennen . ;schenken;wir;Gertrud;die;A-S-D-V-MV;n3;Noise;0.0
-268;40406;CHI;*CHI: aeh@o , kann mir mal jemand den rausholen ? ;rausholen;jemand;mir;den;MV-D-S-A-V;n3;Noise;0.0
-272;40409;CHI;*CHI: ja [/] ja [/] ja  Papa , hat 's mir mitgebracht . ;mitbringen;Papa;mir;es;S-AV-A-D-V;n3;Noise;0.0
-293;40505;CHI;*CHI: hm@o , und ihn bringen wir gesundes Obst mit . ;mitbringen;wir;ihn;Obst;D-V-S-A;n3;Noise;0.0
-290;40505;CHI;*CHI: kann mir mal jemand bitte den Nupsi@f draufmachen ? ;draufmachen;jemand;mir;Nupsi;MV-D-S-A-V;n3;Noise;0.0
-291;40505;CHI;*CHI:  [% lacht] kann mir des [: das] jemand machen ? ;machen;jemand;mir;das;MV-D-A-S-V;n3;Noise;0.0
-292;40505;CHI;"*CHI: ich versuch(e) , dir damit die Haare rauszukehren . {0x15}%snd:""040505""_1612546_1617448{0x15}";rauskehren;;dir;Haare;D-A-V;n3;Noise;0.0
+ID;File;Speaker;Utterance;Verb;Subject;DO;AO;Argument order;network_layer;Cluster;Membership_Probability;Node_strength;Within_cluster_strength;Avg_within_cluster_edge_weight;Avg_outside_cluster_edge_weight;Within_minus_outside_avg
+219;31017;CHI;*CHI: mach [% MA] mir [% MA] den Anfang hier vorn(e) . ;machen;[imp:2s];mir;Anfang;V-D-A;n3;1;1.0;31.447525;7.287218;0.728722;0.271464;0.457258
+220;31017;CHI;*CHI: mach mir den Anfang xxx . ;machen;[imp:2s];mir;Anfang;V-D-A;n3;1;1.0;31.447525;7.287218;0.728722;0.271464;0.457258
+245;40118;CHI;*CHI: +< ja , oeffne mir das . ;öffnen;[imp:2s];mir;das;V-D-A;n3;1;1.0;31.725355;7.174757;0.717476;0.275849;0.441626
+246;40118;CHI;*CHI: ja , oeffne mir das . ;öffnen;[imp:2s];mir;das;V-D-A;n3;1;1.0;31.725355;7.174757;0.717476;0.275849;0.441626
+296;40506;CHI;*CHI: kannst du mir die M+D+Aufkleber geben ? ;geben;du;mir;Aufkleber;MV-S-D-A-V;n3;3;1.0;36.130699;6.377985;0.708665;0.330586;0.378079
+286;40505;CHI;*CHI:  [% stoehnt] kannst du mir das draufmachen ? ;draufmachen;du;mir;das;MV-S-D-A-V;n3;3;1.0;35.678562;6.33602;0.704002;0.326028;0.377974
+279;40504;CHI;*CHI: Mama , kannst du mir den Luftballon draufsetzen ? ;draufsetzen;du;mir;Luftballon;MV-S-D-A-V;n3;3;1.0;32.596886;6.26738;0.696376;0.29255;0.403825
+298;40506;CHI;*CHI: Mama , kannst du mir des [: das] mal wegmachen hier ? ;wegmachen;du;mir;das;MV-S-D-A-V;n3;3;1.0;35.456024;6.225929;0.69177;0.324779;0.366991
+257;40309;CHI;*CHI: kannst du mir dies hier mal reintun ? ;reintun;du;mir;dies;MV-S-D-A-V;n3;3;1.0;34.278988;6.14991;0.683323;0.312545;0.370778
+284;40505;CHI;*CHI: <xxx mach mir den Ballon &dra> [% mit hoher Stimme] . ;machen;[imp:2s];mir;Ballon;V-D-A;n3;1;1.0;30.48517;6.823242;0.682324;0.265864;0.41646
+297;40506;CHI;*CHI: Mama , &mach [//] ja kannst du mir die &Kleb hm@o geben ? ;geben;du;mir;Kleb;MV-S-D-A-V;n3;3;1.0;34.183971;6.089252;0.676584;0.312164;0.36442
+269;40407;CHI;*CHI: na@o , hol mir mal gleich gelb . ;holen;[imp:2s];mir;gelb;V-D-A;n3;1;1.0;29.928135;6.660958;0.666096;0.261429;0.404667
+270;40407;CHI;*CHI: kannst du mir eins vorlesen ? ;vorlesen;du;mir;eins;MV-S-D-A-V;n3;3;1.0;32.873394;5.883725;0.653747;0.299885;0.353862
+294;40506;CHI;*CHI: xx sollen wir [///] reich [% MA] mir mal bitte die M+D+Aufkleber . ;reichen;[imp:2s];mir;Aufkleber;V-D-A;n3;1;1.0;27.789814;6.375259;0.637526;0.240613;0.396913
+213;31015;CHI;*CHI: ja , <giess mir> [//] giess uns das ein . ;eingießen;[imp:2s];uns;das;V-D-A;n3;1;1.0;26.53944;6.243574;0.624357;0.228043;0.396314
+287;40505;CHI;*CHI: kannst du mir den Luftballon draufxx ? ;draufxx;du;mir;Luftballon;MV-S-D-A-V;n3;3;1.0;25.513432;5.57577;0.61953;0.22153;0.398
+203;30917;CHI;*CHI: +< ja , ich zeig dir das . ;zeigen;ich;dir;das;S-V-D-A;n3;2;1.0;48.781273;31.545652;0.606647;0.366715;0.239932
+266;40312;CHI;"*CHI: ja , ich zeig(e) dir welche . {0x15}%snd:""040311""_1911071_1913997{0x15}";zeigen;ich;dir;welche;S-V-D-A;n3;2;1.0;46.809238;30.765028;0.591635;0.341366;0.250269
+239;40020;CHI;*CHI: ich aeh@o schenke dir ein Rot . ;schenken;ich;dir;die;S-V-D-A;n3;2;1.0;46.965153;30.392836;0.584478;0.352602;0.231875
+299;40506;CHI;*CHI: und ich geb dir Geld . ;geben;ich;dir;Geld;S-V-D-A;n3;2;0.943069;46.68161;30.199789;0.580765;0.350677;0.230088
+255;40308;CHI;*CHI: ich zeige dir 's . ;zeigen;ich;dir;es;S-V-D-A;n3;2;1.0;45.856731;30.002201;0.576965;0.33733;0.239635
+262;40310;CHI;*CHI: ja , ich zeige dir 's . ;zeigen;ich;dir;es;S-V-D-A;n3;2;1.0;45.856731;30.002201;0.576965;0.33733;0.239635
+254;40308;CHI;*CHI: +< ja , ich zeig dir 's . ;zeigen;ich;dir;es;S-V-D-A;n3;2;1.0;45.856731;30.002201;0.576965;0.33733;0.239635
+222;31017;CHI;*CHI: ich geb ihr das da . ;geben;ich;ihr;das;S-V-D-A;n3;2;1.0;46.179649;29.798218;0.573043;0.348541;0.224502
+238;40020;CHI;*CHI: +< ich schenke dir ein Rot . ;schenken;ich;dir;Rot;S-V-D-A;n3;2;1.0;43.938293;28.533583;0.548723;0.32776;0.220963
+218;31017;CHI;*CHI:  [% lautiert] xxx macht [% MA] mir den Aufdreh_Anfang@c . ;machen;[3s];mir;Anfang;V-D-A;n3;1;1.0;29.647524;5.487219;0.548722;0.271464;0.277258
+212;31014;CHI;*CHI: ich geb dir 's nochmal zurueck . ;zurückgeben;ich;dir;es;S-V-D-A;n3;2;1.0;43.545864;28.103107;0.540444;0.328569;0.211875
+263;40310;CHI;*CHI: +< xxx Katze , ich will dir die zeigen , guck mal , das sind die Branda+Inseln .;zeigen;ich;dir;die;S-MV-D-A-V;n3;2;0.7542;44.507809;28.09539;0.540296;0.3492;0.191096
+232;31112;CHI;*CHI: ich geb ihr Eule &=vocalizes , Eule g(e)rade nicht . ;geben;ich;ihr;Eule;S-V-D-A;n3;2;1.0;42.874481;28.095078;0.54029;0.314455;0.225835
+207;30919;CHI;"*CHI: aber [x 3] , ja [x 3] , ich , ja , ich geb(e) ihr diesen Bär . {0x15}%snd:""030919""_1224516_1231192{0x15}";geben;ich;ihr;Bär;S-V-D-A;n3;2;1.0;42.767193;28.067974;0.539769;0.312749;0.227019
+234;40018;CHI;*CHI: ich geb ihr Laemmchen . ;geben;ich;ihr;Lämmchen;S-V-D-A;n3;2;1.0;42.682522;28.031933;0.539076;0.311715;0.227361
+295;40506;CHI;*CHI: Mama , du bringst mir den [/] den [/] den  M+D+Aufkleber [% MA] xxx . ;bringen;du;mir;Aufkleber;S-V-D-A;n3;3;1.0;38.315819;4.848742;0.538749;0.371856;0.166893
+267;40406;CHI;*CHI: +< ja ich [/] ich [/] ich  halt [///] ich mach ihr den Finger .;machen;ich;ihr;Finger;S-V-D-A;n3;2;0.873664;43.031258;27.904987;0.536634;0.321836;0.214799
+271;40407;CHI;*CHI: ja [/] ja [/] ja [/] ja  komm mal , dann zeig ich dir sie . ;zeigen;ich;dir;sie;V-S-A-D;n3;2;0.717585;44.155197;27.567383;0.530142;0.352932;0.17721
+285;40505;CHI;*CHI: und derweilst pump ich meinen Luftballon auf , aber nur wenn du xx mir den draufmachst . ;draufmachen;du;mir;den;S-D-A-V;n3;3;1.0;31.950884;4.770859;0.530095;0.302;0.228095
+240;40115;CHI;*CHI: <hm@o , du kriegt> [//] dir leih ich den V+W+Kaefer aus und ich kriege dafuer den Raketens(ch)lepper . ;ausleihen;ich;dir;Käfer;S-V-D-A;n3;2;0.708191;42.509609;27.352215;0.526004;0.322498;0.203506
+247;40211;CHI;*CHI: hm@o , ich will dir eins zeigen . ;zeigen;ich;dir;eins;S-MV-D-A-V;n3;2;0.7542;43.162388;27.256887;0.524171;0.338415;0.185756
+251;40215;CHI;*CHI: aeh@o , ich will mal dir was sagen , Mama . ;sagen;ich;dir;was;S-MV-D-A-V;n3;2;0.7542;43.230038;27.075109;0.520675;0.343722;0.176953
+242;40116;CHI;*CHI: +< da geb(e) ich dir die . ;geben;ich;dir;die;V-S-D-A;n3;2;0.697293;43.853344;26.911917;0.517537;0.360456;0.157081
+249;40215;CHI;*CHI: mach das mir ab . ;abmachen;[imp:2s];mir;das;V-A-D;n3;1;1.0;28.654827;5.167665;0.516766;0.263901;0.252866
+208;31013;CHI;"*CHI: xxx nee@o , ich leih ihr nichts [: nichts] aus . {0x15}%snd:""031013""_896708_900110{0x15}";ausleihen;ich;ihr;nichts;S-V-D-A;n3;2;0.831344;41.104111;26.797441;0.515335;0.304397;0.210938
+289;40505;CHI;*CHI: +< xxx die Sachen , die ich dir gesagt hab und einen Kaeseladen . ;sagen;ich;dir;die;A-S-D-V-AV;n3;2;0.704598;42.949528;26.428707;0.508244;0.351507;0.156738
+282;40504;CHI;"*CHI: ich mal [% MA] ihn noch Haare . {0x15}%snd:""040504""_533549_539609{0x15}";malen;ich;ihn;Haare;S-V-D-A;n3;2;0.57344;39.299175;26.128391;0.502469;0.280229;0.22224
+216;31015;CHI;*CHI: hm@o , das hab ich [!!] dir weggenommen . ;wegnehmen;ich;dir;das;A-AV-S-D-V;n3;2;0.599913;42.923145;26.060112;0.501156;0.358788;0.142368
+256;40308;CHI;*CHI: dir zeig ich den Flaschengeist . ;zeigen;ich;dir;Flaschengeist;D-V-S-A;n3;2;0.541604;40.919201;25.344009;0.487385;0.331387;0.155998
+228;31111;CHI;*CHI: ja , ich verschaffe der rote Haare . ;verschaffen;ich;der;Haare;S-V-D-A;n3;2;0.57344;37.739376;25.269485;0.485952;0.265317;0.220635
+217;31015;CHI;*CHI: das hab ich dir auch weggeschnappt . ;wegschnappen;ich;dir;das;A-AV-S-D-V;n3;2;0.599913;41.41404;25.239262;0.48537;0.344144;0.141226
+215;31015;CHI;*CHI: +< was ich dir berichten konnte . ;berichten;ich;dir;was;A-S-D-V-MV;n3;2;0.683102;40.473286;25.123999;0.483154;0.326581;0.156573
+223;31109;CHI;*CHI: ich geb mal rot eins , xx rot mal einen Schups . ;geben;ich;rot;eins;S-V-D-A;n3;2;0.656829;37.949039;25.100161;0.482695;0.27338;0.209315
+241;40116;CHI;*CHI: ich koennte dir hoechstens einen [% MA] xx Loewen oder einen blauen Loewen anbieten . ;anbieten;ich;dir;Löwen;S-MV-D-A-V;n3;2;0.7542;40.05933;25.055679;0.48184;0.319227;0.162613
+235;40018;CHI;*CHI: warum hab ich dir die nich(t) kaputtgemacht ? ;kaputtmachen;ich;dir;die;AV-S-D-A-V;n3;2;0.62108;40.878208;25.034941;0.481441;0.337091;0.14435
+253;40308;CHI;*CHI: ich hab jetzt drei , Buch hab ich dir gegeben . ;haben;ich;dir;Buch;A-AV-S-D-V;n3;2;0.599913;40.165859;25.019522;0.481145;0.322262;0.158882
+281;40504;CHI;*CHI: nee@o , ich mal ihn ein+paar &Ges [//] aehm@o Mondgesicht(er) . ;malen;ich;ihn;Mondgesicht;S-V-D-A;n3;2;0.57344;37.307835;24.961727;0.480033;0.262683;0.21735
+205;30919;CHI;*CHI: nun leiste Kuelwalda noch ein+bisschen Gesellschaft , du . ;leisten;[imp:2s];Kuelwalda;Gesellschaft;V-D-A;n3;1;0.705746;15.488043;4.798135;0.479813;0.120111;0.359702
+210;31014;CHI;*CHI: ich hab ihn das zum nach Hause gebracht . ;bringen;ich;ihn;das;S-AV-D-A-V;n3;2;0.576911;41.176929;24.456873;0.470324;0.355746;0.114579
+250;40215;CHI;*CHI: das macht mir so Spass , puzzlen . ;machen;das;mir;Spaß;S-V-D-A;n3;2;0.578893;41.071575;24.222687;0.465821;0.358487;0.107334
+206;30919;CHI;*CHI: ich hab ihr Ferkel noch gegeben . ;geben;ich;ihr;Ferkel;S-AV-D-A-V;n3;2;0.662078;39.256626;24.056759;0.46263;0.323401;0.139229
+226;31110;CHI;*CHI: ja [/] ja , am dreissigs bei ihren Geburtstag geb ich sie ihr wieder +/. ;wiedergeben;ich;ihr;sie;V-S-A-D;n3;2;0.717585;38.414543;23.983074;0.461213;0.307053;0.15416
+265;40311;CHI;*CHI: <ja , ich> [/] ja , ich wollte sie Mama zeigen , aber dann war sie schon weg . ;zeigen;ich;Mama;sie;S-MV-A-D-V;n3;2;0.571343;37.96487;23.669252;0.455178;0.304162;0.151016
+236;40019;CHI;*CHI: Witti , ich hab dir ein Gefaengnis gebaut , Witti . ;bauen;ich;dir;Gefängnis;S-AV-D-A-V;n3;2;0.529985;38.751724;23.434332;0.45066;0.325902;0.124758
+243;40116;CHI;*CHI: das Flugzeug hab(e) ich sowieso euch geschen(kt) . ;schenken;ich;euch;Flugzeug;A-AV-S-D-V;n3;2;0.596347;37.783802;23.361876;0.449267;0.30685;0.142417
+274;40503;CHI;*CHI: dass sie immer an den Geburtstag denkt , wo ich ihr Muscheln geschenkt hab . ;schenken;ich;ihr;Muscheln;S-D-A-V-AV;n3;2;0.527561;37.289719;23.186434;0.445893;0.30007;0.145823
+225;31109;CHI;*CHI: ich will ihr den Platztrick zeigen . ;zeigen;ich;ihr;Platztrick;S-MV-D-A-V;n3;2;0.61823;34.797985;22.819866;0.438844;0.254854;0.18399
+224;31109;CHI;*CHI: ich will ihr den Platztrick zeigen . ;zeigen;ich;ihr;Platztrick;S-MV-D-A-V;n3;2;0.61823;34.797985;22.819862;0.438844;0.254854;0.18399
+211;31014;CHI;*CHI: ich zeig Wilhelmine meinen Pipimatz . ;zeigen;ich;Wilhelmine;Pipimatz;S-V-D-A;n3;2;0.514716;32.238617;22.425444;0.431259;0.208791;0.222468
+300;40507;CHI;*CHI: und weisst du , warum ich ihn Fred+Languste gebracht hab ? ;bringen;ich;ihn;Languste;S-D-A-V-AV;n3;2;0.527561;36.368019;22.275835;0.428381;0.299834;0.128548
+273;40410;CHI;*CHI: <Oma , hast du Durst> [/] Oma , hast du Durst  da wuerd ich dir doch glatt Sprudel einschenken . ;einschenken;ich;dir;Sprudel;AV-S-D-A-V;n3;2;0.62108;36.051308;22.069178;0.424407;0.297492;0.126915
+229;31111;CHI;*CHI: der [% MA] hab ich mal rote Haare verschafft . ;verschaffen;ich;der;Haare;D-AV-S-A-V;n3;2;0.57344;33.139374;21.069483;0.405182;0.256806;0.148376
+280;40504;CHI;"*CHI: Papa hab(e) ich was ganz schwieriges gemalt . {0x15}%snd:""040504""_119715_124510{0x15}";malen;ich;Papa;was;D-AV-S-A-V;n3;2;0.505707;33.229172;21.016972;0.404173;0.259834;0.144338
+288;40505;CHI;*CHI: ja [/] ja [/] ja , was ich Papa letztes Mal gemalt habe . ;malen;ich;Papa;was;A-S-D-V-AV;n3;2;0.505707;33.229168;21.01697;0.404172;0.259834;0.144338
+227;31111;CHI;"*CHI: und der da mal ich rote . {0x15}%snd:""031111""_3306531_3309166{0x15}";malen;ich;der;Haare;D-V-S-A;n3;2;0.57344;32.672493;20.600563;0.396165;0.25685;0.139315
+252;40215;CHI;*CHI: puzzlen macht mir so Spass . ;machen;Puzzeln;mir;Spaß;S-V-D-A;n3;2;0.578893;35.059601;20.19302;0.388327;0.31631;0.072017
+275;40503;CHI;*CHI: Gertrud schenk ich zum Geburtstag noch ein+paar Muscheln . ;schenken;ich;Gertrud;Muscheln;D-V-S-A;n3;2;0.527561;31.350393;19.499918;0.374998;0.252138;0.122861
+276;40503;CHI;*CHI: das Kippbild schenk ich Gertrud . ;schenken;ich;Gertrud;Kippbild;A-V-S-D;n3;2;0.527561;29.94416;18.504198;0.35585;0.243403;0.112447
+291;40505;CHI;*CHI:  [% lacht] kann mir des [: das] jemand machen ? ;machen;jemand;mir;das;MV-D-A-S-V;n3;Noise;0.0;39.801838;8.774279;0.350971;0.419291;-0.06832
+268;40406;CHI;*CHI: aeh@o , kann mir mal jemand den rausholen ? ;rausholen;jemand;mir;den;MV-D-S-A-V;n3;Noise;0.0;35.77047;8.474376;0.338975;0.368866;-0.029891
+233;31112;CHI;*CHI: sie haben uns auch die Zentrale gezeigt +... ;zeigen;sie;uns;Zentrale;S-AV-D-A-V;n3;Noise;0.0;34.59399;8.405127;0.336205;0.353904;-0.017698
+201;30917;CHI;*CHI: ich hab der Mama den [/] den  Pizza+Teig rausgebracht . ;rausbringen;ich;Mama;Pizzateig;S-AV-D-A-V;n3;Noise;0.0;32.397022;8.247236;0.329889;0.326348;0.003541
+293;40505;CHI;*CHI: hm@o , und ihn bringen wir gesundes Obst mit . ;mitbringen;wir;ihn;Obst;D-V-S-A;n3;Noise;0.0;32.199066;8.173635;0.326945;0.324668;0.002277
+214;31015;CHI;*CHI: er hat mir auch eine Taschenlampe gebracht . ;bringen;er;mir;Taschenlampe;S-AV-D-A-V;n3;Noise;0.0;32.727386;8.16033;0.326413;0.331987;-0.005574
+231;31112;CHI;*CHI: +< er hat uns alles gesagt . ;sagen;er;uns;alles;S-AV-D-A-V;n3;Noise;0.0;33.223732;8.094664;0.323787;0.339582;-0.015795
+202;30917;CHI;*CHI: +< weil ich g(e)rad(e) der Mama den Pizzateig rausgeholt hab . ;rausholen;ich;Mama;Pizzateig;S-D-A-V-AV;n3;Noise;0.0;32.839008;8.011454;0.320458;0.335507;-0.015049
+283;40504;CHI;*CHI: +< und aehm@o , Papa is(t) g(e)rade in 'ner Klinik und wir bringen ihm gerade ein Pack Schokolade und ein Paeckchen mit . ;mitbringen;wir;ihm;Pack;S-V-D-A;n3;Noise;0.0;37.104984;8.003628;0.320145;0.393262;-0.073116
+277;40503;CHI;*CHI: ja , ich ueberreiche es ihr . ;überreichen;ich;ihr;es;S-V-A-D;n3;Noise;0.0;35.109428;7.776221;0.311049;0.369368;-0.058319
+290;40505;CHI;*CHI: kann mir mal jemand bitte den Nupsi@f draufmachen ? ;draufmachen;jemand;mir;Nupsi;MV-D-S-A-V;n3;Noise;0.0;32.317474;7.755267;0.310211;0.331922;-0.021711
+264;40310;CHI;*CHI: ja [/] ja , dann koennten wir ihm auch mal 'n Klappkarte schicken . ;schicken;wir;ihm;Klappkarte;MV-S-D-A-V;n3;Noise;0.0;32.801113;7.641568;0.305663;0.339994;-0.034331
+259;40309;CHI;*CHI: Katze zieh ich immer die Steine raus . ;rausziehen;ich;Katze;Steine;D-V-S-A;n3;Noise;0.0;31.801237;7.555971;0.302239;0.327639;-0.0254
+248;40213;CHI;*CHI: ja , die Tiere sagst du mir aber . ;sagen;du;mir;Tiere;A-V-S-D;n3;Noise;0.0;34.030407;7.504502;0.30018;0.358458;-0.058278
+272;40409;CHI;*CHI: ja [/] ja [/] ja  Papa , hat 's mir mitgebracht . ;mitbringen;Papa;mir;es;S-AV-A-D-V;n3;Noise;0.0;31.037142;7.496716;0.299869;0.318114;-0.018245
+221;31017;CHI;*CHI: ein Halstuch von mir will ich Wilhelmine geben [% MA] . ;geben;ich;Wilhelmine;Halstuch;A-MV-S-D-V;n3;Noise;0.0;31.488775;7.101192;0.284048;0.329562;-0.045514
+209;31013;CHI;*CHI: wo ich Wilhelmine ein(e)s ausleih(e) . ;ausleihen;ich;Wilhelmine;eins;S-D-A-V;n3;Noise;0.0;30.325665;7.067406;0.282696;0.314301;-0.031605
+230;31111;CHI;*CHI: <den [/] den  mal> [///] den Maennchen verschaff ich hellblaue . ;verschaffen;ich;Männchen;hellblaue;D-V-S-A;n3;Noise;0.0;31.156063;7.065534;0.282621;0.325548;-0.042926
+204;30917;CHI;*CHI: das kann man nich(t) lueften , das [/] das  sagt man erst Heiligabend den Eltern auf . ;aufsagen;man;Eltern;das;A-V-S-D;n3;Noise;0.0;29.171867;6.995957;0.279838;0.299674;-0.019836
+261;40310;CHI;*CHI: ja , weil er uns immer so Klappkarten schickt . ;schicken;er;uns;Klappkarten;S-D-A-V;n3;Noise;0.0;27.643322;6.961117;0.278445;0.279489;-0.001045
+237;40020;CHI;*CHI: ja , da [//] das sind hm@o Spielzeuge , die mir die Swantje mitgebracht hat . ;mitbringen;Swantje;mir;es;A-D-S-V-AV;n3;Noise;0.0;28.452515;6.825516;0.273021;0.292257;-0.019236
+278;40503;CHI;*CHI: hier haben wir noch schoene Muscheln , die wir Gertrud schenken koennen . ;schenken;wir;Gertrud;die;A-S-D-V-MV;n3;Noise;0.0;28.544952;6.759945;0.270398;0.294392;-0.023994
+260;40310;CHI;*CHI: die haben dem Baecker die Brezeln geklaut . ;klauen;die;Bäcker;Brezeln;S-AV-D-A-V;n3;Noise;0.0;23.688213;6.587645;0.263506;0.231089;0.032417
+244;40118;CHI;*CHI: ja [/] hm@o , ja lasst mir 's da liegen . ;liegen;[imp:2p];mir;es;MV-D-A-V;n3;Noise;0.0;24.699497;5.572016;0.222881;0.258479;-0.035599
+258;40309;CHI;*CHI: <und noch> [//] ja [/] wie [/] ja und noch wie ich den Koenigen von xxx immer die Kette drumgemacht hatte . ;drummachen;ich;Königen;Kette;S-D-A-V-AV;n3;Noise;0.0;23.039959;5.261755;0.21047;0.240246;-0.029776
+292;40505;CHI;"*CHI: ich versuch(e) , dir damit die Haare rauszukehren . {0x15}%snd:""040505""_1612546_1617448{0x15}";rauskehren;;dir;Haare;D-A-V;n3;Noise;0.0;16.984112;3.335597;0.133424;0.184439;-0.051016

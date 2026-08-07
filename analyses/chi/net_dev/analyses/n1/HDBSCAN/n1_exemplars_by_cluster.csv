@@ -1,101 +1,101 @@
-ID;File;Speaker;Utterance;Verb;Subject;DO;AO;Argument order;network_layer;Cluster;Membership_Probability
-1;20103;CHI;*CHI: gib mir ander(e)s [?] . ;geben;[imp:2s];mir;anderes;V-D-A;n1;1;1.0
-29;20807;CHI;*CHI: gib mir mal das Ding . ;geben;[imp:2s];mir;Ding;V-D-A;n1;1;1.0
-28;20807;CHI;*CHI: gib mir mal den [/] den [/] den [/] den  +/. ;geben;[imp:2s];mir;den;V-D-A;n1;1;1.0
-44;20912;CHI;*CHI: [- diary] gib mir auch ein !;geben;[imp:2s];mir;ein;V-D-A;n1;1;1.0
-41;20909;CHI;*CHI: [- diary] gib mir das !;geben;[imp:2s];mir;das;V-D-A;n1;1;1.0
-42;20910;CHI;*CHI: vielleicht auch bringt dir was mit . ;mitbringen;[3s];dir;was;V-D-A;n1;1;0.853714
-43;20912;CHI;*CHI: [- diary] gib mir auch ein Schluck Wasser .;geben;[imp:2s];mir;Schluck;V-D-A;n1;1;1.0
-35;20829;CHI;*CHI: gib mir das Schinken . [+ diary];geben;[imp:2s];mir;Schinken;V-D-A;n1;1;1.0
-52;20922;CHI;*CHI: [- diary] mach mir mal Licht an .;anmachen;[imp:2s];mir;Licht;V-D-A;n1;1;1.0
-87;21108;CHI;*CHI: mach dir ein Bild davon . ;machen;;dir;Bild;V-D-A;n1;1;0.86208
-82;21024;CHI;*CHI: gebe dir das [/] das  grosse Auto . ;geben;[1s];dir;Auto;V-D-A;n1;1;1.0
-72;21018;CHI;*CHI: xx , oder , gib Papa noch mehr Kaffee . ;geben;[imp:2s];Papa;Kaffee;V-D-A;n1;1;1.0
-5;20228;CHI;*CHI: xxx auch Sonne auch Kuss geben ja [/] ja  . ;geben;;Sonne;Kuss;D-A-V;n1;2;0.698423
-10;20603;CHI;*CHI: [- diary] du hast dem Billi was gegeben !;geben;du;Billi;was;S-AV-D-A-V;n1;2;0.809386
-13;20620;CHI;*CHI: [- diary] eine Muenchener Strassenbahn # die hat dir Billi geschenkt .;schenken;Billi;dir;die;A-AV-D-S-V;n1;2;0.745459
-2;20228;CHI;*CHI: Halbmond auch Kuss geben . ;geben;;Halbmond;Kuss;D-A-V;n1;2;0.698423
-24;20729;CHI;*CHI: wieder [% MA] die Feuerwehrauto willst du mir zeigen . ;zeigen;du;mir;Feuerwehrauto;A-MV-S-D-V;n1;2;0.789627
-23;20724;CHI;*CHI: [- diary] du gibst mir die Butter .;geben;du;mir;Butter;S-V-D-A;n1;2;1.0
-17;20702;CHI;*CHI: und [/] und [/] und [/] und  Osterhase gibt Eule mal Ruhe . ;geben;Osterhase;Eule;Ruhe;S-V-D-A;n1;2;0.765538
-18;20702;CHI;*CHI: und Osterhase gibt Eule mal Ruhe . ;geben;Osterhase;Eule;Ruhe;S-V-D-A;n1;2;0.765538
-21;20722;CHI;*CHI: [- diary] gibst du mir die Wurst .;geben;du;mir;Wurst;S-V-D-A;n1;2;1.0
-22;20723;CHI;*CHI: xx du machst ihr Schuppen . ;machen;du;ihr;Schuppen;S-V-D-A;n1;2;1.0
-19;20711;CHI;*CHI: [- diary] das hat Papa dir gekauft .;kaufen;Papa;dir;das;A-AV-S-D-V;n1;2;0.745459
-20;20719;CHI;*CHI: [- diary] du willst keine gelbe Trambahn , weil die dir Mama nicht gekauft .;kaufen;Mama;dir;die;A-D-S-V;n1;2;0.745459
-31;20813;CHI;*CHI: Mäuse , wem sie die gleich schenken ? [+ diary];schenken;sie;wem;die;D-S-A-V;n1;2;0.70008
-30;20807;CHI;*CHI: [- diary] dann musst du mir das mal erklaeren .;erklären;du;mir;das;MV-S-D-A-V;n1;2;0.864332
-11;20615;CHI;*CHI: [- diary] du willst , dass Papa dir Schokolade gibt .;geben;Papa;dir;Schokolade;S-D-A-V;n1;2;0.733395
-12;20617;CHI;*CHI: [- diary] den V+W+Kaefer habe ich Vivien gegeben .;geben;ich;Vivien;Käfer;A-AV-S-D-V;n1;2;0.747136
-16;20702;CHI;*CHI: und ich muss dir dann die rein(sch)meissen fuer dir . ;reinschmeißen;ich;dir;die;S-MV-D-A-V;n1;2;0.853425
-6;20300;CHI;*CHI: [- diary] Elefant Loeffel geben .;geben;;Elefant;Löffel;D-A-V;n1;2;0.698423
-3;20228;CHI;*CHI: Sonne auch Kuss geben . ;geben;;Sonne;Kuss;D-A-V;n1;2;0.698423
-4;20228;CHI;*CHI: Sonne auch Kuss geben . ;geben;;Sonne;Kuss;D-A-V;n1;2;0.698423
-64;21007;CHI;*CHI: ach@o , und dann gibst du mir eine Spritze . ;geben;du;mir;Spritze;V-S-D-A;n1;2;1.0
-59;21000;CHI;*CHI: aber ich muss den Lastkran Raeder machen . ;machen;ich;Lastkran;Räder;S-MV-D-A-V;n1;2;0.764755
-51;20920;CHI;*CHI: [- diary] ein kleines Salzstaengelchen hast du mir gegeben .;geben;du;mir;Salzstange;A-AV-S-D-V;n1;2;1.0
-32;20819;CHI;*CHI: +< &=vocalizes Papa [/] Papa  hat mir ein Karte geschickt . ;schicken;Papa;mir;Karte;S-AV-D-A-V;n1;2;0.81501
-25;20801;CHI;*CHI: [- diary] mir reichst du noch eine Banane , die angeschlabbert ist .;reichen;du;mir;Banane;D-V-S-A;n1;2;0.812393
-26;20803;CHI;*CHI: [- diary] und ich koche dir was !;kochen;ich;dir;was;S-V-D-A;n1;2;0.966372
-34;20828;CHI;*CHI: [- diary] Mama schmiert dir gerade ein Brot .;schmieren;Mama;dir;Brot;S-V-D-A;n1;2;0.794647
-33;20824;CHI;*CHI: ja , du [% MA] du gibst den beiden ganz viele Autos . ;geben;du;beiden;Autos;S-V-D-A;n1;2;1.0
-40;20904;CHI;*CHI: ja , xxx <der hat mir dies gemacht> [/] der hat mir dies gemacht  . ;machen;der;mir;dies;S-AV-D-A-V;n1;2;0.884363
-39;20903;CHI;*CHI: [- diary] der Nikolaus hat mir ein Buch mitgebracht .;mitbringen;Nikolaus;mir;Buch;S-AV-D-A-V;n1;2;0.81501
-38;20900;CHI;*CHI: +< du gibst der auch einen . ;geben;du;der;Decke;S-V-D-A;n1;2;1.0
-37;20900;CHI;*CHI: ja [/] ja [/] ja , du gibst den auch einen . ;geben;du;den;einen;S-V-D-A;n1;2;1.0
-46;20914;CHI;*CHI: [- diary] bei uns ist kein Kellner , der uns Essen holt .;holen;der;uns;Essen;S-D-A-V;n1;2;0.796825
-47;20914;CHI;*CHI: [- diary] pass auf , ich erzaehl dir was , wie Zucker aus Kakao gemacht wird !;erzählen;ich;dir;was;S-V-D-A;n1;2;0.966372
-50;20918;CHI;*CHI: ich mach dem noch Zaehne . ;machen;ich;dem;Zähne;S-V-D-A;n1;2;0.918141
-36;20829;CHI;*CHI: [- diary] du schiebst mich das in den Mund .;schieben;du;mich;das;S-V-D-A;n1;2;1.0
-55;20926;CHI;*CHI: naja@o , &=vocalizes naja@o Frau+www hat mir einen Schein gegeben . ;geben;www;mir;Schein;S-AV-D-A-V;n1;2;0.782009
-57;20928;CHI;*CHI: [- diary] den hat dir die Oma geschenkt .;schenken;Oma;dir;den;A-AV-D-S-V;n1;2;0.745459
-58;21000;CHI;*CHI: ja [/] ja , du [/] du  gibst den allen einen Guten+Morgen+Kuss . ;geben;du;allen;Kuss;S-V-D-A;n1;2;1.0
-56;20926;CHI;*CHI: dir erst noch einen Kuss geben . ;geben;;dir;Kuss;D-A-V;n1;2;0.698423
-77;21022;CHI;*CHI: &=vocalizes , na@o , und jetzt verkaufe ich noch Mechthild dies xxx . ;verkaufen;ich;Mechthild;dies;V-S-D-A;n1;2;0.888182
-78;21022;CHI;*CHI: xxx &=vocalizes ja [/] ja , ich soll Mechthild das verkaufen . ;verkaufen;ich;Mechthild;das;S-MV-D-A-V;n1;2;0.888182
-80;21023;CHI;*CHI: ja [% MA] ich muss Mechthild einen Spritzer [% Spritze] in den Po geben . ;geben;ich;Mechthild;Spritzer;S-MV-D-A-V;n1;2;0.888182
-79;21022;CHI;*CHI: weil ich das Papa verkaufe . ;verkaufen;ich;Papa;das;S-A-D-V;n1;2;0.888182
-66;21008;CHI;*CHI: <Osterhase auch> [% MA] Nasenspray geben . ;geben;;Osterhase;Nasenspray;D-A-V;n1;2;0.698423
-68;21009;CHI;*CHI: +< und jetzt gebe ich ihnen schnelle [?] Augentropfen . ;geben;ich;ihnen;Augentropfen;V-S-D-A;n1;2;0.993104
-70;21012;CHI;*CHI: [- diary] weil ich gerade Papa ein Auto ausgeliehen habe .;ausleihen;ich;Papa;Auto;S-D-A-V-AV;n1;2;0.925125
-71;21017;CHI;*CHI: weil Feuer(werk) so laut i(st) , hab ich dir dein Hoernchen gegeben . ;geben;ich;dir;Hörnchen;AV-S-D-A-V;n1;2;0.946704
-65;21007;CHI;*CHI: na@o dann , geb ich ihm den grossen Kaefer+Auto . ;geben;ich;ihm;Auto;V-S-D-A;n1;2;0.993104
-14;20624;CHI;*CHI: <ich [% MA]> [/] ich [% MA]  Osterhase eine neue Windel anziehen . ;anziehen;ich;Osterhase;Windel;D-A-V;n1;2;0.698423
-8;20419;CHI;*CHI: ja [/] ja  Eichi [% MA] gibt Kuh Nuss . ;geben;Eichi;Kuh;Nuss;S-V-D-A;n1;2;0.765538
-9;20516;CHI;*CHI: [- diary] der macht uns Abendessen , der Papa .;machen;der;uns;Abendessen;S-V-D-A;n1;2;0.796825
-89;21113;CHI;*CHI: ja , die Helga hat mir die Bilderbuecher vorgelesen . ;vorlesen;Helga;mir;Bilderbücher;S-AV-D-A-V;n1;2;0.81501
-90;21113;CHI;*CHI: +< ja [/] ja , ich geb ihnen zwischendrin eine Karte . ;geben;ich;ihnen;Karte;S-V-D-A;n1;2;0.966372
-91;21113;CHI;*CHI: ja [/] ja  <ich habe Mama xxx> [//] ich gebe Mama auch eine [% MA] Karte mit ein Zug drauf . ;geben;ich;Mama;Karte;S-V-D-A;n1;2;0.966372
-92;21113;CHI;*CHI: ich geb Mechthild noch eine Karte . ;geben;ich;Mechthild;Karte;S-V-D-A;n1;2;0.966372
-84;21028;CHI;*CHI: [- diary] Vivien , ich lese es dich kurz vor .;vorlesen;ich;dich;es;S-V-D-A;n1;2;0.966372
-85;21101;CHI;*CHI: [- diary] ich habe Papa meine Gabel ausgeleiht .;ausleihen;ich;Papa;Gabel;S-AV-D-A-V;n1;2;0.95838
-86;21108;CHI;*CHI: hm@o , ja [% MA] ja , ich schliess dem Tuer auf . ;aufschließen;ich;dem;Tür;S-V-D-A;n1;2;0.918141
-88;21112;CHI;*CHI: ich stecke [=? zeige] Mama dies Auto . ;stecken;ich;Mama;Auto;S-V-D-A;n1;2;0.966372
-94;21114;CHI;*CHI: Mama , ich geb dir auch ein Karte mit ein Cargo drauf . ;geben;ich;dir;Karte;S-V-D-A;n1;2;0.966372
-95;21115;CHI;*CHI: [- diary] Papa , ich habe dir diese Banane hingelegt , dass du sie isst .;hinlegen;ich;dir;Banane;S-AV-D-A-V;n1;2;0.884363
-96;21116;CHI;*CHI: [- diary] ich habe dem Schiff eine Antenne gemacht .;machen;ich;Schiff;Antenne;S-AV-D-A-V;n1;2;0.808657
-97;21121;CHI;*CHI: mal dir was sagen . ;sagen;;dir;was;D-A-V;n1;2;0.698423
-81;21023;CHI;*CHI: [- diary] ich habe Mama den roten Pinsel gegeben .;geben;ich;Mama;Pinsel;S-AV-D-A-V;n1;2;0.95838
-83;21025;CHI;*CHI: xxx ja [/] ja [/] ja , ich hab Papa ein Buch gegeben . ;geben;ich;Papa;Buch;S-AV-D-A-V;n1;2;0.95838
-75;21022;CHI;*CHI: weil das ich Papa [% MA] schenke . ;schenken;ich;Papa;das;A-S-D-V;n1;2;0.888182
-76;21022;CHI;*CHI: das schenk ich Papa . ;schenken;ich;Papa;das;A-V-S-D;n1;2;0.888182
-100;21126;CHI;*CHI: ja [% MA] , <ich geb Mama vorne> [//] ich gebe Mama inzwischen die Sauce ## die ich mitgebracht habe . ;geben;ich;Mama;Sauce;S-V-D-A;n1;2;0.966372
-99;21123;CHI;*CHI: [- diary] nein [/] nein  Mama , ich habe dir schon etwas geholt .;holen;ich;dir;etwas;S-AV-D-A-V;n1;2;0.884363
-98;21122;CHI;*CHI: ja , ich will Mechthild ein Buch verkauf(en) +/. ;verkaufen;ich;Mechthild;Buch;S-MV-D-A-V;n1;2;0.888182
-60;21001;CHI;*CHI: +< ja [% MA] , je(tzt) soll ich dich deine Haare buersten . ;bürsten;ich;dich;Haare;MV-S-D-A-V;n1;Noise;0.0
-63;21007;CHI;*CHI: xxx gibt Eule und Osterhase eine Spritze . ;geben;[3s];Eule;Spritze;V-D-A;n1;Noise;0.0
-62;21005;CHI;*CHI: [- diary] Vivien keine Postkarte schenken , weil sie so eine in ihrem Zimmer hat .;schenken;;Vivien;Postkarte;D-A-V;n1;Noise;0.0
-61;21002;CHI;*CHI: ja [% MA] , der Muehle ein Dach gemacht . ;machen;;Mühle;Dach;D-A-V;n1;Noise;0.0
-48;20916;CHI;*CHI: ja , den Hund eine Hundehuette bauen . ;bauen;;Hund;Hundehütte;D-A-V;n1;Noise;0.0
-45;20913;CHI;*CHI: Auto Kindern gegeben . ;geben;;Kindern;Auto;D-A-V;n1;Noise;0.0
-7;20305;CHI;*CHI: Lea Geburtstagskuchen backen [=? machen] . ;backen;;Lea;Geburtstagskuchen;D-A-V;n1;Noise;0.0
-15;20626;CHI;*CHI: hat [% MA] ihn Billi weggenommen . ;wegnehmen;[3s];Billi;ihn;AV-A-D-V;n1;Noise;0.0
-27;20807;CHI;*CHI: waehlt euch irgendeine Farbe heraus . ;herauswählen;[imp:2p];euch;Farbe;V-D-A;n1;Noise;0.0
-54;20924;CHI;*CHI: da malt xx mir was . ;malen;[3s];mir;was;V-S-D-A;n1;Noise;0.0
-49;20916;CHI;*CHI: ja [% MA] , dem noch eine Pudelmuetze machen . ;machen;;dem;Pudelmütze;D-A-V;n1;Noise;0.0
-53;20922;CHI;*CHI: [- diary] nein , einer Zahnbuerste liest man nichts vor , mit der putzt man sich .;vorlesen;man;Zahnbürste;nichts;D-V-S-A;n1;Noise;0.0
-69;21011;CHI;*CHI: +< nein [% MA] nein , erstmal soll ich Eule xxx eine Geschichte [% MA] vorlesen . ;vorlesen;ich;Eule;Geschichte;MV-S-D-A-V;n1;Noise;0.0
-93;21114;CHI;*CHI: xxx bringt [/] # bringt den anderen xx das Essen . ;bringen;[3s];anderen;Essen;V-D-A;n1;Noise;0.0
-67;21008;CHI;"*CHI: das is(t) eine noch , die wir Peter fortschicken müssen . {0x15}%snd:""021008""_2618278_2623432{0x15}";fortschicken;wir;Peter;die;A-S-D-V-MV;n1;Noise;0.0
-73;21021;CHI;*CHI: gefragt , ob mir [=? wir] Hochbett macht . ;machen;[3s];mir;Hochbett;D-A-V;n1;Noise;0.0
-74;21021;CHI;*CHI: [- diary] ich gebe was fuer Mama , was Mama mir vorlesen kann .;vorlesen;Mama;mir;was;A-S-D-V-MV;n1;Noise;0.0
+ID;File;Speaker;Utterance;Verb;Subject;DO;AO;Argument order;network_layer;Cluster;Membership_Probability;Node_strength;Within_cluster_strength;Avg_within_cluster_edge_weight;Avg_outside_cluster_edge_weight;Within_minus_outside_avg
+1;20103;CHI;*CHI: gib mir ander(e)s [?] . ;geben;[imp:2s];mir;anderes;V-D-A;n1;1;1.0;34.616455;8.402526;0.763866;0.297886;0.46598
+44;20912;CHI;*CHI: [- diary] gib mir auch ein !;geben;[imp:2s];mir;ein;V-D-A;n1;1;1.0;34.411369;8.383382;0.762126;0.295773;0.466353
+41;20909;CHI;*CHI: [- diary] gib mir das !;geben;[imp:2s];mir;das;V-D-A;n1;1;1.0;35.42498;8.380207;0.761837;0.307327;0.45451
+29;20807;CHI;*CHI: gib mir mal das Ding . ;geben;[imp:2s];mir;Ding;V-D-A;n1;1;1.0;34.752579;8.320095;0.756372;0.300369;0.456003
+43;20912;CHI;*CHI: [- diary] gib mir auch ein Schluck Wasser .;geben;[imp:2s];mir;Schluck;V-D-A;n1;1;1.0;33.433121;8.135261;0.739569;0.287476;0.452093
+28;20807;CHI;*CHI: gib mir mal den [/] den [/] den [/] den  +/. ;geben;[imp:2s];mir;den;V-D-A;n1;1;1.0;33.370663;8.084093;0.734918;0.287347;0.44757
+35;20829;CHI;*CHI: gib mir das Schinken . [+ diary];geben;[imp:2s];mir;Schinken;V-D-A;n1;1;1.0;33.30722;8.045928;0.731448;0.28706;0.444388
+52;20922;CHI;*CHI: [- diary] mach mir mal Licht an .;anmachen;[imp:2s];mir;Licht;V-D-A;n1;1;1.0;27.429632;7.150153;0.650014;0.230449;0.419565
+72;21018;CHI;*CHI: xx , oder , gib Papa noch mehr Kaffee . ;geben;[imp:2s];Papa;Kaffee;V-D-A;n1;1;1.0;29.735907;6.826027;0.620548;0.26034;0.360208
+82;21024;CHI;*CHI: gebe dir das [/] das  grosse Auto . ;geben;[1s];dir;Auto;V-D-A;n1;1;1.0;32.277561;6.340011;0.576365;0.294745;0.28162
+87;21108;CHI;*CHI: mach dir ein Bild davon . ;machen;;dir;Bild;V-D-A;n1;1;0.86208;29.102076;5.728167;0.520742;0.265613;0.25513
+42;20910;CHI;*CHI: vielleicht auch bringt dir was mit . ;mitbringen;[3s];dir;was;V-D-A;n1;1;0.853714;28.369627;5.644667;0.513152;0.258238;0.254913
+94;21114;CHI;*CHI: Mama , ich geb dir auch ein Karte mit ein Cargo drauf . ;geben;ich;dir;Karte;S-V-D-A;n1;2;0.966372;42.358234;33.627048;0.480386;0.301075;0.179311
+90;21113;CHI;*CHI: +< ja [/] ja , ich geb ihnen zwischendrin eine Karte . ;geben;ich;ihnen;Karte;S-V-D-A;n1;2;0.966372;40.432819;32.281406;0.461163;0.281083;0.18008
+91;21113;CHI;*CHI: ja [/] ja  <ich habe Mama xxx> [//] ich gebe Mama auch eine [% MA] Karte mit ein Zug drauf . ;geben;ich;Mama;Karte;S-V-D-A;n1;2;0.966372;39.290195;31.627077;0.451815;0.264245;0.18757
+100;21126;CHI;*CHI: ja [% MA] , <ich geb Mama vorne> [//] ich gebe Mama inzwischen die Sauce ## die ich mitgebracht habe . ;geben;ich;Mama;Sauce;S-V-D-A;n1;2;0.966372;38.856956;31.242975;0.446328;0.262551;0.183777
+47;20914;CHI;*CHI: [- diary] pass auf , ich erzaehl dir was , wie Zucker aus Kakao gemacht wird !;erzählen;ich;dir;was;S-V-D-A;n1;2;0.966372;39.278534;30.805313;0.440076;0.29218;0.147896
+21;20722;CHI;*CHI: [- diary] gibst du mir die Wurst .;geben;du;mir;Wurst;S-V-D-A;n1;2;1.0;39.307354;30.433229;0.43476;0.306004;0.128756
+23;20724;CHI;*CHI: [- diary] du gibst mir die Butter .;geben;du;mir;Butter;S-V-D-A;n1;2;1.0;39.10302;30.337099;0.433387;0.302273;0.131114
+99;21123;CHI;*CHI: [- diary] nein [/] nein  Mama , ich habe dir schon etwas geholt .;holen;ich;dir;etwas;S-AV-D-A-V;n1;2;0.884363;38.215363;29.521782;0.42174;0.299779;0.121961
+92;21113;CHI;*CHI: ich geb Mechthild noch eine Karte . ;geben;ich;Mechthild;Karte;S-V-D-A;n1;2;0.966372;36.298553;29.441542;0.420593;0.236449;0.184145
+26;20803;CHI;*CHI: [- diary] und ich koche dir was !;kochen;ich;dir;was;S-V-D-A;n1;2;0.966372;37.125851;29.172693;0.416753;0.274247;0.142506
+83;21025;CHI;*CHI: xxx ja [/] ja [/] ja , ich hab Papa ein Buch gegeben . ;geben;ich;Papa;Buch;S-AV-D-A-V;n1;2;0.95838;36.662201;28.956114;0.413659;0.265727;0.147932
+71;21017;CHI;*CHI: weil Feuer(werk) so laut i(st) , hab ich dir dein Hoernchen gegeben . ;geben;ich;dir;Hörnchen;AV-S-D-A-V;n1;2;0.946704;37.414158;28.70492;0.41007;0.300319;0.109752
+65;21007;CHI;*CHI: na@o dann , geb ich ihm den grossen Kaefer+Auto . ;geben;ich;ihm;Auto;V-S-D-A;n1;2;0.993104;37.626801;28.596992;0.408528;0.311373;0.097156
+81;21023;CHI;*CHI: [- diary] ich habe Mama den roten Pinsel gegeben .;geben;ich;Mama;Pinsel;S-AV-D-A-V;n1;2;0.95838;36.150593;28.581852;0.408312;0.260991;0.147321
+88;21112;CHI;*CHI: ich stecke [=? zeige] Mama dies Auto . ;stecken;ich;Mama;Auto;S-V-D-A;n1;2;0.966372;34.720856;27.851097;0.397873;0.236888;0.160985
+50;20918;CHI;*CHI: ich mach dem noch Zaehne . ;machen;ich;dem;Zähne;S-V-D-A;n1;2;0.918141;34.674568;27.805382;0.39722;0.236869;0.160351
+58;21000;CHI;*CHI: ja [/] ja , du [/] du  gibst den allen einen Guten+Morgen+Kuss . ;geben;du;allen;Kuss;S-V-D-A;n1;2;1.0;34.90097;27.788374;0.396977;0.245262;0.151715
+95;21115;CHI;*CHI: [- diary] Papa , ich habe dir diese Banane hingelegt , dass du sie isst .;hinlegen;ich;dir;Banane;S-AV-D-A-V;n1;2;0.884363;35.102859;27.471436;0.392449;0.263153;0.129297
+37;20900;CHI;*CHI: ja [/] ja [/] ja , du gibst den auch einen . ;geben;du;den;einen;S-V-D-A;n1;2;1.0;34.557503;27.273832;0.389626;0.251161;0.138465
+68;21009;CHI;*CHI: +< und jetzt gebe ich ihnen schnelle [?] Augentropfen . ;geben;ich;ihnen;Augentropfen;V-S-D-A;n1;2;0.993104;34.914322;26.998123;0.385687;0.272972;0.112715
+38;20900;CHI;*CHI: +< du gibst der auch einen . ;geben;du;der;Decke;S-V-D-A;n1;2;1.0;34.060902;26.932968;0.384757;0.245791;0.138966
+16;20702;CHI;*CHI: und ich muss dir dann die rein(sch)meissen fuer dir . ;reinschmeißen;ich;dir;die;S-MV-D-A-V;n1;2;0.853425;34.728615;26.804893;0.382927;0.273232;0.109695
+51;20920;CHI;*CHI: [- diary] ein kleines Salzstaengelchen hast du mir gegeben .;geben;du;mir;Salzstange;A-AV-S-D-V;n1;2;1.0;35.635899;26.696972;0.381385;0.308239;0.073146
+33;20824;CHI;*CHI: ja , du [% MA] du gibst den beiden ganz viele Autos . ;geben;du;beiden;Autos;S-V-D-A;n1;2;1.0;33.678005;26.600346;0.380005;0.244057;0.135948
+64;21007;CHI;*CHI: ach@o , und dann gibst du mir eine Spritze . ;geben;du;mir;Spritze;V-S-D-A;n1;2;1.0;35.348499;26.324972;0.376071;0.311156;0.064915
+36;20829;CHI;*CHI: [- diary] du schiebst mich das in den Mund .;schieben;du;mich;das;S-V-D-A;n1;2;1.0;33.472027;26.15774;0.373682;0.252217;0.121465
+86;21108;CHI;*CHI: hm@o , ja [% MA] ja , ich schliess dem Tuer auf . ;aufschließen;ich;dem;Tür;S-V-D-A;n1;2;0.918141;31.921232;25.864876;0.369498;0.20884;0.160658
+9;20516;CHI;*CHI: [- diary] der macht uns Abendessen , der Papa .;machen;der;uns;Abendessen;S-V-D-A;n1;2;0.796825;33.416637;25.760302;0.368004;0.264012;0.103993
+22;20723;CHI;*CHI: xx du machst ihr Schuppen . ;machen;du;ihr;Schuppen;S-V-D-A;n1;2;1.0;32.554062;25.551975;0.365028;0.241451;0.123577
+11;20615;CHI;*CHI: [- diary] du willst , dass Papa dir Schokolade gibt .;geben;Papa;dir;Schokolade;S-D-A-V;n1;2;0.733395;33.857269;25.273882;0.361055;0.295979;0.065077
+80;21023;CHI;*CHI: ja [% MA] ich muss Mechthild einen Spritzer [% Spritze] in den Po geben . ;geben;ich;Mechthild;Spritzer;S-MV-D-A-V;n1;2;0.888182;31.803333;25.014732;0.357353;0.23409;0.123264
+34;20828;CHI;*CHI: [- diary] Mama schmiert dir gerade ein Brot .;schmieren;Mama;dir;Brot;S-V-D-A;n1;2;0.794647;32.140079;24.929506;0.356136;0.24864;0.107495
+40;20904;CHI;*CHI: ja , xxx <der hat mir dies gemacht> [/] der hat mir dies gemacht  . ;machen;der;mir;dies;S-AV-D-A-V;n1;2;0.884363;33.579987;24.874395;0.355348;0.300193;0.055156
+76;21022;CHI;*CHI: das schenk ich Papa . ;schenken;ich;Papa;das;A-V-S-D;n1;2;0.888182;31.674706;24.597956;0.351399;0.244026;0.107374
+75;21022;CHI;*CHI: weil das ich Papa [% MA] schenke . ;schenken;ich;Papa;das;A-S-D-V;n1;2;0.888182;31.674706;24.597956;0.351399;0.244026;0.107374
+84;21028;CHI;*CHI: [- diary] Vivien , ich lese es dich kurz vor .;vorlesen;ich;dich;es;S-V-D-A;n1;2;0.966372;30.437302;24.511608;0.350166;0.204334;0.145832
+55;20926;CHI;*CHI: naja@o , &=vocalizes naja@o Frau+www hat mir einen Schein gegeben . ;geben;www;mir;Schein;S-AV-D-A-V;n1;2;0.782009;33.088413;24.396549;0.348522;0.299719;0.048803
+10;20603;CHI;*CHI: [- diary] du hast dem Billi was gegeben !;geben;du;Billi;was;S-AV-D-A-V;n1;2;0.809386;31.778881;24.382532;0.348322;0.255047;0.093275
+12;20617;CHI;*CHI: [- diary] den V+W+Kaefer habe ich Vivien gegeben .;geben;ich;Vivien;Käfer;A-AV-S-D-V;n1;2;0.747136;31.219742;24.284678;0.346924;0.23914;0.107784
+18;20702;CHI;*CHI: und Osterhase gibt Eule mal Ruhe . ;geben;Osterhase;Eule;Ruhe;S-V-D-A;n1;2;0.765538;30.919735;24.026123;0.34323;0.237711;0.10552
+17;20702;CHI;*CHI: und [/] und [/] und [/] und  Osterhase gibt Eule mal Ruhe . ;geben;Osterhase;Eule;Ruhe;S-V-D-A;n1;2;0.765538;30.919735;24.026123;0.34323;0.237711;0.10552
+85;21101;CHI;*CHI: [- diary] ich habe Papa meine Gabel ausgeleiht .;ausleihen;ich;Papa;Gabel;S-AV-D-A-V;n1;2;0.95838;29.77491;23.934603;0.341923;0.20139;0.140533
+79;21022;CHI;*CHI: weil ich das Papa verkaufe . ;verkaufen;ich;Papa;das;S-A-D-V;n1;2;0.888182;30.598021;23.892429;0.34132;0.231227;0.110093
+32;20819;CHI;*CHI: +< &=vocalizes Papa [/] Papa  hat mir ein Karte geschickt . ;schicken;Papa;mir;Karte;S-AV-D-A-V;n1;2;0.81501;31.227749;23.570293;0.336718;0.26405;0.072668
+30;20807;CHI;*CHI: [- diary] dann musst du mir das mal erklaeren .;erklären;du;mir;das;MV-S-D-A-V;n1;2;0.864332;32.169102;23.496185;0.33566;0.299066;0.036594
+96;21116;CHI;*CHI: [- diary] ich habe dem Schiff eine Antenne gemacht .;machen;ich;Schiff;Antenne;S-AV-D-A-V;n1;2;0.808657;29.519608;23.444983;0.334928;0.20947;0.125459
+78;21022;CHI;*CHI: xxx &=vocalizes ja [/] ja , ich soll Mechthild das verkaufen . ;verkaufen;ich;Mechthild;das;S-MV-D-A-V;n1;2;0.888182;28.961351;22.873337;0.326762;0.209932;0.11683
+8;20419;CHI;*CHI: ja [/] ja  Eichi [% MA] gibt Kuh Nuss . ;geben;Eichi;Kuh;Nuss;S-V-D-A;n1;2;0.765538;29.089977;22.850508;0.326436;0.215154;0.111282
+56;20926;CHI;*CHI: dir erst noch einen Kuss geben . ;geben;;dir;Kuss;D-A-V;n1;2;0.698423;32.203926;22.768585;0.325265;0.325357;-9.1e-05
+19;20711;CHI;*CHI: [- diary] das hat Papa dir gekauft .;kaufen;Papa;dir;das;A-AV-S-D-V;n1;2;0.745459;30.518915;22.762434;0.325178;0.267465;0.057713
+20;20719;CHI;*CHI: [- diary] du willst keine gelbe Trambahn , weil die dir Mama nicht gekauft .;kaufen;Mama;dir;die;A-D-S-V;n1;2;0.745459;29.932346;22.329315;0.31899;0.262173;0.056817
+31;20813;CHI;*CHI: Mäuse , wem sie die gleich schenken ? [+ diary];schenken;sie;wem;die;D-S-A-V;n1;2;0.70008;29.217789;22.229626;0.317566;0.240971;0.076595
+39;20903;CHI;*CHI: [- diary] der Nikolaus hat mir ein Buch mitgebracht .;mitbringen;Nikolaus;mir;Buch;S-AV-D-A-V;n1;2;0.81501;29.947502;22.178265;0.316832;0.267905;0.048928
+70;21012;CHI;*CHI: [- diary] weil ich gerade Papa ein Auto ausgeliehen habe .;ausleihen;ich;Papa;Auto;S-D-A-V-AV;n1;2;0.925125;28.567486;22.147974;0.3164;0.221362;0.095037
+14;20624;CHI;*CHI: <ich [% MA]> [/] ich [% MA]  Osterhase eine neue Windel anziehen . ;anziehen;ich;Osterhase;Windel;D-A-V;n1;2;0.698423;28.937542;22.066853;0.315241;0.23692;0.07832
+77;21022;CHI;*CHI: &=vocalizes , na@o , und jetzt verkaufe ich noch Mechthild dies xxx . ;verkaufen;ich;Mechthild;dies;V-S-D-A;n1;2;0.888182;28.04492;21.987741;0.314111;0.208868;0.105242
+98;21122;CHI;*CHI: ja , ich will Mechthild ein Buch verkauf(en) +/. ;verkaufen;ich;Mechthild;Buch;S-MV-D-A-V;n1;2;0.888182;27.625736;21.985237;0.314075;0.1945;0.119575
+24;20729;CHI;*CHI: wieder [% MA] die Feuerwehrauto willst du mir zeigen . ;zeigen;du;mir;Feuerwehrauto;A-MV-S-D-V;n1;2;0.789627;29.526667;21.834642;0.311923;0.265242;0.046681
+25;20801;CHI;*CHI: [- diary] mir reichst du noch eine Banane , die angeschlabbert ist .;reichen;du;mir;Banane;D-V-S-A;n1;2;0.812393;29.074232;21.600834;0.308583;0.257703;0.05088
+46;20914;CHI;*CHI: [- diary] bei uns ist kein Kellner , der uns Essen holt .;holen;der;uns;Essen;S-D-A-V;n1;2;0.796825;28.814213;21.391518;0.305593;0.255955;0.049638
+57;20928;CHI;*CHI: [- diary] den hat dir die Oma geschenkt .;schenken;Oma;dir;den;A-AV-D-S-V;n1;2;0.745459;28.708076;21.263998;0.303771;0.256692;0.047079
+13;20620;CHI;*CHI: [- diary] eine Muenchener Strassenbahn # die hat dir Billi geschenkt .;schenken;Billi;dir;die;A-AV-D-S-V;n1;2;0.745459;28.778111;21.1458;0.302083;0.263183;0.0389
+59;21000;CHI;*CHI: aber ich muss den Lastkran Raeder machen . ;machen;ich;Lastkran;Räder;S-MV-D-A-V;n1;2;0.764755;26.583286;20.982735;0.299753;0.193122;0.106631
+97;21121;CHI;*CHI: mal dir was sagen . ;sagen;;dir;was;D-A-V;n1;2;0.698423;29.383698;20.151789;0.287883;0.318342;-0.030459
+73;21021;CHI;*CHI: gefragt , ob mir [=? wir] Hochbett macht . ;machen;[3s];mir;Hochbett;D-A-V;n1;Noise;0.0;27.805595;4.415318;0.275957;0.281811;-0.005853
+5;20228;CHI;*CHI: xxx auch Sonne auch Kuss geben ja [/] ja  . ;geben;;Sonne;Kuss;D-A-V;n1;2;0.698423;26.712749;19.080772;0.272582;0.263172;0.009411
+4;20228;CHI;*CHI: Sonne auch Kuss geben . ;geben;;Sonne;Kuss;D-A-V;n1;2;0.698423;26.712749;19.080772;0.272582;0.263172;0.009411
+3;20228;CHI;*CHI: Sonne auch Kuss geben . ;geben;;Sonne;Kuss;D-A-V;n1;2;0.698423;26.712749;19.080772;0.272582;0.263172;0.009411
+89;21113;CHI;*CHI: ja , die Helga hat mir die Bilderbuecher vorgelesen . ;vorlesen;Helga;mir;Bilderbücher;S-AV-D-A-V;n1;2;0.81501;25.930201;19.041494;0.272021;0.237542;0.03448
+6;20300;CHI;*CHI: [- diary] Elefant Loeffel geben .;geben;;Elefant;Löffel;D-A-V;n1;2;0.698423;26.554979;18.664085;0.26663;0.2721;-0.00547
+45;20913;CHI;*CHI: Auto Kindern gegeben . ;geben;;Kindern;Auto;D-A-V;n1;Noise;0.0;27.949713;4.217218;0.263576;0.285934;-0.022358
+49;20916;CHI;*CHI: ja [% MA] , dem noch eine Pudelmuetze machen . ;machen;;dem;Pudelmütze;D-A-V;n1;Noise;0.0;23.88937;4.131235;0.258202;0.23805;0.020152
+66;21008;CHI;*CHI: <Osterhase auch> [% MA] Nasenspray geben . ;geben;;Osterhase;Nasenspray;D-A-V;n1;2;0.698423;25.010323;17.661411;0.252306;0.253411;-0.001105
+2;20228;CHI;*CHI: Halbmond auch Kuss geben . ;geben;;Halbmond;Kuss;D-A-V;n1;2;0.698423;24.655857;17.541754;0.250596;0.245314;0.005283
+61;21002;CHI;*CHI: ja [% MA] , der Muehle ein Dach gemacht . ;machen;;Mühle;Dach;D-A-V;n1;Noise;0.0;21.221809;4.000471;0.250029;0.207486;0.042543
+48;20916;CHI;*CHI: ja , den Hund eine Hundehuette bauen . ;bauen;;Hund;Hundehütte;D-A-V;n1;Noise;0.0;19.777596;3.829004;0.239313;0.192152;0.047161
+62;21005;CHI;*CHI: [- diary] Vivien keine Postkarte schenken , weil sie so eine in ihrem Zimmer hat .;schenken;;Vivien;Postkarte;D-A-V;n1;Noise;0.0;21.183659;3.815271;0.238454;0.209258;0.029197
+74;21021;CHI;*CHI: [- diary] ich gebe was fuer Mama , was Mama mir vorlesen kann .;vorlesen;Mama;mir;was;A-S-D-V-MV;n1;Noise;0.0;28.205015;3.731206;0.2332;0.294865;-0.061665
+7;20305;CHI;*CHI: Lea Geburtstagskuchen backen [=? machen] . ;backen;;Lea;Geburtstagskuchen;D-A-V;n1;Noise;0.0;18.407892;3.626152;0.226634;0.178093;0.048541
+69;21011;CHI;*CHI: +< nein [% MA] nein , erstmal soll ich Eule xxx eine Geschichte [% MA] vorlesen . ;vorlesen;ich;Eule;Geschichte;MV-S-D-A-V;n1;Noise;0.0;25.771049;3.556239;0.222265;0.267648;-0.045383
+67;21008;CHI;"*CHI: das is(t) eine noch , die wir Peter fortschicken müssen . {0x15}%snd:""021008""_2618278_2623432{0x15}";fortschicken;wir;Peter;die;A-S-D-V-MV;n1;Noise;0.0;24.187748;3.31753;0.207346;0.251448;-0.044103
+63;21007;CHI;*CHI: xxx gibt Eule und Osterhase eine Spritze . ;geben;[3s];Eule;Spritze;V-D-A;n1;Noise;0.0;26.201025;3.311288;0.206956;0.27578;-0.068824
+54;20924;CHI;*CHI: da malt xx mir was . ;malen;[3s];mir;was;V-S-D-A;n1;Noise;0.0;24.483124;3.17604;0.198502;0.256712;-0.058209
+93;21114;CHI;*CHI: xxx bringt [/] # bringt den anderen xx das Essen . ;bringen;[3s];anderen;Essen;V-D-A;n1;Noise;0.0;23.848597;3.090644;0.193165;0.250096;-0.056931
+53;20922;CHI;*CHI: [- diary] nein , einer Zahnbuerste liest man nichts vor , mit der putzt man sich .;vorlesen;man;Zahnbürste;nichts;D-V-S-A;n1;Noise;0.0;22.190596;3.009094;0.188068;0.231102;-0.043034
+60;21001;CHI;*CHI: +< ja [% MA] , je(tzt) soll ich dich deine Haare buersten . ;bürsten;ich;dich;Haare;MV-S-D-A-V;n1;Noise;0.0;26.322136;2.974529;0.185908;0.281296;-0.095388
+15;20626;CHI;*CHI: hat [% MA] ihn Billi weggenommen . ;wegnehmen;[3s];Billi;ihn;AV-A-D-V;n1;Noise;0.0;19.859882;2.890474;0.180655;0.204451;-0.023796
+27;20807;CHI;*CHI: waehlt euch irgendeine Farbe heraus . ;herauswählen;[imp:2p];euch;Farbe;V-D-A;n1;Noise;0.0;15.477321;2.070221;0.129389;0.161531;-0.032142
