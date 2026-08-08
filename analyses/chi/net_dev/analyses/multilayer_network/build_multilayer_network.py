@@ -55,6 +55,7 @@ import matplotlib
 matplotlib.use("Agg")  # non-interactive backend for saving files
 import matplotlib.pyplot as plt
 import matplotlib.cm as cm
+from matplotlib.colors import to_rgba
 from matplotlib.lines import Line2D
 from mpl_toolkits.mplot3d import Axes3D  # noqa: F401  (registers the 3D projection)
 from mpl_toolkits.mplot3d.art3d import Line3DCollection
@@ -88,7 +89,19 @@ INTER_LAYER_TOP_N = 150
 # Per-layer rotation (degrees) applied to that layer's 2D layout only, before
 # it is placed into the 3D plot (purely cosmetic - does not affect the graph
 # data, edges, or any of the saved CSVs).
-LAYER_ROTATION_DEGREES = {"n4": 180}
+LAYER_ROTATION_DEGREES = {"n2": 180, "n4": 180}
+
+# Fixed colour per layer + cluster (overrides the default tab10 palette).
+# Noise nodes are always grey regardless of layer.
+_BRIGHT_BLUE = "dodgerblue"
+_DARK_BLUE = "navy"
+_DARK_RED = "darkred"
+CLUSTER_COLORS = {
+    "n1": {"1": _BRIGHT_BLUE, "2": _DARK_BLUE},
+    "n2": {"1": _DARK_RED, "2": _DARK_BLUE},
+    "n3": {"1": _BRIGHT_BLUE, "2": _DARK_BLUE, "3": _DARK_RED},
+    "n4": {"1": _DARK_BLUE, "2": _BRIGHT_BLUE},
+}
 
 
 def load_layer(layer: str):
@@ -109,9 +122,9 @@ def load_big_network():
     return matrix, meta
 
 
-def cluster_label(raw: str) -> str:
-    """"Noise" stays "Noise"; numeric cluster ids get a "Cluster <n>" label."""
-    return "Noise" if raw == "Noise" else f"Cluster {raw}"
+def cluster_label(layer: str, raw: str) -> str:
+    """Row/column label for the cluster connectivity tables, e.g. "n1_cluster1" or "n1_noise"."""
+    return f"{layer}_noise" if raw == "Noise" else f"{layer}_cluster{raw}"
 
 
 def build_graph(layer_data: dict, big_matrix: np.ndarray) -> nx.Graph:
@@ -211,8 +224,8 @@ def cluster_connectivity(big_matrix: np.ndarray, layer_data: dict, a: str, b: st
     labels_a = sorted(set(clusters_a), key=sort_key)
     labels_b = sorted(set(clusters_b), key=sort_key)
 
-    mean_weight = pd.DataFrame(index=[cluster_label(c) for c in labels_a],
-                                columns=[cluster_label(c) for c in labels_b], dtype=float)
+    mean_weight = pd.DataFrame(index=[cluster_label(a, c) for c in labels_a],
+                                columns=[cluster_label(b, c) for c in labels_b], dtype=float)
     total_weight = mean_weight.copy()
 
     for la in labels_a:
@@ -220,11 +233,23 @@ def cluster_connectivity(big_matrix: np.ndarray, layer_data: dict, a: str, b: st
         for lb in labels_b:
             cols_idx = [j for j, c in enumerate(clusters_b) if c == lb]
             sub = block[np.ix_(rows_idx, cols_idx)]
-            mean_weight.loc[cluster_label(la), cluster_label(lb)] = sub.mean()
-            total_weight.loc[cluster_label(la), cluster_label(lb)] = sub.sum()
+            mean_weight.loc[cluster_label(a, la), cluster_label(b, lb)] = sub.mean()
+            total_weight.loc[cluster_label(a, la), cluster_label(b, lb)] = sub.sum()
 
     share = total_weight.div(total_weight.sum(axis=1), axis=0) * 100
     return mean_weight.round(4), share.round(2)
+
+
+def layer_pair_mean_weight(big_matrix: np.ndarray, layer_data: dict, a: str, b: str) -> float:
+    """Overall mean edge weight between ALL exemplars of layer `a` and layer `b`
+    (full, unthresholded weights from the big corpus network - same convention
+    as cluster_connectivity)."""
+    _, meta_a, _ = layer_data[a]
+    _, meta_b, _ = layer_data[b]
+    idx_a = [int(i) - 1 for i in meta_a["ID"].tolist()]
+    idx_b = [int(i) - 1 for i in meta_b["ID"].tolist()]
+    block = big_matrix[np.ix_(idx_a, idx_b)]
+    return float(block.mean())
 
 
 def layer_layout(matrix: np.ndarray, ids: list, clusters: list) -> np.ndarray:
@@ -285,7 +310,6 @@ def plot_multilayer(G: nx.Graph, layer_data: dict, out_path: str) -> None:
     ax.computed_zorder = False
 
     positions = {}
-    layer_cluster_ids = {}
     for layer in LAYERS:
         matrix, meta, cluster_df = layer_data[layer]
         ids = meta["ID"].tolist()
@@ -297,7 +321,6 @@ def plot_multilayer(G: nx.Graph, layer_data: dict, out_path: str) -> None:
         z = LAYER_Z[layer]
         for i, gid in enumerate(ids):
             positions[f"{layer}_{gid}"] = (pos2d[i, 0], pos2d[i, 1], z)
-        layer_cluster_ids[layer] = sorted({c for c in clusters if c != "Noise"}, key=int)
 
     # intra-layer edges (grey)
     intra_segments, intra_weights = [], []
@@ -341,15 +364,13 @@ def plot_multilayer(G: nx.Graph, layer_data: dict, out_path: str) -> None:
         lc2.set_zorder(3)
         ax.add_collection3d(lc2)
 
-    # nodes, coloured by cluster (tab10 per layer), grey = noise
+    # nodes, coloured by fixed per-layer/per-cluster colours (see CLUSTER_COLORS), grey = noise
     for layer in LAYERS:
         matrix, meta, cluster_df = layer_data[layer]
         ids = meta["ID"].tolist()
         clusters = [cluster_df.loc[i, "Cluster"] for i in ids]
-        cluster_ids = layer_cluster_ids[layer]
-        palette = plt.cm.tab10(np.linspace(0, 1, max(len(cluster_ids), 1)))
-        color_map = {cid: palette[i] for i, cid in enumerate(cluster_ids)}
-        node_colors = [color_map[c] if c != "Noise" else (0.6, 0.6, 0.6, 1.0) for c in clusters]
+        layer_colors = CLUSTER_COLORS.get(layer, {})
+        node_colors = [to_rgba(layer_colors.get(c, "grey")) if c != "Noise" else (0.6, 0.6, 0.6, 1.0) for c in clusters]
 
         xs = [positions[f"{layer}_{gid}"][0] for gid in ids]
         ys = [positions[f"{layer}_{gid}"][1] for gid in ids]
@@ -359,6 +380,25 @@ def plot_multilayer(G: nx.Graph, layer_data: dict, out_path: str) -> None:
         # allowed to pass in front of nodes.
         ax.scatter(xs, ys, zs, s=40, c=node_colors, edgecolors="black",
                    linewidths=0.5, depthshade=False, zorder=2)
+
+    # cluster labels ("Cluster 1", "Cluster 2", ...), placed at each cluster's
+    # centroid so clusters can be identified at a glance. zorder=4: drawn on
+    # top of everything else (nodes=2, inter-layer edges=3).
+    for layer in LAYERS:
+        matrix, meta, cluster_df = layer_data[layer]
+        ids = meta["ID"].tolist()
+        clusters = [cluster_df.loc[i, "Cluster"] for i in ids]
+        cluster_ids = sorted({c for c in clusters if c != "Noise"}, key=int)
+        z = LAYER_Z[layer]
+        for cid in cluster_ids:
+            member_ids = [gid for gid, c in zip(ids, clusters) if c == cid]
+            cx = np.mean([positions[f"{layer}_{gid}"][0] for gid in member_ids])
+            cy = np.mean([positions[f"{layer}_{gid}"][1] for gid in member_ids])
+            # Hover slightly above the layer's own plane so the label doesn't
+            # sit directly on top of (and get confused with) the nodes.
+            ax.text(cx, cy, z + 0.3, f"Cluster {cid}", fontsize=13, fontweight="bold",
+                     color="black", ha="center", va="center", zorder=4,
+                     bbox=dict(boxstyle="round,pad=0.2", facecolor="white", edgecolor="none", alpha=0.75))
 
     ax.set_zticks([0, 1, 2, 3])
     ax.set_zticklabels(["n1", "n2", "n3", "n4"], fontsize=18)
@@ -412,6 +452,12 @@ def main() -> None:
         mean_weight.to_csv(os.path.join(out_dir, f"{a}_{b}_cluster_mean_weight.csv"), sep=";")
         share.to_csv(os.path.join(out_dir, f"{a}_{b}_cluster_weight_share.csv"), sep=";")
         print(f"  -> {a}_{b}_cluster_mean_weight.csv, {a}_{b}_cluster_weight_share.csv")
+
+    print("Computing overall mean edge weight between consecutive layers …")
+    pair_rows = [{"Layer_pair": f"{a}-{b}", "Mean_Weight": round(layer_pair_mean_weight(big_matrix, layer_data, a, b), 4)}
+                 for a, b in LAYER_PAIRS]
+    pd.DataFrame(pair_rows).to_csv(os.path.join(out_dir, "layer_pair_mean_weight.csv"), sep=";", index=False)
+    print("  -> layer_pair_mean_weight.csv")
 
     print("Drawing 3D visualization …")
     plot_multilayer(G, layer_data, os.path.join(out_dir, "multilayer_network_visualization.png"))

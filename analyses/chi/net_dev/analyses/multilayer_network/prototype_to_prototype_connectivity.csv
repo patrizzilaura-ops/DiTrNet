@@ -1,0 +1,4 @@
+Layer_pair;N_edges_Proto-Proto;Mean_Proto-Proto;N_edges_Proto-NonProto;Mean_Proto-NonProto;N_edges_NonProto-Proto;Mean_NonProto-Proto;N_edges_NonProto-NonProto;Mean_NonProto-NonProto;Permutation_p_value_ProtoProto_vs_Rest
+n1-n2;100;0.4799;320;0.4506;730;0.4018;2336;0.3817;0.0115
+n2-n3;150;0.4559;590;0.4799;480;0.4337;1888;0.4601;0.5557
+n3-n4;150;0.5132;1230;0.4221;590;0.4308;4838;0.3863;0.001

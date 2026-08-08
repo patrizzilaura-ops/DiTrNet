@@ -1,4 +1,4 @@
-;Cluster 1;Cluster 2;Cluster 3;Noise
-Cluster 1;0.2691;0.4862;0.33;0.3795
-Cluster 2;0.2631;0.5378;0.3502;0.3396
-Noise;0.2813;0.3789;0.3141;0.3011
+;n3_cluster1;n3_cluster2;n3_cluster3;n3_noise
+n2_cluster1;0.2691;0.4862;0.33;0.3795
+n2_cluster2;0.2631;0.5378;0.3502;0.3396
+n2_noise;0.2813;0.3789;0.3141;0.3011

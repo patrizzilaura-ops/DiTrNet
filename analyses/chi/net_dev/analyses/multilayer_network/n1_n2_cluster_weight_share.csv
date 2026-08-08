@@ -1,4 +1,4 @@
-;Cluster 1;Cluster 2;Noise
-Cluster 1;12.8;29.97;57.23
-Cluster 2;13.72;34.12;52.15
-Noise;12.73;29.93;57.33
+;n2_cluster1;n2_cluster2;n2_noise
+n1_cluster1;12.8;29.97;57.23
+n1_cluster2;13.72;34.12;52.15
+n1_noise;12.73;29.93;57.33

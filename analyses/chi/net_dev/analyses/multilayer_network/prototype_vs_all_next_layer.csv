@@ -1,0 +1,15 @@
+Direction;Source_Cluster;N_Prototypes;Mean_Weight_Prototypes;N_NonPrototypes;Mean_Weight_NonPrototypes;Mean_Diff_Proto_minus_NonProto;MannWhitneyU_p_value
+n1->n2;Cluster 1;5;0.3197;7;0.2913;0.0283;0.1061
+n1->n2;Cluster 2;5;0.4751;66;0.3508;0.1243;0.0009
+n2->n3;Cluster 1;5;0.4246;8;0.4155;0.0091;0.1632
+n2->n3;Cluster 2;5;0.4718;24;0.4301;0.0418;0.012
+n3->n4;Cluster 1;5;0.3857;6;0.3223;0.0634;0.0078
+n3->n4;Cluster 2;5;0.4854;48;0.3912;0.0941;0.0003
+n3->n4;Cluster 3;5;0.3762;5;0.3531;0.0231;0.3095
+n2->n1;Cluster 1;5;0.337;8;0.3483;-0.0113;0.2121
+n2->n1;Cluster 2;5;0.4258;24;0.3689;0.057;0.0029
+n3->n2;Cluster 1;5;0.3007;6;0.2526;0.0481;0.0219
+n3->n2;Cluster 2;5;0.5352;48;0.4289;0.1063;0.0003
+n3->n2;Cluster 3;5;0.3382;5;0.315;0.0232;0.4206
+n4->n3;Cluster 1;5;0.4793;65;0.3921;0.0872;0.0003
+n4->n3;Cluster 2;5;0.3459;17;0.2962;0.0497;0.001
