@@ -515,6 +515,58 @@ def run_analyses(layer: str, out_dir: str) -> None:
     ))
 
     # =========================================================================
+    # Question 11: combined strength of the 10 strongest nodes
+    # =========================================================================
+    print("=" * 55)
+    print("Question 11: Combined strength of the 10 strongest nodes")
+    print("=" * 55)
+
+    top10_n = min(10, n_nodes)
+    top10_node_strength = np.sort(node_strength)[::-1][:top10_n]
+    top10_strength_sum = float(top10_node_strength.sum())
+    total_strength_sum = float(node_strength.sum())
+    top10_strength_pct = top10_strength_sum / total_strength_sum * 100 if total_strength_sum else 0.0
+
+    print(f"  Combined strength of top {top10_n} nodes  : {top10_strength_sum:.4f}")
+    print(f"  Total strength across all {n_nodes} nodes : {total_strength_sum:.4f}")
+    print(f"  Percentage of total                       : {top10_strength_pct:.2f} %")
+    print()
+
+    _results.append((
+        11,
+        "What is the combined node strength of the 10 strongest nodes, and what "
+        "percentage of the total combined node strength across all nodes does this represent?",
+        f"Combined strength of top {top10_n} nodes: {top10_strength_sum:.4f} "
+        f"({top10_strength_pct:.2f}% of total {total_strength_sum:.4f} across all {n_nodes} nodes)",
+    ))
+
+    # =========================================================================
+    # Question 12: combined weight of the 10 heaviest edges
+    # =========================================================================
+    print("=" * 55)
+    print("Question 12: Combined weight of the 10 heaviest edges")
+    print("=" * 55)
+
+    top10_e = min(10, len(all_values))
+    top10_edge_weights = np.sort(all_values)[::-1][:top10_e]
+    top10_edge_sum = float(top10_edge_weights.sum())
+    total_edge_sum = float(all_values.sum())
+    top10_edge_pct = top10_edge_sum / total_edge_sum * 100 if total_edge_sum else 0.0
+
+    print(f"  Combined weight of top {top10_e} edges         : {top10_edge_sum:.4f}")
+    print(f"  Total edge weight across all {len(all_values)} pairs : {total_edge_sum:.4f}")
+    print(f"  Percentage of total                            : {top10_edge_pct:.2f} %")
+    print()
+
+    _results.append((
+        12,
+        "What is the combined edge weight of the 10 heaviest edges, and what "
+        "percentage of the total edge weight of the network does this represent?",
+        f"Combined weight of top {top10_e} edges: {top10_edge_sum:.4f} "
+        f"({top10_edge_pct:.2f}% of total {total_edge_sum:.4f})",
+    ))
+
+    # =========================================================================
     # Save results to CSV
     # =========================================================================
     _csv_path = os.path.join(out_dir, "results.csv")

@@ -8,7 +8,7 @@ Location: analyses/chi/
 
 Network source
 --------------
-  ../../generating_network/exemplar_network_chi.npy  – 2879 × 2879 float32 adjacency matrix
+  ../../generating_network/exemplar_network_chi.npy  – 403 × 403 float32 adjacency matrix
   ../../generating_network/exemplar_metadata_chi.csv – per-exemplar metadata
 """
 
@@ -550,7 +550,7 @@ print("=" * 55)
 #   r ≈ 0  no tendency
 #
 # Because this network is virtually fully connected (density ≈ 100%), all nodes
-# share the same binary degree (≈ 2878) and standard degree assortativity would
+# share the same binary degree (≈ 402) and standard degree assortativity would
 # be uninformative (≈ 0 by construction).  We therefore use node *strength*
 # (sum of edge weights, already computed in Q7) as the attribute, giving
 # the *strength assortativity coefficient*.

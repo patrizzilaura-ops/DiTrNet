@@ -1,0 +1,151 @@
+STATISTICAL COMPARISON OF MEAN EDGE WEIGHT ACROSS THE FOUR DEVELOPMENTAL
+EXEMPLAR NETWORKS (n1-n4)
+==========================================================================
+
+1. BACKGROUND AND RATIONALE
+----------------------------
+For each of the four developmental layers (n1-n4), a weighted exemplar
+network was constructed in which nodes are individual usage exemplars and
+edge weights are pairwise similarity scores in [0, 1], computed from
+word-embedding cosine similarity of the Subject, Verb, Direct Object (DO)
+and Adjunct/Oblique (AO) slots plus a word-order bonus (see
+../generating_networks/build_networks_by_layer.py for the exact
+procedure). The mean edge weight of each network was used as a summary
+measure of how similar the exemplars within that developmental stage are
+to one another, and we wished to test whether this measure differs
+significantly across the four developmental stages.
+
+A naive comparison - e.g. pooling all pairwise similarity values of two
+networks and running a t-test, one-way ANOVA, Mann-Whitney/Kruskal-Wallis
+test, or even a simple permutation test that randomly reshuffles
+individual EDGE weights between two networks - is not statistically valid
+for this type of data. Edge weights are not independent observations:
+because every network is fully (or near-fully) connected, each exemplar
+(node) contributes to many edges simultaneously (n-1 of them), so any two
+edges that share a node are statistically dependent. Treating the edges as
+independent samples massively inflates the effective sample size (here,
+n(n-1)/2 ≈ 4,950-5,253 "observations" per network built from only
+100-103 truly independent units) and produces anti-conservative p-values,
+i.e. a strong bias toward false positives. This is a well-documented
+problem in the statistical analysis of network/dyadic data (Krackhardt,
+1987; Snijders & Borgatti, 1999).
+
+The appropriate unit of resampling is therefore the NODE (the exemplar),
+not the edge.
+
+2. METHOD: NODE-LABEL PERMUTATION TEST
+----------------------------------------
+For every pair of developmental layers (6 pairs in total: n1-n2, n1-n3,
+n1-n4, n2-n3, n2-n4, n3-n4), we conducted an exact, dependency-respecting
+permutation test as follows:
+
+  Step 1 - Combined similarity matrix. A single exemplar-pair similarity
+  matrix was computed across all 403 exemplars pooled from all four
+  layers, using precisely the same four-step procedure used to build the
+  original per-layer networks (word-pair cosine similarity -> scaled to
+  0-0.2 -> summed over the four argument slots, with an additional bonus
+  for shared imperative-subject marking -> + a word-order-match bonus of
+  0.2 -> clipped to [0, 1]). Because this similarity value depends only on
+  the lexical/structural content of an exemplar pair and not on which
+  developmental layer the exemplars are nominally labelled with, it can be
+  freely reused for any regrouping of the exemplars without being
+  recomputed. (We verified numerically that slicing this combined matrix
+  down to the exemplars of a single layer reproduces the originally saved
+  per-layer exemplar_network.npy matrices exactly, to within floating-point
+  precision.)
+
+  Step 2 - Observed statistic. For a given pair of layers A and B, the
+  exemplars of the two layers were pooled, and the observed test statistic
+  was computed as the difference between the two groups' mean edge weight
+  (mean of the upper-triangle, i.e. unique undirected pairs, within each
+  group):
+      D_obs = mean(edge weights within A) - mean(edge weights within B)
+
+  Step 3 - Null distribution via node permutation. Under the null
+  hypothesis that an exemplar's assigned developmental layer carries no
+  information about its similarity to other exemplars, the labels "A" and
+  "B" are exchangeable among the pooled exemplars. We therefore randomly
+  re-partitioned the pooled exemplars into two pseudo-groups of the same
+  sizes as the original layers (|A| and |B|), without replacement, and
+  recomputed the difference in mean within-group edge weight from the
+  SAME precomputed similarity matrix (no new similarities need to be
+  computed, since they are invariant to group membership). This was
+  repeated 10,000 times to build an empirical null distribution of the
+  difference statistic.
+
+  Step 4 - p-value. A two-sided permutation p-value was computed as the
+  proportion of permuted differences at least as extreme (in absolute
+  value) as the observed difference, using the standard "add-one"
+  correction that avoids reporting a p-value of exactly zero and gives a
+  valid upper bound on the true p-value (Phipson & Smyth, 2010):
+      p = (1 + #{|D_perm| >= |D_obs|}) / (10,000 + 1)
+
+  Step 5 - Effect size. A standardized effect size was additionally
+  reported as D_obs divided by the standard deviation of the null
+  (permutation) distribution, analogous to a z-score, to express the size
+  of the observed difference in units of the null-distribution's spread.
+
+  Step 6 - Multiple-comparisons correction. Because 6 pairwise tests were
+  conducted on the same data (all pairs among 4 layers), the resulting
+  p-values were additionally adjusted for the family-wise error rate using
+  the Holm (1979) step-down Bonferroni procedure, which is uniformly more
+  powerful than a simple Bonferroni correction while still controlling the
+  family-wise error rate at the chosen alpha level.
+
+3. WHY THIS TEST (SUMMARY JUSTIFICATION FOR WRITE-UP)
+--------------------------------------------------------
+- Non-parametric: no assumption of normally distributed edge weights is
+  required (the edge-weight distributions are in fact non-normal; see the
+  Shapiro-Wilk results in ../analyses/run_analyses_by_layer.py output).
+- Dependency-respecting: resampling is performed at the level of the
+  exemplar (node), which is the true, independent sampling unit, rather
+  than at the level of the edge, which is not independent. This avoids the
+  pseudo-replication problem inherent in treating a dense similarity matrix's
+  edges as i.i.d. data points.
+- Exact and assumption-light: the p-value is derived directly from the
+  empirical permutation distribution rather than from an asymptotic
+  approximation, which is appropriate given the relatively small number of
+  independent units (100-103 exemplars per layer).
+- Directly answers the substantive question: whether the observed
+  difference in mean similarity between two developmental stages is larger
+  than what would be expected if exemplar identity were unrelated to
+  developmental stage.
+
+4. IMPLEMENTATION DETAILS
+----------------------------
+- Script: permutation_test_layer_comparison.py (this directory).
+- Number of permutations: 10,000 per pairwise comparison.
+- Random seed: 42 (numpy.random.default_rng(42)), for full reproducibility.
+- Software: Python 3, numpy, pandas.
+- No files in ../generating_networks/ were modified; the combined
+  similarity matrix is (re)computed in memory from ../../../data/leo.csv
+  and ../../../corpus_vectors/corpus_vectors_chi/corpus_vectors.vec.
+
+5. OUTPUT
+------------
+layer_comparison_results.csv contains, for each of the 6 pairwise layer
+comparisons:
+  layer_A, layer_B                    - the two layers compared
+  n_A, n_B                            - number of exemplars (nodes) in each layer
+  mean_edge_weight_A/B                - observed mean edge weight per layer
+  observed_difference_A_minus_B       - observed difference in means
+  n_permutations                      - number of permutations used (10,000)
+  p_value_two_sided                   - permutation p-value (add-one corrected)
+  p_value_holm_corrected              - Holm (1979) family-wise corrected p-value
+  standardized_effect_size            - observed difference / null-distribution SD
+  null_mean, null_std                 - mean/SD of the permutation null distribution
+  null_2.5pct, null_97.5pct           - 95% reference interval of the null distribution
+
+6. REFERENCES
+----------------
+- Krackhardt, D. (1987). QAP partialling as a test of spuriousness. Social
+  Networks, 9(2), 171-186.
+- Snijders, T. A. B., & Borgatti, S. P. (1999). Non-parametric standard
+  errors and tests for network statistics. Connections, 22(2), 161-170.
+- Good, P. I. (2005). Permutation, Parametric and Bootstrap Tests of
+  Hypotheses (3rd ed.). Springer.
+- Phipson, B., & Smyth, G. K. (2010). Permutation p-values should never be
+  zero: Calculating exact p-values when permutations are randomly drawn.
+  Statistical Applications in Genetics and Molecular Biology, 9(1), Article 39.
+- Holm, S. (1979). A simple sequentially rejective multiple test procedure.
+  Scandinavian Journal of Statistics, 6(2), 65-70.
