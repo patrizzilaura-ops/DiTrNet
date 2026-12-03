@@ -1,0 +1,21 @@
+Group;Word 1;Word 2;Cosine similarity;Note
+A — same class, similar;gehen;laufen;0.7068;
+A — same class, similar;sagen;sprechen;0.6637;
+A — same class, similar;geben;nehmen;0.6511;
+A — same class, similar;Hund;Katze;0.722;
+A — same class, similar;Haus;Wohnung;0.6441;
+A — same class, similar;groß;klein;0.7736;
+A — same class, similar;schnell;langsam;0.7292;
+B — same class, different;brennen;suchen;0.3699;
+B — same class, different;husten;fliessen;0.2048;
+B — same class, different;Hund;Erklärung;0.0867;
+B — same class, different;Bauch;Zeit;0.2095;
+B — same class, different;groß;müde;0.332;
+C — diff class, related;laufen;Lauf;0.3891;
+C — diff class, related;geben;Gabe;0.1785;
+C — diff class, related;kaufen;Kauf;0.4694;
+C — diff class, related;schreiben;Schrift;0.2995;
+C — diff class, related;Hunger;hungrig;0.5868;
+C — diff class, related;Freude;freudig;0.4784;
+C — diff class, related;alt;Alter;0.4588;
+C — diff class, related;schnell;Schnelligkeit;0.3619;

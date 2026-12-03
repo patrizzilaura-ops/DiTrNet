@@ -1,0 +1,18 @@
+2. Data and Materials
+
+2.1 Corpus
+
+The input data consisted of a semi-colon-delimited corpus file. Four columns were used for lexical extraction: verb type, subject, direct object (DO), and adjunct object (AO). Prior to vector extraction, the corpus was manually cleaned to remove annotation markers and corrected for ASCII-encoded umlauts (e.g., ae → ä, oe → ö, ue → ü) using a model-aware substitution procedure that applied a replacement only when the corrected form was attested in the embedding model vocabulary, thus preventing false positives.
+
+2.2 Word Embeddings
+
+Word embeddings were obtained from the pre-trained German fastText model distributed by Facebook AI Research (Grave et al., 2018): cc.de.300 (Common Crawl + Wikipedia; 2 million word vectors; 300 dimensions). Because the full model file (~4.2 GB uncompressed) exceeds the available RAM on the local machine, vector extraction was performed in a Google Colab environment (Python 3.10, high-RAM runtime, ~12 GB available).
+
+2.3 Vector Extraction Procedure
+
+The compressed model file (cc.de.300.vec.gz, ~1.2 GB) and the corpus file  were uploaded directly to the Colab session. The model was loaded using the gensim library (v4.3+) via KeyedVectors.load_word2vec_format() without a vocabulary limit. A deduplicated wordlist of all unique tokens appearing in the four target columns was compiled and used to index the model. For each corpus word present in the model vocabulary, the corresponding 300-dimensional vector was retained. Words absent from the model vocabulary were logged as out-of-vocabulary (OOV) items. Coverage was assessed at both the type level (unique lexical items) and the token level (all corpus occurrences), with OOV items ranked by corpus frequency.
+
+The resulting subset of vectors was written to a plain-text file in the standard word2vec format (corpus_vectors.vec), containing one header line specifying the vocabulary size and dimensionality followed by one word–vector pair per line. This file (~3–4 MB) was downloaded and stored locally for all subsequent analyses.
+
+Reference
+Grave, E., Bojanowski, P., Gupta, P., Joulin, A., & Mikolov, T. (2018). Learning word vectors for 157 languages. Proceedings of the Eleventh International Conference on Language Resources and Evaluation (LREC 2018).

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "DiTrNet: Ditransitive Exemplar Network"
+type: software
+authors:
+  - given-names: Laura
+    family-names: Patrizzi
+    orcid: "https://orcid.org/0009-0006-6935-0844"
+version: 1.0.0
+date-released: "2026-12-03"
+license: MIT
+url: "https://github.com/patrizzilaura-ops/DiTrNet"
+repository-code: "https://github.com/patrizzilaura-ops/DiTrNet"
+abstract: >-
+  An exemplar-based network model for analyzing German ditransitive
+  constructions in both adult-directed and child-directed speech. Builds
+  weighted semantic-structural similarity networks from transcribed
+  utterances using FastText word embeddings and argument-order matching,
+  and analyzes them through network topology, node-strength, and
+  (for the child-directed data) developmental layer and community
+  detection analyses.
+keywords:
+  - construction grammar
+  - ditransitive
+  - exemplar-based model
+  - semantic network
+  - child-directed speech
+  - language acquisition
+  - community detection
+  - German

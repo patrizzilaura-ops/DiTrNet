@@ -1,0 +1,34 @@
+COVERAGE REPORT  —  full model (2M words)
+====================================================
+
+  TYPES  (unique words in corpus):
+    Total          :   356
+    Found in model :   337  (94.7%)
+    OOV            :    19  (5.3%)
+
+  TOKENS  (every occurrence in the data):
+    Total          : 1,593
+    Found in model : 1,516  (95.2%)
+    OOV            :    77  (4.8%)
+
+  OOV words (with corpus frequency):
+    [imp:2s]                             44x
+    [3s]                                  8x
+    [1s]                                  6x
+    Platztrick                            2x
+    [imp:2p]                              2x
+    dendem                                2x
+    Elefantenlied                         1x
+    Kissenklauer                          1x
+    Kuelwalda                             1x
+    Luftflieger                           1x
+    Pipimatz                              1x
+    Schießkanone                          1x
+    Weißhai                               1x
+    draufxx                               1x
+    drummachen                            1x
+    herauswählen                          1x
+    rauskehren                            1x
+    rausrupfen                            1x
+    überrichten                           1x
+====================================================

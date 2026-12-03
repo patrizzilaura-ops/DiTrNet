@@ -1,0 +1,83 @@
+COVERAGE REPORT  —  full model (2M words)
+====================================================
+
+  TYPES  (unique words in corpus):
+    Total          :  1079
+    Found in model :  1011  (93.7%)
+    OOV            :    68  (6.3%)
+
+  TOKENS  (every occurrence in the data):
+    Total          : 11,491
+    Found in model : 10,854  (94.5%)
+    OOV            :   637  (5.5%)
+
+  OOV words (with corpus frequency):
+    [2s:imp]                            457x
+    [2s]                                 85x
+    [3s]                                 11x
+    [1s]                                  9x
+    [1p]                                  3x
+    Apfelschnitz                          2x
+    Orangentee                            2x
+    Schornsteinfegergeschichte            2x
+    Taschenlampenbuch                     2x
+    hochgeben                             2x
+    hochreichen                           2x
+    runterreichen                         2x
+    rübergeben                            2x
+    wegreissen                            2x
+    Arztbesteck                           1x
+    Choraufführungen                      1x
+    Eierkette                             1x
+    Eisbrotwaffel                         1x
+    Eisenbahnzeitschrift                  1x
+    Eskimokuss                            1x
+    Flughafenschild                       1x
+    Haarzosse                             1x
+    Halsbonbon                            1x
+    Hammerhaistück                        1x
+    Höschenwindel                         1x
+    Karottennase                          1x
+    Kranauto                              1x
+    Markschein                            1x
+    Markstück                             1x
+    Mike+Tomasello                        1x
+    Randteil                              1x
+    Rasenden_Roland                       1x
+    Reinigungstrupp                       1x
+    Räucherangellachs                     1x
+    Salamibrot                            1x
+    Schinkenhörnchen                      1x
+    Schlabberbart                         1x
+    Schlabbertuch                         1x
+    Schneckenkarte                        1x
+    Smoerrebroed                          1x
+    Spreissel                             1x
+    Stinkerwindel                         1x
+    Swantja                               1x
+    Tankwartbuch                          1x
+    Tempotaschentuchpackung               1x
+    [3p:imp]                              1x
+    [3p]                                  1x
+    abpfücken                             1x
+    abpieksen                             1x
+    auseinandermachen                     1x
+    darüberholen                          1x
+    dazuschenken                          1x
+    draufschaufeln                        1x
+    drübermachen                          1x
+    drüberstreifen                        1x
+    durchschiessen                        1x
+    einsprengen                           1x
+    hineinmalen                           1x
+    putzeln                               1x
+    ranschieben                           1x
+    raufgeben                             1x
+    reinbrüllen                           1x
+    reinfragen                            1x
+    runtergeben                           1x
+    vorjammern                            1x
+    wegfischen                            1x
+    wegklauen                             1x
+    weiterzeigen                          1x
+====================================================
